@@ -1,7 +1,7 @@
 {
   "product": "Intelligence Platform",
   "version": "INT-001",
-  "generated_at": "2026-12-05T07:33:45.004494+00:00",
+  "generated_at": "2026-12-05T20:22:23.473816+00:00",
   "execution_allowed": false,
   "architecture": {
     "p01": "UNDERSTAND",
@@ -11,7 +11,7 @@
   },
   "p01": {
     "regime": "RISK_OFF",
-    "regime_score": -0.7143,
+    "regime_score": -0.625,
     "regime_confidence": 0.4,
     "risk_level": "HIGH",
     "risk_score": 100,
@@ -28,9 +28,9 @@
     "drivers": [
       {
         "metric_id": "DXY",
-        "signal_id": "STRONG_DOLLAR",
+        "signal_id": "FIRM_DOLLAR",
         "direction": "RISK_OFF",
-        "strength": "STRONG"
+        "strength": "MODERATE"
       },
       {
         "metric_id": "VIX",
@@ -41,7 +41,7 @@
     ]
   },
   "p02": {
-    "market_coverage": 4698,
+    "market_coverage": 4650,
     "ranked_predictions": 20,
     "matched_events": 0,
     "discrepancy_signals": 0,
@@ -50,38 +50,6 @@
   "integrated_intelligence": [
     {
       "rank": 1,
-      "event_id": "POLYMARKET:3215009",
-      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "implied_probability": 0.0125,
-      "trending_score": 100,
-      "context_link": "P01_CONTEXT_AVAILABLE",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
-    },
-    {
-      "rank": 2,
-      "event_id": "POLYMARKET:3215007",
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "implied_probability": 0.0185,
-      "trending_score": 99.86,
-      "context_link": "P01_CONTEXT_AVAILABLE",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
-    },
-    {
-      "rank": 3,
       "event_id": "POLYMARKET:3215008",
       "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
       "venue": "polymarket",
@@ -90,46 +58,62 @@
         "zh": "總經／利率",
         "en": "Macro & Rates"
       },
-      "implied_probability": 0.9665,
-      "trending_score": 99.83,
+      "implied_probability": 0.965,
+      "trending_score": 100,
+      "context_link": "P01_CONTEXT_AVAILABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
+    },
+    {
+      "rank": 2,
+      "event_id": "KALSHI:KXSATOSHIBTCYEAR-27",
+      "question": "Will Satoshi move any Bitcoin by 2027?",
+      "venue": "kalshi",
+      "category": {
+        "key": "crypto",
+        "zh": "加密貨幣",
+        "en": "Crypto"
+      },
+      "implied_probability": 0.15,
+      "trending_score": 99.77,
+      "context_link": "P01_CONTEXT_AVAILABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
+    },
+    {
+      "rank": 3,
+      "event_id": "POLYMARKET:3215007",
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "venue": "polymarket",
+      "category": {
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
+      },
+      "implied_probability": 0.018,
+      "trending_score": 99.69,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 4,
-      "event_id": "POLYMARKET:3215005",
-      "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "event_id": "POLYMARKET:3215009",
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
       "venue": "polymarket",
       "category": {
         "key": "macro",
         "zh": "總經／利率",
         "en": "Macro & Rates"
       },
-      "implied_probability": 0.0005,
-      "trending_score": 98.59,
+      "implied_probability": 0.013,
+      "trending_score": 98.21,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 5,
-      "event_id": "POLYMARKET:3215006",
-      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "implied_probability": 0.0025,
-      "trending_score": 96.47,
-      "context_link": "P01_CONTEXT_AVAILABLE",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
-    },
-    {
-      "rank": 6,
       "event_id": "POLYMARKET:1144471",
       "question": "Will Satoshi move any Bitcoin in 2026?",
       "venue": "polymarket",
@@ -138,24 +122,40 @@
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "implied_probability": 0.0425,
-      "trending_score": 95.44,
+      "implied_probability": 0.463,
+      "trending_score": 97.51,
+      "context_link": "P01_CONTEXT_AVAILABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
+    },
+    {
+      "rank": 6,
+      "event_id": "POLYMARKET:3215005",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "venue": "polymarket",
+      "category": {
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
+      },
+      "implied_probability": 0.0015,
+      "trending_score": 97.21,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 7,
-      "event_id": "POLYMARKET:701503",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:3215006",
+      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
       "venue": "polymarket",
       "category": {
-        "key": "crypto",
-        "zh": "加密貨幣",
-        "en": "Crypto"
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
       },
-      "implied_probability": 0.284,
-      "trending_score": 94.6,
+      "implied_probability": 0.0045,
+      "trending_score": 96.46,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
@@ -170,62 +170,94 @@
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "implied_probability": 0.576,
-      "trending_score": 94.13,
+      "implied_probability": 0.7105,
+      "trending_score": 96.19,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 9,
-      "event_id": "POLYMARKET:1345531",
-      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
-      "venue": "polymarket",
+      "event_id": "KALSHI:KXBTCMINY-27JAN01-40000.00",
+      "question": "Will Bitcoin be below $40000.00 by Jan 1, 2027 at 12:00am ET?",
+      "venue": "kalshi",
       "category": {
         "key": "crypto",
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "implied_probability": 0.0185,
-      "trending_score": 92.66,
+      "implied_probability": 0.71,
+      "trending_score": 96.07,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 10,
-      "event_id": "POLYMARKET:1339769",
-      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:701503",
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
       "venue": "polymarket",
       "category": {
         "key": "crypto",
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "implied_probability": 0.1515,
-      "trending_score": 92.51,
+      "implied_probability": 0.392,
+      "trending_score": 95.12,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 11,
-      "event_id": "POLYMARKET:559707",
-      "question": "Will Scott Colom win the 2028 Democratic presidential nomination?",
+      "event_id": "POLYMARKET:560317",
+      "question": "Putin out as President of Russia by December 31, 2026?",
       "venue": "polymarket",
       "category": {
         "key": "politics",
         "zh": "政治",
         "en": "Politics"
       },
-      "implied_probability": 0.0015,
-      "trending_score": 90.13,
+      "implied_probability": 0.012,
+      "trending_score": 93.41,
       "context_link": "NO_DIRECT_P01_CONTEXT",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "No direct P01 market-context mapping is defined for this category."
     },
     {
       "rank": 12,
+      "event_id": "POLYMARKET:559655",
+      "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
+      "venue": "polymarket",
+      "category": {
+        "key": "politics",
+        "zh": "政治",
+        "en": "Politics"
+      },
+      "implied_probability": 0.047,
+      "trending_score": 93.01,
+      "context_link": "NO_DIRECT_P01_CONTEXT",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
+    },
+    {
+      "rank": 13,
+      "event_id": "POLYMARKET:561229",
+      "question": "Will JD Vance win the 2028 US Presidential Election?",
+      "venue": "polymarket",
+      "category": {
+        "key": "politics",
+        "zh": "政治",
+        "en": "Politics"
+      },
+      "implied_probability": 0.0845,
+      "trending_score": 92.25,
+      "context_link": "NO_DIRECT_P01_CONTEXT",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
+    },
+    {
+      "rank": 14,
       "event_id": "POLYMARKET:559677",
       "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
       "venue": "polymarket",
@@ -235,13 +267,45 @@
         "en": "Politics"
       },
       "implied_probability": 0.0015,
-      "trending_score": 88.84,
+      "trending_score": 89.08,
       "context_link": "NO_DIRECT_P01_CONTEXT",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "No direct P01 market-context mapping is defined for this category."
     },
     {
-      "rank": 13,
+      "rank": 15,
+      "event_id": "POLYMARKET:559699",
+      "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
+      "venue": "polymarket",
+      "category": {
+        "key": "politics",
+        "zh": "政治",
+        "en": "Politics"
+      },
+      "implied_probability": 0.0045,
+      "trending_score": 88.65,
+      "context_link": "NO_DIRECT_P01_CONTEXT",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
+    },
+    {
+      "rank": 16,
+      "event_id": "POLYMARKET:1294368",
+      "question": "Will Gold (GC) hit (HIGH) $6,000 by end of December?",
+      "venue": "polymarket",
+      "category": {
+        "key": "metals",
+        "zh": "貴金屬",
+        "en": "Precious Metals"
+      },
+      "implied_probability": 0.0085,
+      "trending_score": 87.96,
+      "context_link": "P01_CONTEXT_AVAILABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
+    },
+    {
+      "rank": 17,
       "event_id": "POLYMARKET:2126461",
       "question": "Will Crude Oil reach a new all-time high by December 31?",
       "venue": "polymarket",
@@ -250,14 +314,30 @@
         "zh": "能源",
         "en": "Energy"
       },
-      "implied_probability": 0.016,
-      "trending_score": 87.83,
+      "implied_probability": 0.0155,
+      "trending_score": 87.5,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
-      "rank": 14,
+      "rank": 18,
+      "event_id": "POLYMARKET:2431417",
+      "question": "Will xAI have the best AI model at the end of December 2026?",
+      "venue": "polymarket",
+      "category": {
+        "key": "technology",
+        "zh": "科技",
+        "en": "Technology"
+      },
+      "implied_probability": 0.0035,
+      "trending_score": 85.52,
+      "context_link": "P01_CONTEXT_AVAILABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
+      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
+    },
+    {
+      "rank": 19,
       "event_id": "POLYMARKET:2431413",
       "question": "Will Anthropic have the best AI model at the end of December 2026?",
       "venue": "polymarket",
@@ -266,104 +346,24 @@
         "zh": "科技",
         "en": "Technology"
       },
-      "implied_probability": 0.125,
-      "trending_score": 84.24,
-      "context_link": "P01_CONTEXT_AVAILABLE",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
-    },
-    {
-      "rank": 15,
-      "event_id": "POLYMARKET:559671",
-      "question": "Will Zohran Mamdani win the 2028 Democratic presidential nomination?",
-      "venue": "polymarket",
-      "category": {
-        "key": "politics",
-        "zh": "政治",
-        "en": "Politics"
-      },
-      "implied_probability": 0.0015,
-      "trending_score": 84.24,
-      "context_link": "NO_DIRECT_P01_CONTEXT",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
-    },
-    {
-      "rank": 16,
-      "event_id": "POLYMARKET:559676",
-      "question": "Will Barack Obama win the 2028 Democratic presidential nomination?",
-      "venue": "polymarket",
-      "category": {
-        "key": "politics",
-        "zh": "政治",
-        "en": "Politics"
-      },
-      "implied_probability": 0.0015,
-      "trending_score": 84.23,
-      "context_link": "NO_DIRECT_P01_CONTEXT",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
-    },
-    {
-      "rank": 17,
-      "event_id": "POLYMARKET:559692",
-      "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
-      "venue": "polymarket",
-      "category": {
-        "key": "politics",
-        "zh": "政治",
-        "en": "Politics"
-      },
-      "implied_probability": 0.0015,
-      "trending_score": 83.77,
-      "context_link": "NO_DIRECT_P01_CONTEXT",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "No direct P01 market-context mapping is defined for this category."
-    },
-    {
-      "rank": 18,
-      "event_id": "POLYMARKET:7403844",
-      "question": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-      "venue": "polymarket",
-      "category": {
-        "key": "equities",
-        "zh": "股市",
-        "en": "Equities"
-      },
-      "implied_probability": 0.065,
-      "trending_score": 83.61,
-      "context_link": "P01_CONTEXT_AVAILABLE",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
-    },
-    {
-      "rank": 19,
-      "event_id": "POLYMARKET:1345231",
-      "question": "Will OpenAI’s market cap be between $750B and $1T at market close on IPO day by December 31, 2027?",
-      "venue": "polymarket",
-      "category": {
-        "key": "equities",
-        "zh": "股市",
-        "en": "Equities"
-      },
-      "implied_probability": 0.0485,
-      "trending_score": 83.15,
+      "implied_probability": 0.115,
+      "trending_score": 82.85,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
     },
     {
       "rank": 20,
-      "event_id": "POLYMARKET:2431423",
-      "question": "Will Meta have the best AI model at the end of December 2026?",
+      "event_id": "POLYMARKET:3224927",
+      "question": "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
       "venue": "polymarket",
       "category": {
-        "key": "equities",
-        "zh": "股市",
-        "en": "Equities"
+        "key": "metals",
+        "zh": "貴金屬",
+        "en": "Precious Metals"
       },
-      "implied_probability": 0.0065,
-      "trending_score": 82.72,
+      "implied_probability": 0.018,
+      "trending_score": 82.83,
       "context_link": "P01_CONTEXT_AVAILABLE",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "relationship_reason": "P01 context is relevant supporting evidence, but INT-001 does not infer causal or directional alignment without an explicit comparable rule."
