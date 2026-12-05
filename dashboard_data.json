@@ -1,11 +1,11 @@
 {
   "schema_version": "10.0",
   "engine": "P01-010",
-  "generated_at": "2026-12-04T01:35:50.471505+00:00",
+  "generated_at": "2026-12-05T08:37:16.682605+00:00",
   "executive_summary": {
     "market_regime": {
       "value": "RISK_OFF",
-      "score": -0.7143,
+      "score": -0.625,
       "confidence": 0.4,
       "coverage": 0.4
     },
@@ -39,7 +39,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 0.75,
-      "value": 0.0507,
+      "value": 0.0508,
       "unit": "DECIMAL",
       "evidence": {
         "data_quality_gate": "BLOCKED",
@@ -53,11 +53,11 @@
     },
     {
       "metric_id": "DXY",
-      "signal_id": "STRONG_DOLLAR",
+      "signal_id": "FIRM_DOLLAR",
       "direction": "RISK_OFF",
-      "strength": "STRONG",
+      "strength": "MODERATE",
       "confidence": 1.0,
-      "value": 105.118,
+      "value": 104.9,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -73,7 +73,7 @@
       "direction": "NEUTRAL",
       "strength": "WEAK",
       "confidence": 1.0,
-      "value": 18.46,
+      "value": 21.67,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -89,7 +89,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 52348.8819,
+      "value": 45006.2389,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -105,7 +105,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 1598.785,
+      "value": 1408.1935,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -129,12 +129,12 @@
     "drivers": [
       {
         "metric_id": "DXY",
-        "signal_id": "STRONG_DOLLAR",
+        "signal_id": "FIRM_DOLLAR",
         "direction": "RISK_OFF",
-        "strength": "STRONG",
+        "strength": "MODERATE",
         "signal_confidence": 1.0,
-        "weight": 1.5,
-        "weighted_score": -1.5,
+        "weight": 1.0,
+        "weighted_score": -1.0,
         "contribution_share": 1.0,
         "relation_to_regime": "SUPPORTING"
       }
@@ -160,9 +160,9 @@
   "risk_drivers": [
     {
       "metric_id": "DXY",
-      "signal_id": "STRONG_DOLLAR",
+      "signal_id": "FIRM_DOLLAR",
       "direction": "RISK_OFF",
-      "strength": "STRONG",
+      "strength": "MODERATE",
       "contribution_share": 1.0,
       "signal_confidence": 1.0,
       "risk_impact": 30.0
