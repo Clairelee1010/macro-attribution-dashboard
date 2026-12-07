@@ -2,7 +2,7 @@
   "schema_version": "5.0",
   "source_schema_version": "3.0",
   "quality_schema_version": "4.0",
-  "generated_at": "2026-12-06T08:22:41.548356+00:00",
+  "generated_at": "2026-12-07T09:13:23.387963+00:00",
   "engine": "P01-005",
   "rules_version": "1.0",
   "signals": [
@@ -26,39 +26,35 @@
     },
     {
       "metric_id": "DXY",
-      "signal_id": "DATA_QUALITY_GATE_FAILED",
-      "direction": "UNKNOWN",
-      "strength": "UNKNOWN",
-      "confidence": 0.75,
-      "value": 104.9,
+      "signal_id": "FIRM_DOLLAR",
+      "direction": "RISK_OFF",
+      "strength": "MODERATE",
+      "confidence": 1.0,
+      "value": 104.693,
       "unit": "INDEX",
       "evidence": {
-        "data_quality_gate": "BLOCKED",
+        "data_quality_gate": "PASS",
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
-        "quality_reasons": [
-          "STALE_OBSERVATION"
-        ]
+        "quality_reasons": []
       },
-      "reason": "DATA_QUALITY_GATE_FAILED"
+      "reason": null
     },
     {
       "metric_id": "VIX",
-      "signal_id": "DATA_QUALITY_GATE_FAILED",
-      "direction": "UNKNOWN",
-      "strength": "UNKNOWN",
-      "confidence": 0.75,
-      "value": 21.67,
+      "signal_id": "NORMAL_VOLATILITY",
+      "direction": "NEUTRAL",
+      "strength": "WEAK",
+      "confidence": 1.0,
+      "value": 21.96,
       "unit": "INDEX",
       "evidence": {
-        "data_quality_gate": "BLOCKED",
+        "data_quality_gate": "PASS",
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
-        "quality_reasons": [
-          "STALE_OBSERVATION"
-        ]
+        "quality_reasons": []
       },
-      "reason": "DATA_QUALITY_GATE_FAILED"
+      "reason": null
     },
     {
       "metric_id": "BTC",
@@ -66,7 +62,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 43862.7969,
+      "value": 48500.9204,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -82,7 +78,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 1397.0542,
+      "value": 1510.3449,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -96,9 +92,9 @@
   "summary": {
     "total": 5,
     "risk_on": 0,
-    "risk_off": 0,
-    "neutral": 0,
-    "unknown": 5
+    "risk_off": 1,
+    "neutral": 1,
+    "unknown": 3
   },
   "semantics": {
     "confidence": "Evidence reliability for signal classification; not probability of a market outcome.",
