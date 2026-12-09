@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "P01-NEWS-005",
-  "generated_at": "2026-12-08T11:28:27.248318Z",
+  "generated_at": "2026-12-09T12:09:33.600669Z",
   "status": "AVAILABLE",
   "sources": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "source": "Bitget",
-      "status": "OK",
-      "items": 1,
+      "status": "UNAVAILABLE",
+      "items": 0,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -24,8 +24,8 @@
     },
     {
       "source": "Circle",
-      "status": "OK",
-      "items": 2,
+      "status": "UNAVAILABLE",
+      "items": 0,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -42,26 +42,26 @@
     },
     {
       "source": "Gate",
-      "status": "UNAVAILABLE",
-      "items": 0,
+      "status": "OK",
+      "items": 1,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
       "source": "MEXC",
-      "status": "UNAVAILABLE",
-      "items": 0,
+      "status": "OK",
+      "items": 1,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
       "source": "NEWS:TW_MARKET",
       "status": "OK",
-      "items": 6,
+      "items": 4,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
       "source": "NEWS:US_MACRO",
       "status": "OK",
-      "items": 4,
+      "items": 2,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -78,14 +78,14 @@
     },
     {
       "source": "SEC",
-      "status": "UNAVAILABLE",
-      "items": 0,
+      "status": "OK",
+      "items": 2,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
       "source": "TSMC",
       "status": "OK",
-      "items": 2,
+      "items": 1,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -108,16 +108,6 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "NEWS:TW_MARKET",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "SEC",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source": "NEWS:WEB3_RWA",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
@@ -128,7 +118,12 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "Federal Reserve",
+      "source": "SEC",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "NEWS:TW_MARKET",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -143,17 +138,12 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
+      "source": "Federal Reserve",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
       "source": "Coinbase",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "TWSE",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "MEXC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -164,6 +154,16 @@
     },
     {
       "source": "Gate",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "TWSE",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "MEXC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -185,14 +185,100 @@
   ],
   "items": [
     {
-      "id": "NEWS-3FB6FDE9E8A8",
-      "title": "Treasury Announces Fourth Round of Sanctions Modernization Actions - U.S. Department of the Treasury (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvTlJDenVKanNsdEJTN1R0ZHhxYlMxWDItbTNyRG5jTTEyQ3ptYXJ0NVFlOU9jNS03QlFLR0hCRVZJUFhaYkpRN0JUbUVHTThkVC1vb05SdFlCZXFvTS1GckZn?oc=5",
+      "id": "NEWS-B746290E9EE7",
+      "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+      "domain": "news.google.com",
+      "source_name": "SEC",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-08T16:36:20Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 95,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "AUTHORITATIVE_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-FE70AC314997",
+      "title": "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast - U.S. Department of the Treasury (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kMC1obnNiYm5JaTVaa0hCLUhROGxLOXFvdDYzRTdCSk42S0cxbFZqQnBTeXRNTU9LLVR5azkxX0xIckVmMFJuM1NIVVR0UG1IbXdEOFJkZVR6Y1lZOW8weWlB?oc=5",
       "domain": "news.google.com",
       "source_name": "US Treasury",
       "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-07T15:30:00Z",
+      "published_at": "2026-12-08T15:30:00Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 95,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "AUTHORITATIVE_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-11541E5722E1",
+      "title": "Operation Economic Outcast Targets Major Oil Network - U.S. Department of the Treasury (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nTVczczhGMWZETGtRbHdGd1l0VmpYTmVxalJSdHdFM1J1VnNKdlh3TEstR0gwZmIwYTZWOHgtd2NMX1RjRXBDNlBQQjUxRkJMbzM5SFdiOXlFeG5wcVA3dm9R?oc=5",
+      "domain": "news.google.com",
+      "source_name": "US Treasury",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-08T14:30:00Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -271,6 +357,49 @@
       ]
     },
     {
+      "id": "NEWS-460CD561EC0A",
+      "title": "ex_1053229.htm - SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWN1WnRRUkZCRU0tOGp2S0lRNHZ3M295Y19NTE05NGNjSEVpZzJiTkk1MlA1ZkJnZmtFWDBQMUk5NTZOWnR1V25vMlhPMDAwb2N5d0w3ZHBGYl9lcDZvSURydWdDc3VoTDRMQXZtLU8wQThhZkZaM01LYS1DXzRmTkZfYnVqQzdu?oc=5",
+      "domain": "news.google.com",
+      "source_name": "SEC",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-03T05:20:19Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 78,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "AUTHORITATIVE_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
       "id": "NEWS-1BC17F096E93",
       "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank - U.S. Department of the Treasury (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YVjdIZkpRWVZtRTJ0Vm43NXQxUEQ2THdLRnh0c3pLa0dKLUZYWV9CT1FxbVJJT1FtQVlVbmlrUEFZa19VLWc5NWE0Y0Fnck1KYjZvdmZ2TFgxWHZGWm90Y1dn?oc=5",
@@ -308,93 +437,6 @@
       "ranking_reasons": [
         "AUTHORITATIVE_SOURCE",
         "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-4D64ADA4BF2E",
-      "title": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime - U.S. Department of the Treasury (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DNGMtNjd3bnE4ZHNTRmk2TnpzZ3pfTFE1YkIwNTFqaTRSNTViNnZyd1I2c0lJbS14TGs0cWRTWWt6eE13U2hld2I0c2lkWlZPSFVtVzY4QzljRmJHa3JkcEFB?oc=5",
-      "domain": "news.google.com",
-      "source_name": "US Treasury",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-02T11:00:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 78,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "AUTHORITATIVE_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-238E4CD23425",
-      "title": "Dollar Weakens, Nvidia Risks Spread to Taiwan, Bitcoin Rebound Fades, RBA Looms - Action Forex",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXNyQ0FXRGU3Xzh3ZTFFaEI0R09od0N0QWxlcEk4VndpMWZ3b0F3THdmWER6QjJVZ08tNl9xbnVXVHJ2ZHVPN0dzTXlyZjNrcDZpcHI4ckdJNHI4VUMzVS01NXAtdjJjcHVMNlBKVGJfeHoyX211aDJPUGZscmFiUGlrYVl5Z21oeHpYWmQyYzFvYk1jSUpqeXc3LUladmpkWnV0UjJwVUUzN2stUlZmUUpWUm9xSUhma1dNaENLTk1YMVdOX1RSX2NiWkVpcDB5ZzdWQkdoeWIxcUk?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Action Forex",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-07T13:24:39Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO",
-        "TW_MARKET"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 75,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_RELEVANT"
@@ -442,62 +484,19 @@
       ]
     },
     {
-      "id": "NEWS-358D0F3A5C4C",
-      "title": "Investors - Taiwan Semiconductor Manufacturing Company Limited - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tNy1XaDVwYWt4TjcySF9aVGgyMlRXUVdpZkJZbkVSa2l1UUQ3al9MTzNjM0kyUnB0RG1lck5yT0QwRndweGpJcw?oc=5",
+      "id": "NEWS-07FD65286FAE",
+      "title": "Bitcoin Drops Over 22% as 10-Year Yields Top 5% and Quantum Fears Trigger Sell-Off Ahead of Fed Decision - Investorideas.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU3ZMYnVCVE1DakN0YXRSQkQ0czFkbnFnUmZSemFxNld3UUUyaF9CU3VueXBuSjV5dWJ3YS1iYjhkR0lJMGlTa2UxSGJqVFI1SVNpeWZsbkRLcllSTmIyUFRqWklCdlBIc2xHaW1BRXdhVUhyMkRhd2trdll3Q25GZGlON0tZTF85b3pwU0RBcGlvRUNhMDNPdHVvRi10Z0FaNlk3YVNPR1kzeDRvYkNsUmIyNVdOSEYyZG9rWHgwaWY0dmZtRkd4MlhaTFFMdXRScW54cFIxX3BDZjEyQWtzZXBQdHdtVVo5dGtIeDJKNFUzQktNUjVSQlI1RQ?oc=5",
       "domain": "news.google.com",
-      "source_name": "TSMC",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-04T08:00:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "TW_MARKET"
-      ],
-      "primary_topic": "TW_MARKET",
-      "why_it_matters": "Taiwan market developments can affect semiconductor and cross-market risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to Taiwan equities, semiconductors, and cross-market risk conditions.",
-        "zh-TW": "此事件與台灣股市、半導體產業及跨市場風險環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Taiwan market and semiconductor developments can affect technology supply chains and cross-market risk context.",
-        "zh-TW": "台灣市場與半導體產業發展可能影響科技供應鏈及跨市場風險環境。"
-      },
-      "linked_p01_context": [
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 75,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "AUTHORITATIVE_SOURCE",
-        "STALE",
-        "P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-74870C7D7975",
-      "title": "Bitcoin at a Turning Point?Fed Decision, CPI & Major Crypto Even for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnp2UXRJM1hVYm1XeWJrUS11QmtwbDhOMjY3S3lZc3NDR3RCWlZuM2RORTI1Rmc2Zm56Y3VvdnFrcE4tQ1FlenB1Z0JNcW5SNnZENklNdFZBT2VfNGFZeHpkcTRuc0dTNTNaeTNPd0lhWHhpS0wxcGlaZTY3YWh1aTlGRHNuYjE4TjkzSDhHYmo3WmMwdG9ZckpWRUgtZmZDak5qQ3F0TFVKSjk1MmFmcDlTZw?oc=5",
-      "domain": "news.google.com",
-      "source_name": "TradingView",
+      "source_name": "Investorideas.com",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-06T15:32:51Z",
+      "published_at": "2026-12-07T14:47:00Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
       "topics": [
-        "US_MACRO",
-        "STABLECOIN",
-        "EXCHANGE"
+        "US_MACRO"
       ],
       "primary_topic": "US_MACRO",
       "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
@@ -513,10 +512,7 @@
         "US10Y",
         "DXY",
         "MARKET_REGIME",
-        "MARKET_RISK",
-        "BTC",
-        "ETH",
-        "EVIDENCE_CONFIDENCE"
+        "MARKET_RISK"
       ],
       "evidence_note": "External news metadata; verify material claims at the original source.",
       "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
@@ -575,97 +571,52 @@
       ]
     },
     {
-      "id": "NEWS-3DF2922CF830",
-      "title": "Will July CPI Reset the Fed, Bitcoin, and Every Major Market? - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XMENxS3dLU2RremxaOXEwN2JfYVp0WnVCNDFJLVpsd2ZVUy0xelpvWllkX3J2SGZRZ2oxOGFKNTFsbEZLdG4wZkljd0pxUlFZWXM0d3lZMExJRmtoUXZrbnA5eWc?oc=5",
+      "id": "NEWS-5D5DA0BEF904",
+      "title": "The Changing Altcoin Market: Why Broad-Based Rallies Are Becoming Harder to Sustain - Gate.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2czhrLVJjRkdMNElZZzNKRkFQYjdjempJdlBzeDMzeWd3dUxmNV95Qm1naXd0b2FYX0F3N19weGJzbENveVEzbHFkTC1QZmtkYzJMM2QtOU9kUVZCMS1ZZUtuNWhnbS12RnVtZTF5N0FQSTF3QVE?oc=5",
       "domain": "news.google.com",
-      "source_name": "BeInCrypto",
-      "source_type": "NEWS_SOURCE",
+      "source_name": "Gate",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-04T16:34:19Z",
-      "freshness": "STALE",
+      "published_at": "2026-12-08T16:41:10Z",
+      "freshness": "FRESH",
       "language": "English",
       "source_country": null,
       "topics": [
-        "US_MACRO"
+        "EXCHANGE"
       ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "primary_topic": "EXCHANGE",
+      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
       "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
+        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
       },
       "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
+        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
       },
       "linked_p01_context": [
-        "US10Y",
-        "DXY",
+        "BTC",
+        "ETH",
         "MARKET_REGIME",
-        "MARKET_RISK"
+        "EVIDENCE_CONFIDENCE"
       ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
       "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
+      "relevance_score": 70,
       "priority": "MEDIUM",
       "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
+        "OFFICIAL_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH"
       ]
     },
     {
-      "id": "NEWS-FBF9156E1C88",
-      "title": "Polymarket Prices 85% Chance of December Fed Rate Hike After Hot October CPI - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWhNWmVoSl9YZ1FMUG9NT2ZwQVZfM1ZvSHM2cXJUdlVNV2R5am9jTVlMSE1FOE9tRjBmSEtZcHhfMldsMEoyRU5iQjMwN0JfRlZxbUZzWUVYWjJNZGRkdERuNWFFMVFybVh3UjZpQllrLWJaTDRDam0zN0VnVS1xWUlmWjlvakwtZlZMNVM2RUF6Z1J1azJ1bVFPeVY4NF9Db3FJ?oc=5",
+      "id": "NEWS-5CB6DCC92851",
+      "title": "Bitcoin Zone: Learn BTC Basics, Halving & Lightning Network | MEXC Learn - MEXC",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LTnhFZ0xnVDhQcGt0dEQ3Xy15d0VaSTl2cVNNeWxuSm5oY3BtUmFmQXNEUi00VHdoOHM1VmJnWnRLYWtpcVhIZXNGVFlJUzVuVmVnRElYbEYzcEEz?oc=5",
       "domain": "news.google.com",
-      "source_name": "FinanceFeeds",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-01T15:37:56Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-7D802E932B15",
-      "title": "Circle | The full-stack platform for the internet financial system - circle.com",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uWVFxclRpNkp5cjBWUEJvN3V2cmRGQXlCRmVlSzJTa21pdnUyNTExRmdRdFlvcGtILUFN?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Circle",
+      "source_name": "MEXC",
       "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-06T08:00:00Z",
@@ -673,17 +624,17 @@
       "language": "English",
       "source_country": null,
       "topics": [
-        "STABLECOIN"
+        "EXCHANGE"
       ],
-      "primary_topic": "STABLECOIN",
-      "why_it_matters": "Stablecoin developments can affect payment rails, on-chain liquidity, and institutional adoption.",
+      "primary_topic": "EXCHANGE",
+      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
       "intelligence_summary": {
-        "en": "This development is relevant to stablecoin infrastructure, payment rails, and on-chain liquidity.",
-        "zh-TW": "此事件與穩定幣基礎設施、支付軌道及鏈上流動性相關。"
+        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
+        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
       },
       "why_it_matters_i18n": {
-        "en": "Stablecoin developments can affect payment infrastructure, on-chain liquidity, settlement, and institutional adoption.",
-        "zh-TW": "穩定幣發展可能影響支付基礎設施、鏈上流動性、結算方式與機構採用。"
+        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
+        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
       },
       "linked_p01_context": [
         "BTC",
@@ -699,49 +650,7 @@
         "OFFICIAL_SOURCE",
         "STALE",
         "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC"
-      ]
-    },
-    {
-      "id": "NEWS-439554CC681D",
-      "title": "USDC | Powering global finance. Issued by Circle. - circle.com",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5UMDF2ai04eEdhRVYxZk9VbHNWd2xfQ0gxVlFPVlM1a1VndUNoV2lyUU1GaktySUVGdm5kU1Rqb2I?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Circle",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-06T08:00:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "STABLECOIN"
-      ],
-      "primary_topic": "STABLECOIN",
-      "why_it_matters": "Stablecoin developments can affect payment rails, on-chain liquidity, and institutional adoption.",
-      "intelligence_summary": {
-        "en": "This development is relevant to stablecoin infrastructure, payment rails, and on-chain liquidity.",
-        "zh-TW": "此事件與穩定幣基礎設施、支付軌道及鏈上流動性相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Stablecoin developments can affect payment infrastructure, on-chain liquidity, settlement, and institutional adoption.",
-        "zh-TW": "穩定幣發展可能影響支付基礎設施、鏈上流動性、結算方式與機構採用。"
-      },
-      "linked_p01_context": [
-        "BTC",
-        "ETH",
-        "MARKET_REGIME",
-        "EVIDENCE_CONFIDENCE"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "OFFICIAL_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC"
+        "MARKET_IMPACT"
       ]
     },
     {
@@ -785,47 +694,6 @@
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-5684E9B89AF8",
-      "title": "Realmint: Guía del proyecto | Actualizaciones, preventa y airdrop - Bitget Wallet",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5INUY5cWpySjlYTUlDX2ZDbU51c0tYbllUS29OZXZ6SzJaS1RvOVpjQlR3a3FKek1zc0QzanJiX1JlRjRfVVpWV2hpN0tJaC16cjhXTjlqTjRLakV1RGc?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Bitget",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-05T06:09:20Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "EXCHANGE"
-      ],
-      "primary_topic": "EXCHANGE",
-      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
-      "intelligence_summary": {
-        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
-        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
-        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
-      },
-      "linked_p01_context": [
-        "BTC",
-        "ETH",
-        "MARKET_REGIME",
-        "EVIDENCE_CONFIDENCE"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 58,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "OFFICIAL_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH"
       ]
     },
     {
@@ -952,14 +820,14 @@
       ]
     },
     {
-      "id": "NEWS-4C0B5DC4D6F2",
-      "title": "Taiwan Semiconductor Manufactur (TSM) Stock forecasts - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVVzU1FaOThjUFIwa0lnTEpuS3Frb21vY0VlU1BQZWx0WGx3UzFGNUE3dFhWU1RsS2E2QnF4bm43eWtYNms1bEJPcHZXYi1lNHE0T3JaQXJtanB1cnNaUWJ4Y0pJTXZrc1FZLURQWEh6d2dqYU1HSjNWQmlrM3hROUJDS2pDWTdNTV9KTGwzRTg?oc=5",
+      "id": "NEWS-F2B244C9E3AF",
+      "title": "Why Taiwan stocks are crashing 5% as Nvidia’s crisis takes a dangerous turn - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1F0dlhocDZKaXNNVzBxQnkxUG1QaENqSFZWQl93YnRXRVFXNms4YXRXM3Z3aXRxYTBIcm9wMDNia29VODdodW82Tm53VU5iVlpyc3g1Wi04RzdYd3ktUU42cU5EbzNEeUJ3WFZXYVJWZVR6eVo0aVBjR2lOSlJLMmtMcEZfZGNKd0xHWXNGR19fdmFFU2wwUFluMUVWdnpPY2FSMXZSNHFfOGRsNDd0eVZpTjdmN0ZnMm1j?oc=5",
       "domain": "news.google.com",
-      "source_name": "Yahoo Finance Australia",
+      "source_name": "Invezz",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-03T22:05:35Z",
+      "published_at": "2026-12-07T06:06:06Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -982,55 +850,13 @@
       ],
       "evidence_note": "External news metadata; verify material claims at the original source.",
       "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 55,
+      "relevance_score": 50,
       "priority": "MEDIUM",
       "ranking_reasons": [
         "NEWS_SOURCE",
         "STALE",
         "P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-E0A87FAD2A14",
-      "title": "Taiwan Stock Market Opens Slightly Lower, Down 40 Points; TSMC Opens at NT$2,300, Turns Positive in 400-Point Swing - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aeTJ6Tmota29NLTFrUFY4MWMtUUZfOFF2TWNXaFFZWU42UUptZUpqaG5jX1hJZHF5QTNYMHFvUUZ0cW9pdk9BYUppZFEwNDFSTEZNYUtJbE5wWU5ZOHdfbWJHa3pDTGZJNUEwekNyOE1zcHVrT0E?oc=5",
-      "domain": "news.google.com",
-      "source_name": "BigGo Finance",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-03T02:06:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "TW_MARKET"
-      ],
-      "primary_topic": "TW_MARKET",
-      "why_it_matters": "Taiwan market developments can affect semiconductor and cross-market risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to Taiwan equities, semiconductors, and cross-market risk conditions.",
-        "zh-TW": "此事件與台灣股市、半導體產業及跨市場風險環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Taiwan market and semiconductor developments can affect technology supply chains and cross-market risk context.",
-        "zh-TW": "台灣市場與半導體產業發展可能影響科技供應鏈及跨市場風險環境。"
-      },
-      "linked_p01_context": [
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 55,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
+        "CORE_TOPIC"
       ]
     }
   ],
