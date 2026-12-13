@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "P01-NEWS-005",
-  "generated_at": "2026-12-12T15:12:36.991227Z",
+  "generated_at": "2026-12-13T13:59:32.573046Z",
   "status": "AVAILABLE",
   "sources": [
     {
@@ -25,7 +25,7 @@
     {
       "source": "Circle",
       "status": "OK",
-      "items": 1,
+      "items": 2,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -36,8 +36,8 @@
     },
     {
       "source": "Federal Reserve",
-      "status": "UNAVAILABLE",
-      "items": 0,
+      "status": "OK",
+      "items": 1,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -61,7 +61,7 @@
     {
       "source": "NEWS:US_MACRO",
       "status": "OK",
-      "items": 15,
+      "items": 9,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -79,7 +79,7 @@
     {
       "source": "SEC",
       "status": "OK",
-      "items": 4,
+      "items": 3,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -113,17 +113,12 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "SEC",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source": "Binance",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "OKX",
+      "source": "SEC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -138,27 +133,22 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
+      "source": "OKX",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
       "source": "NEWS:US_MACRO",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "Coinbase",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Circle",
+      "source": "TWSE",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
       "source": "MEXC",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "TWSE",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -181,19 +171,29 @@
       "source": "TSMC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "Coinbase",
+      "provider": "GDELT",
+      "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28domain%3Acoinbase.com%29+%28blockchain+crypto+web3+stablecoin+token+DeFi+RWA+AI%29&mode=artlist&format=json&maxrecords=30&sort=datedesc&timespan=7d"
+    },
+    {
+      "source": "Circle",
+      "provider": "GDELT",
+      "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28domain%3Acircle.com%29+%28stablecoin+USDC+payment+blockchain+tokenization%29&mode=artlist&format=json&maxrecords=30&sort=datedesc&timespan=7d"
     }
   ],
   "items": [
     {
-      "id": "NEWS-5CA77B85D14D",
-      "title": "Bitcoin Price Falls Below $48,000 as Fed Rate Hike Weighs on Crypto - VT Markets",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTJUSTJsSTN5U2hiNkY1TDlQWlI3RVA1R3RLM1N0R2R6NXNLUXNpU1VienJmdEYtcDJjbEhpaEVmbVhmNENjbmdabEw3dUJkNVBHLWFLYmo5c0RDUXRyLUNsVjFrTmNQVXBRQzdodkJiZnBvekxzenBXeGU3bXpHUEZfa0ZOTENEZ0NZa2czcVcxRzRYTFJreXY1QVJ3SGpSUnkw?oc=5",
+      "id": "NEWS-786C632AF286",
+      "title": "Monetary Policy - Federal Reserve (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92VDNIRjQ1Wk9RMzBEV3dQS1FTcnh4X0dtTXhXaEZTTGc5S01NY0lWX0hIaFNyNTAyeVpqdnNVYVZ2Tnl5MFRvdURiWlFaOEVEcFhtTlBYbjJaV3o3S3c?oc=5",
       "domain": "news.google.com",
-      "source_name": "VT Markets",
-      "source_type": "NEWS_SOURCE",
+      "source_name": "Federal Reserve",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T08:03:45Z",
-      "freshness": "FRESH",
+      "published_at": "2026-12-09T08:00:00Z",
+      "freshness": "STALE",
       "language": "English",
       "source_country": null,
       "topics": [
@@ -215,49 +215,6 @@
         "MARKET_REGIME",
         "MARKET_RISK"
       ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 85,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-6EDEE026CDB4",
-      "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
-      "domain": "news.google.com",
-      "source_name": "SEC",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-08T17:02:37Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "WEB3_RWA"
-      ],
-      "primary_topic": "WEB3_RWA",
-      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
-      "intelligence_summary": {
-        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
-        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
-        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
-      },
-      "linked_p01_context": [
-        "BTC",
-        "ETH",
-        "MARKET_REGIME",
-        "EVIDENCE_CONFIDENCE"
-      ],
       "evidence_note": "Company-origin announcement; treat as first-party evidence.",
       "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
       "relevance_score": 83,
@@ -271,14 +228,14 @@
       ]
     },
     {
-      "id": "NEWS-B746290E9EE7",
-      "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+      "id": "NEWS-6EDEE026CDB4",
+      "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
       "domain": "news.google.com",
       "source_name": "SEC",
       "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-08T16:36:20Z",
+      "published_at": "2026-12-08T17:02:37Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -365,49 +322,6 @@
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-12T11:30:40Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 80,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-2B291F5D6D59",
-      "title": "More Fed Hikes in 2027: Can Stocks, Gold and Bitcoin Hold Up? - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXU2cVJnOWFTaGFUVnVuY1l6b05MSEJQYmNkR0tVNUd5dkNiVnVIbU5DYjkzQnlsdjBnSVQzeURMUjJpX0hvcWtwRmZKZUFmaGJIN3BCcUhKY0pRNkxvSnN4dXNvYVZFU2xGSzMwWDlZenJZbHNVU0FnVkNxNDdrLWM4STE4b2psbkx2bGdWT0JjUmV5T2YzQ0k5NTY4QmMzV2kzWm1R?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Investing.com",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T16:37:49Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -745,6 +659,49 @@
       ]
     },
     {
+      "id": "NEWS-9A7009C4D8AD",
+      "title": "Fed Raises Rates to 4.25%, Signals Two More Hikes in 2027 - KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTZ2picW5vcUs4LU8ydXRWQVFIWDh4U24yUU9tdkhzNGhhQVRveHlyUi1GcWhMclFGdnc2cjNiQVBNU3NyUnZuTzRUdm5WOGZ5elh1YmJRMmlZRWFvZFN6NVg4aTJ2TzNsN0xCMkVPTHcyOVpaVXZmVQ?oc=5",
+      "domain": "news.google.com",
+      "source_name": "KuCoin",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-13T03:28:39Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 75,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
       "id": "NEWS-8F8EE1A5C62C",
       "title": "TSMC November 2026 Revenue Report|Taiwan Semiconductor Manufacturing Company Limited - TSMC",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4WTI2Z2NnRWxSVTQ1ZFNoVTFIbGJLNmwtME9EZ2VjbExCOFYxMklBREJiejIzUVdwUlg1OTNWZy1odWh3ZXgyV2pYbEZtZw?oc=5",
@@ -786,57 +743,14 @@
       ]
     },
     {
-      "id": "NEWS-91A70269A3B6",
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS0ZTN2VrZXZSOXlBb2YweUFlektlMDZYQzFGMWc4TkJkWTQ2eE1lVE83LUVLZ0VCb2pibEJ1SERnNWEzY3lweEJRN3doVlBKZzY0dnUweFZSc2R4S1g3N2QzXzdrdDVweHRYSGZ0Q3JULXZMbU5iMndNMllBTFdxRGtGMFgzS1duOGJrand2NGRZdlNjZEZENTFxZExJLUM2V3ZVWU51QUQ0WUtGSVZGVV8zTnMtOVBLYUNKeUYwUy1ORWZHcGZGN0JvdXJhbm8?oc=5",
+      "id": "NEWS-EB20DCAECEC3",
+      "title": "Bitcoin Price Falls Below $48,000 as Fed Rate Hike Weighs on Crypto - VT Markets",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWJWdUpjdDdYYUg1X2NfZjBPRXNPTnB4dGxCMmVZWTlyRVBvQWdxbGZpTVI2aHJWMHdPSE9RajJTczEyMjh3VUF4azdTVzZFTkJCYkMxNURsUVYwYWxueDB5alJZY3VjUWY0SUk0LWFRWVlvdlV2a1pDQ1hQeF9iVktTdE9fYjdhMFhfbEdveXV3dHp2YUR4a21hM2F5UkJjY1BOWVZOYl85a1U?oc=5",
       "domain": "news.google.com",
-      "source_name": "TradingView",
+      "source_name": "VT Markets",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T16:45:07Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-DF893C773BC6",
-      "title": "Bitcoin gets little macro relief as inflation keeps January rate hike in play, analysts say - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54anZZRXd2QmJQU1V6aE91SHI5eTNTcHd6NWh1ZzNZRHFWWUpJNkRpclA5WXBLcnh5WlRScDhDb0hTMjlGX3N0SG9SU2ZCSF9ZdkZSNDdIQUNZcS1Sd1FHUjctVTNpdw?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Crypto Briefing",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T15:16:08Z",
+      "published_at": "2026-12-11T04:43:45Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -915,57 +829,14 @@
       ]
     },
     {
-      "id": "NEWS-A1D78A226F19",
-      "title": "Fed Rate Hike and Bitcoin: What to Watch - Phemex",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3FWM2pQRzNxeWJSM00tVnZiSmRXY2RDQ21heHNKcEpwbC1VeHU0ejZNN29xanUyWkhjeWxMT0R2NF9SSXNUVEkzaHBMa0Z2SnRubWRXYzJaRUFwZ3ZjWUJwaWtZcUlkRVRiekRTU3d3T3RMSnV6MnZiRjE0N2RvWWlR?oc=5",
+      "id": "NEWS-44581E4562A5",
+      "title": "Trump Tells the Fed \"There Is No Inflation\" Before Expected Rate Hike - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEFveWVCUmZjOW1RNFFCbGVXaVdyYjBNMndjR004cnJ6NS1faXZ1VVN3aEJPQVM3MEgwa0NTU1VyMEpjNm9mWjJYUTFjbE92Wm1Ta3Nxam9mV2dNbFVmcW9DOEdwbjBVMF95b2lDaEk2cXh3NjVuNzEzX3ljLWRCWV9rOFNic2MxRHh4d3BKUnE4ZlJUUUQ5YS1MN2hOdEF2ZVdCQmMtZTB2NnBQZTR0eg?oc=5",
       "domain": "news.google.com",
-      "source_name": "Phemex",
+      "source_name": "24/7 Wall St.",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T05:50:18Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-0C5AC54ED75F",
-      "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFpvQkVLMmpNODdRWUtpbko4UnVKc2Q5dXdEWU5wX3ZXWE45QnhuTFI5YXJHNXFWS0lMaVU3QTVQYXF5U29fdlRhZ0R0Uk81MlBsOFFBV1pJM0FIMWZ6NHBNSGVjY3pZRkwxQnVENS00SmtQM1FCVmVtME9Uc3c4SWNNaDZyZWM0dlcweXJ0VVlUdFNmOVR1OG9YRQ?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Yahoo Finance",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T04:00:00Z",
+      "published_at": "2026-12-09T16:27:00Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -1131,6 +1002,48 @@
       ]
     },
     {
+      "id": "NEWS-7D802E932B15",
+      "title": "Circle | The full-stack platform for the internet financial system - circle.com",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uWVFxclRpNkp5cjBWUEJvN3V2cmRGQXlCRmVlSzJTa21pdnUyNTExRmdRdFlvcGtILUFN?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Circle",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-11T08:00:00Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "STABLECOIN"
+      ],
+      "primary_topic": "STABLECOIN",
+      "why_it_matters": "Stablecoin developments can affect payment rails, on-chain liquidity, and institutional adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to stablecoin infrastructure, payment rails, and on-chain liquidity.",
+        "zh-TW": "此事件與穩定幣基礎設施、支付軌道及鏈上流動性相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Stablecoin developments can affect payment infrastructure, on-chain liquidity, settlement, and institutional adoption.",
+        "zh-TW": "穩定幣發展可能影響支付基礎設施、鏈上流動性、結算方式與機構採用。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 68,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "OFFICIAL_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC"
+      ]
+    },
+    {
       "id": "NEWS-833CA71B7748",
       "title": "UK Regulators Allow USDC, EURC for Sandbox Settlement - www.circle.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3RTV0MzSUMyc2t6SjM5U3d4MlB3UnJtQkFMN1VLZmtmSHNSN0pLdFgtcjN5MGt2anBqY3c2ZFNRV1pDT0Rfc2JSc2ZUc19RUE5Ld0FLV3JPTUE4QjFRMmVWTmdQeTBQVXhFd0VEQjR5MWJxYjVDcjY2djVzUVJEbjdkNl9YZk0?oc=5",
@@ -1173,14 +1086,14 @@
       ]
     },
     {
-      "id": "NEWS-2A4A08D7AA82",
-      "title": "Bitcoin and Gold Whiplash on U.S. CPI Report and Erase Gains Within Minutes to End Deep in the Red - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVNXYjRlaVA4aGFxTDJVU2psYXdKZWMtRUI4S0VOWWxUT1NQVWo2czhRcHpyS3Zma2I2ZjJtSjB1YjFyckQtMVF0dFE3ZDJsTzEwMjN2V251R01QUjcxZngzNUozMnp3NUhmdVJDYTNtWU5ZRzNCNWFjeXE3cU80b1hhRkRubXNib05BUWNYSlZzcVp2VGFSdGZBTnVHMjR0UjFnOXJGSWxQUFgwTXVrT0FMbW9zdUVLOVhCb2pON1lxRk9yZFE?oc=5",
+      "id": "NEWS-35E141A6E992",
+      "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUkN0eTJscmx1WGFNOUlDdWEyVW1BajhVQjdhV1MxbU03NUZ1NExJYVFjdHY4Z2dteGM1c0VpQUpfdGpvdktCeVpDZXhraWxPNjc0X2FwZzk?oc=5",
       "domain": "news.google.com",
-      "source_name": "TipRanks",
+      "source_name": "Cryptonews.net",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T18:20:55Z",
+      "published_at": "2026-12-08T08:00:00Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -1216,184 +1129,14 @@
       ]
     },
     {
-      "id": "NEWS-52ED00E4A522",
-      "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTng0b01QMXJyUS1BeHFmTklBWGprMDFUQkxVUWp2OWtmM2NXTEVmYzVHUEZBUF9vUWdVeEQ3R0pGakUtYmdHLUk1YmRsZ2FZaGotQUtOZ3ZELVJhbXNQMmRHWTVwLXRqa3ExOG5ZdnU1VUMxNnVxT1FEdWRZTmhpWW8xS0FVYUoxbVlLdERMdTM2LUJxVnZYTjJlZw?oc=5",
+      "id": "NEWS-2445159A99F6",
+      "title": "Dow drops more than 2% as consumer inflation proves persistent - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmxtN1VBSUJEMlRybzhrbHFNZjBrVjR4bTZHdzdWRkNTUlJNRnhaNVlkaldDd2ctSThiYi13VUtLUllVcDVJaTZIb0RWRWtUUDdZNHg5Vy1wU3RjRklsMktrS2ctTHgweDlqSllqbk12Y1I3MXhrR1hfRXFTRTA0dmdCc2lOeC1PVlhkRzY0aHc1S3I5VVZERHZfMXlLV3l0bl96U2d2RjZtblFYYkxhTXVmS3kzNEt2MnlBSmJlSW1MUQ?oc=5",
       "domain": "news.google.com",
-      "source_name": "Yahoo Finance",
+      "source_name": "TradingView",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T13:37:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-9E4C0AF884C4",
-      "title": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
-      "domain": "news.google.com",
-      "source_name": "CoinDesk",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T10:55:03Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-13C6CA1CF625",
-      "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFo5amtyWFZSZTBqMy1fNU1qUDJJNmRRLW9ZUTZKSm16MUdfR1B1NlAzWTBIQlpMeTlTcmdhMVdwWVZ2RkhRaVkyeExtREFlVk1PQWM2ZGZjUWVvend5UlUwZ2xnQTM1YVVUTC1rdXBIUlZIQ0swVTlLMGZqRnhNMXNqaGRVRHRadVh2eGRXblhBY2ZRQlllOEh4b1oybU9VRktCMlFRXzU?oc=5",
-      "domain": "news.google.com",
-      "source_name": "CoinDesk",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T22:00:08Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-0A6A4B34656E",
-      "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXg0SVo5UEVtQWpYM3IxSXJLUGJoWXRoYUotb1dGTlVjSFlQbGZ0Nm1ERS1vMzlwQm1JZWdyZGdIeEpzUW9DeWZleTI4aWMwcXpBOGtoWUF4RkRfeWZBeGZWa0YwQXQyeUZxYWZXNllEMmJ4WU1ZdVAxeE41d3BpSk9rMFo5dlVtUjlBSFJWUm1sUENYOTBSZ3pXOU9VWDFvM3VIcldkYWdlYkhVeXZLYllJcGU?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Seeking Alpha",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T12:34:06Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "TW_MARKET"
-      ],
-      "primary_topic": "TW_MARKET",
-      "why_it_matters": "Taiwan market developments can affect semiconductor and cross-market risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to Taiwan equities, semiconductors, and cross-market risk conditions.",
-        "zh-TW": "此事件與台灣股市、半導體產業及跨市場風險環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Taiwan market and semiconductor developments can affect technology supply chains and cross-market risk context.",
-        "zh-TW": "台灣市場與半導體產業發展可能影響科技供應鏈及跨市場風險環境。"
-      },
-      "linked_p01_context": [
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 67,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-B4A46AA9B9C5",
-      "title": "Inflation report brings no respite to markets - TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmdYYldLcEcybTJBVGZVVDRITU14Ql94N0NuY0hCT29QOVUyRlp2OGdfQjItRjBNZDdrQ3lRa2dFeF9CQjNSTV9CUWVHV0p4WWthYlNxNWhLVGcwSEhkZ002SVZzVVVCWEdnVmlSVDZHRG9rQzJZZVdESUVoWXpSVU12YkFRT0dER0VfQi1CMkRUaUtRY1pCZA?oc=5",
-      "domain": "news.google.com",
-      "source_name": "TheStreet",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T15:07:59Z",
+      "published_at": "2026-12-10T16:52:18Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -1467,6 +1210,47 @@
         "P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-0A6A4B34656E",
+      "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXg0SVo5UEVtQWpYM3IxSXJLUGJoWXRoYUotb1dGTlVjSFlQbGZ0Nm1ERS1vMzlwQm1JZWdyZGdIeEpzUW9DeWZleTI4aWMwcXpBOGtoWUF4RkRfeWZBeGZWa0YwQXQyeUZxYWZXNllEMmJ4WU1ZdVAxeE41d3BpSk9rMFo5dlVtUjlBSFJWUm1sUENYOTBSZ3pXOU9VWDFvM3VIcldkYWdlYkhVeXZLYllJcGU?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Seeking Alpha",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-11T12:34:06Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "TW_MARKET"
+      ],
+      "primary_topic": "TW_MARKET",
+      "why_it_matters": "Taiwan market developments can affect semiconductor and cross-market risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Taiwan equities, semiconductors, and cross-market risk conditions.",
+        "zh-TW": "此事件與台灣股市、半導體產業及跨市場風險環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Taiwan market and semiconductor developments can affect technology supply chains and cross-market risk context.",
+        "zh-TW": "台灣市場與半導體產業發展可能影響科技供應鏈及跨市場風險環境。"
+      },
+      "linked_p01_context": [
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 55,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "STALE",
+        "P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
       ]
     },
     {
