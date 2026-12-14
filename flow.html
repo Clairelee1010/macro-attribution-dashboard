@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="./site52.js?v=53"></script><title>本機流程驗收</title>
+<style>body{background:#f5f4fe;color:#231954;font:16px/1.7 system-ui;margin:5% auto;width:min(92%,850px)}article{background:white;padding:22px;margin:15px 0;border-radius:18px}progress{width:100%;accent-color:#6242cb}p{overflow-wrap:anywhere}button,a{color:#5432bf;cursor:pointer}button{font:inherit}</style>
+<a href="./">← 首頁</a><h1>本機流程驗收</h1>僅限此瀏覽器，最近 50 次造訪，每次至多 300 步。間隔 30 分鐘後另計一次，非全站人數。此頁不列入計算。
+<main></main><script>
+let v=[];try{v=JSON.parse(localStorage.getItem('claire.v52.visits')||'[]')}catch{}
+const s=v.map(x=>x.steps.map(([a,b])=>a==='page_view'?b:a)),has=(x,seq)=>{let i=0;for(const a of x)if(a===seq[i])i++;return i===seq.length}
+const main=document.querySelector('main')
+function write(str){let p=document.createElement('p');p.textContent=str;main.append(p)}
+function funnel(title,steps,labels){
+const a=document.createElement('article');a.innerHTML='<b>'+title+'</b>';let prev=0
+steps.forEach((_,i)=>{let n=s.filter(x=>has(x,steps.slice(0,i+1))).length;a.innerHTML+='<p>'+labels[i]+'　'+n+' 次造訪　'+(prev?'上一步轉換 '+Math.round(100*n/prev)+'%':'')+'</p><progress value="'+n+'" max="'+(v.length||1)+'"></progress>';prev=n});main.append(a)}
+if(CLAIRE52.ga)write('已設定 GA4，請至 Google Analytics 查看全站資料。下方只顯示本機示範歷史。')
+write('造訪 '+v.length+' 次　瀏覽 '+v.flatMap(x=>x.steps).filter(x=>x[0]==='page_view').length+' 頁次')
+if(!v.length)write('尚無紀錄。可在下方設定啟用本機示範，再返回首頁操作。')
+const seq=v.map(x=>({steps:x.steps.map(([a,b])=>[a==='lesson_complete'?a+'_'+b:a,b])}))
+seq.forEach((x,i)=>s[i]=x.steps.map(([a,b])=>a==='page_view'?b:a))
+funnel('學習流程',['index','events','prediction_pick','lesson_complete_events'],['首頁','事件預測','選擇答案','答對判讀題'])
+funnel('作者流程',['index','author','author_outbound'],['首頁','作者','點擊社群連結'])
+write('最近造訪 · 來源分類與操作順序')
+for(let x of v.slice().reverse().slice(0,8))write(x.source+'　'+x.steps.map(([a,b])=>a==='page_view'?b:a+' / '+b).join(' → '))
+</script></html>
