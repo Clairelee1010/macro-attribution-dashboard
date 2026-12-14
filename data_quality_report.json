@@ -1,20 +1,20 @@
 {
   "schema_version": "4.0",
   "source_schema_version": "3.0",
-  "generated_at": "2026-12-13T13:59:18.952996+00:00",
+  "generated_at": "2026-12-14T15:02:01.140679+00:00",
   "rules_version": "1.0",
-  "quality_score": 0.85,
-  "quality_gate": "DEGRADED",
+  "quality_score": 0.95,
+  "quality_gate": "PASS",
   "components": {
     "completeness": 1.0,
-    "freshness": 0.4,
+    "freshness": 0.8,
     "validity": 1.0,
     "consistency": 1.0
   },
   "counts": {
     "expected": 5,
     "available": 5,
-    "fresh": 2,
+    "fresh": 4,
     "valid": 5,
     "consistent": 5
   },
@@ -27,7 +27,7 @@
       "available": true,
       "freshness": {
         "is_fresh": false,
-        "age_hours": 85.9886,
+        "age_hours": 111.0337,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -50,8 +50,8 @@
       "metric_id": "DXY",
       "available": true,
       "freshness": {
-        "is_fresh": false,
-        "age_hours": 56.9886,
+        "is_fresh": true,
+        "age_hours": 10.0337,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -66,16 +66,14 @@
         "upstream_status": "FRESH",
         "upstream_error": null
       },
-      "reasons": [
-        "STALE_OBSERVATION"
-      ]
+      "reasons": []
     },
     {
       "metric_id": "VIX",
       "available": true,
       "freshness": {
-        "is_fresh": false,
-        "age_hours": 55.9886,
+        "is_fresh": true,
+        "age_hours": 9.0337,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -90,16 +88,14 @@
         "upstream_status": "FRESH",
         "upstream_error": null
       },
-      "reasons": [
-        "STALE_OBSERVATION"
-      ]
+      "reasons": []
     },
     {
       "metric_id": "BTC",
       "available": true,
       "freshness": {
         "is_fresh": true,
-        "age_hours": 0.0247,
+        "age_hours": 0.0225,
         "threshold_hours": 2.0
       },
       "validity": {
@@ -121,7 +117,7 @@
       "available": true,
       "freshness": {
         "is_fresh": true,
-        "age_hours": 0.0247,
+        "age_hours": 0.0281,
         "threshold_hours": 2.0
       },
       "validity": {
