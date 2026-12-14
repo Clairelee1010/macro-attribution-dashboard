@@ -199,7 +199,7 @@ OFFICIAL_DOMAINS = {
 
 GENERAL_QUERIES = {
     "US_MACRO":
-        "Federal Reserve Treasury inflation CPI PCE markets crypto blockchain",
+        "Federal Reserve interest rate decision OR FOMC",
 
     "WEB3_RWA":
         "blockchain web3 tokenization real world assets RWA stablecoin DeFi",
@@ -220,13 +220,13 @@ GENERAL_QUERIES = {
 OFFICIAL_QUERIES = {
     # US Macro / Regulation
     "Federal Reserve":
-        "interest rate monetary policy inflation liquidity markets",
+        "FOMC statement OR interest rate decision",
 
     "SEC":
         "crypto digital asset token securities blockchain",
 
     "US Treasury":
-        "treasury yield financial markets digital assets",
+        "stablecoin OR cryptocurrency regulation",
 
     # Web3 / Exchanges
     "Binance":
@@ -1150,6 +1150,8 @@ def fetch_feed():
     # --------------------------------------------------------
 
     for label, query in GENERAL_QUERIES.items():
+        if label == "TW_MARKET":
+            continue
 
         tasks.append(
             SourceTask(
@@ -1167,6 +1169,8 @@ def fetch_feed():
     # --------------------------------------------------------
 
     for company, domains in OFFICIAL_DOMAINS.items():
+        if company in {"TWSE", "TSMC"}:
+            continue
 
         query = OFFICIAL_QUERIES.get(
             company,
