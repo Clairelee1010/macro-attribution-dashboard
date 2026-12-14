@@ -14,7 +14,7 @@ ASSETS=[
 ('SPY','SPDR S&P 500 ETF','ETF','Broad Market'),('QQQ','Invesco QQQ','ETF','Nasdaq 100'),('IVV','iShares Core S&P 500 ETF','ETF','Broad Market'),('IWM','iShares Russell 2000 ETF','ETF','Small Cap'),('VTI','Vanguard Total Stock Market ETF','ETF','Broad Market'),('DIA','SPDR Dow Jones Industrial Average ETF','ETF','Dow 30'),
 ('SHY','iShares 1-3 Year Treasury Bond ETF','US Treasury','Short Duration'),('IEF','iShares 7-10 Year Treasury Bond ETF','US Treasury','Intermediate Duration'),('TLT','iShares 20+ Year Treasury Bond ETF','US Treasury','Long Duration'),('BIL','SPDR Bloomberg 1-3 Month T-Bill ETF','US Treasury','T-Bills'),
 ('GLD','SPDR Gold Shares','Gold','Gold ETF'),('IAU','iShares Gold Trust','Gold','Gold ETF'),
-('BTC-USD','Bitcoin','Crypto','Crypto'),('ETH-USD','Ethereum','Crypto','Crypto'),('SOL-USD','Solana','Crypto','Crypto')]
+('BTC-USD','Bitcoin','Crypto','Crypto'),('ETH-USD','Ethereum','Crypto','Crypto'),('SOL-USD','Solana','Crypto','Crypto'),('USDT-USD','Tether','Crypto','Stablecoin'),('USDC-USD','USD Coin','Crypto','Stablecoin')]
 
 def pct(a,b):
     if a is None or b in (None,0): return None
@@ -32,7 +32,7 @@ def main():
     for a in ASSETS:
         try: rows.append(fetch(*a))
         except Exception as e: rows.append({'symbol':a[0].replace('-USD',''),'ticker':a[0],'name':a[1],'asset_class':a[2],'sector':a[3],'status':'UNAVAILABLE','source':'Yahoo Finance via yfinance','error':str(e),'points':[]})
-    payload={'product':'Multi-Asset Market Watchlist','version':'INT-005A','generated_at':datetime.now(timezone.utc).isoformat(),'methodology':{'universe':'30 representative assets across US equities, ETFs, US Treasury ETFs, gold ETFs and crypto. This is not a popularity ranking, investment ranking, or recommendation.','ranking':False,'forecast':False,'execution_allowed':False},'assets':rows}
+    payload={'product':'Multi-Asset Market Watchlist','version':'INT-005A','generated_at':datetime.now(timezone.utc).isoformat(),'methodology':{'universe':'32 representative assets across US equities, ETFs, US Treasury ETFs, gold ETFs and crypto. This is not a popularity ranking, investment ranking, or recommendation.','ranking':False,'forecast':False,'execution_allowed':False},'assets':rows}
     OUT.parent.mkdir(parents=True,exist_ok=True);OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     print('INT-005A:',sum(x['status']!='UNAVAILABLE' for x in rows),'/',len(rows),'available')
 if __name__=='__main__': main()
