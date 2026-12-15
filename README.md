@@ -14,7 +14,7 @@ A bilingual Web3 learning project by Claire Lee. Check sources, make a predictio
 | [市場探索](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#market) | 查看價格與觀測時間、收藏資產、匯出歷史追蹤清單。|
 | [事件預測](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#events) | 先選答案，再看市場隱含機率。完成判讀題可獲得學習徽章。|
 | [代幣化資產](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#rwa) | 用兩個例子練習辨識持有權利與報價時間。|
-| [產品作品集](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#portfolio) | 產品案例、歷史研究方法、系統架構、個人筆記與證據任務。|
+| [作者](https://clairelee1010.github.io/macro-attribution-dashboard/author.html) | 認識 Claire，從遊戲或新聞開始探索 Web3。|
 
 ## Data & limits
 

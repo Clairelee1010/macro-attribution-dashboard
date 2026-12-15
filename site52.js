@@ -4,7 +4,7 @@ const CLAIRE52={x:'ClaireLee_1010', ga:'G-STNZQX5QDK'};
 const id=CLAIRE52.ga,ready=/^G-[A-Z0-9]+$/.test(id),key='claire.v52.',path=location.pathname.split('/').pop()||'index.html'
 const get=k=>{try{return localStorage.getItem(key+k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(key+k,v);return true}catch{return false}}
 const consent=()=>get('choice')===(ready?id:'demo')
-const page=()=>{const h=location.hash.slice(1).replace(/^\//,'');return ['daily','market','events','saved','portfolio','rwa','journal','workbench','agent','trade-clarity','product-lab'].includes(h)?h:path.replace('.html','')}
+const page=()=>{const h=location.hash.slice(1).replace(/^\//,'');return ['daily','market','events','saved','rwa','workbench','agent','trade-clarity','product-lab'].includes(h)?h:path.replace('.html','')}
 function src(){try{let r=new URL(document.referrer);if(r.origin===location.origin)return 'internal';return ['linkedin.com','medium.com','x.com','t.co','google.com','github.com'].find(x=>r.hostname===x||r.hostname.endsWith('.'+x))||'other'}catch{return 'direct'}}
 let active=false
 function enable(){
