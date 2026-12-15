@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "P01-NEWS-005",
-  "generated_at": "2026-12-14T16:52:58.623921Z",
+  "generated_at": "2026-12-15T03:03:16.268110Z",
   "status": "AVAILABLE",
   "sources": [
     {
@@ -25,7 +25,7 @@
     {
       "source": "Circle",
       "status": "OK",
-      "items": 1,
+      "items": 2,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -55,7 +55,7 @@
     {
       "source": "NEWS:US_MACRO",
       "status": "OK",
-      "items": 48,
+      "items": 47,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -73,13 +73,13 @@
     {
       "source": "SEC",
       "status": "OK",
-      "items": 3,
+      "items": 5,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
       "source": "US Treasury",
-      "status": "OK",
-      "items": 1,
+      "status": "UNAVAILABLE",
+      "items": 0,
       "provider": "GOOGLE_NEWS_RSS"
     }
   ],
@@ -90,17 +90,17 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "Binance",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source": "US Treasury",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "OKX",
+      "source": "US Treasury",
+      "provider": "GOOGLE_NEWS_RSS",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28site%3Atreasury.gov%29+stablecoin+OR+cryptocurrency+regulation&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "Binance",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -110,12 +110,12 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "NEWS:US_MACRO",
+      "source": "SEC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "SEC",
+      "source": "OKX",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -125,12 +125,22 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "MEXC",
+      "source": "NEWS:US_MACRO",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "Bybit",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
       "source": "Circle",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "MEXC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -143,14 +153,96 @@
       "source": "Gate",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Bybit",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     }
   ],
   "items": [
+    {
+      "id": "NEWS-8E445C491828",
+      "title": "Asset Tokenization | Tokenize Real-World Assets - circle.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcFZFNWNRXzJ1ZXRIcE4tRmthYmhRQ2ttZlRLbjBCX0Zsc0hZU2VtYklfQmRRSkRMaGdIdUt0Wm1SdzNNZE5feDhLaTVEd3FjZ1M4S0k3cGs4TnI1bkR3?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Circle",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-14T20:02:34Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA",
+        "STABLECOIN"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 85,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "OFFICIAL_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
+      "id": "NEWS-15D15474FB91",
+      "title": "What advisors should tell clients about the Fed’s latest interest rate hike - Financial Planning",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUl9hUHlyUkVtVV9zS3NqSUFEU0s1ODZQYVo0eEJ5MlN4emU3UXVLRWhsa3czVlk2cGUyWmhiaUN3NWxoR1BILUx6bV9tUWk0UWNNUzdkbEt3MnhqV0pZaFF0RGh1azIzYzk2bFR2bHZMTmstcF9vRjItaXpWcFRqNWhwR3dmY3l0UkNEazlBZkV2TmM0b2R4aWg3cVFwSDB2NWg3SEdPSG1jeFp5UGNLOC14Smo1Zw?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Financial Planning",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-15T00:34:31Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 85,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "HIGH_MARKET_IMPACT"
+      ]
+    },
     {
       "id": "NEWS-2F6CF4BCA22D",
       "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes - WSJ",
@@ -159,7 +251,7 @@
       "source_name": "WSJ",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-14T14:06:00Z",
+      "published_at": "2026-12-14T21:02:00Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -238,14 +330,14 @@
       ]
     },
     {
-      "id": "NEWS-08240F21D844",
-      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes (US10Y) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtTdGlpNDBzMUVST2ZpdUdRRVRnRFNrUWR3TVAwMzFtTDhaWF9zNndhNUlVOUFwaThMVDUtQWE1dkVnOXRWWVBTQXZuUi10cl9TOGJTQTlnZ3BDRWc4Sm1wZk1ncXRHNWV1T3NfUTBMRFN6eC1yNzRoVFppWGdaYlR2eDFfbVhkX19ocXY1SlZEbXhKZzRwbkpJZm9IWUxHanZHbDBEemo2ckhOdW9QMw?oc=5",
+      "id": "NEWS-CC33C19BD4B3",
+      "title": "The Federal Reserve’s Christopher Waller on where interest rates are headed in 2027 - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMjYwb1BSNk4wSmxPMmJEN1VELWFRcGtfelgyZENxeTB3bnZqLUU4dUlYRERNeHpST3lDaDFXS3dvZC01clZlUW1jU2YzZ3FYRURLNlJXMDF3cmxBQ3FTQW1oM3RKU0dSYXlUMURCQ29KQ3JOajM2R2pha25pME9FWThPVlFEcXc5TmVoQ0J0LTNiYl93aGtxTDg3bE55LUV5anBUajlXd0lOYWRLT3ppY0M1UTZFbVpzQWxKLWJ1NGJOU2l5VHdocnh0SEE?oc=5",
       "domain": "news.google.com",
-      "source_name": "Seeking Alpha",
+      "source_name": "Atlantic Council",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-13T17:51:30Z",
+      "published_at": "2026-12-13T18:22:51Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -281,14 +373,14 @@
       ]
     },
     {
-      "id": "NEWS-4799D5C07D9A",
-      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+      "id": "NEWS-08240F21D844",
+      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes (US10Y) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtTdGlpNDBzMUVST2ZpdUdRRVRnRFNrUWR3TVAwMzFtTDhaWF9zNndhNUlVOUFwaThMVDUtQWE1dkVnOXRWWVBTQXZuUi10cl9TOGJTQTlnZ3BDRWc4Sm1wZk1ncXRHNWV1T3NfUTBMRFN6eC1yNzRoVFppWGdaYlR2eDFfbVhkX19ocXY1SlZEbXhKZzRwbkpJZm9IWUxHanZHbDBEemo2ckhOdW9QMw?oc=5",
       "domain": "news.google.com",
-      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "source_name": "Seeking Alpha",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-13T14:01:59Z",
+      "published_at": "2026-12-13T17:51:30Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -453,49 +545,6 @@
       ]
     },
     {
-      "id": "NEWS-17F7CB651E34",
-      "title": "Federal Reserve issues FOMC statement - federalreserve.gov",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVpPV1lVWmpBUUQ1bDBTb0VsdDJpUjFoUW4zdWRNNW1wQ3pvOEhWb1F1Ym4wU180ZG4zbnZlQkl2R1gxcE1HRkJTdWh5Yjk0MjM2MjgwWHZZeE5MSU91MFN6QmhGd2ZtZEV3dnJ1VGlqTl9KRDRCS0NxTDZRck9MY2NuVGpxaTlBRFhITGVSYUFuXzViU1VUVHZ1R3NYbHFBNURmZDhVSGxOV3ZJVzUtMll2aw?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Federal Reserve",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T19:00:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 83,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "AUTHORITATIVE_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
       "id": "NEWS-6EDEE026CDB4",
       "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
@@ -533,6 +582,178 @@
       "ranking_reasons": [
         "AUTHORITATIVE_SOURCE",
         "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-B746290E9EE7",
+      "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets - SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+      "domain": "news.google.com",
+      "source_name": "SEC",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-08T16:36:20Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 83,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "AUTHORITATIVE_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-FF9D2D6B51BA",
+      "title": "Interest Rate Announcement: Fed Raises Rate in December - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVGNCeU5JbTVKRktVWFMyQXBWajZOZF9YU2pRZDlKNFJEeG9FOHRRTzRHb2NWOGw2bmxKU242UWxUbFlVZ1NocFFyZHNGVFY1QUhzTmoxUFk4QThGeXg4OFc5VnVpTDVMQkNHcEhWOXAwRUxNd3l0QU8zV3RqOFV1d3FYWWQ0WUlxa0V2Q2w4eHBYZUxhcFFyZVZmUmNiSGZ1UVFsUFgzV0d0STRpZFl5LWlNWVdIeDdwVmpBWjUxX1BIalNhQW1ocmlJZ3k3QQ?oc=5",
+      "domain": "news.google.com",
+      "source_name": "TAPinto",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-15T01:14:25Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-7EC96222A05D",
+      "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Yahoo Finance",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-14T19:00:05Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-25EC8CC1B54D",
+      "title": "How will Fed rate hikes impact markets? - UBS",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0JMb0F0a3FMYlBLczZaems2WkdQMlBQR0p4bUNvWGdwZzk2YVFHeWZUaWRNU0RVSC1QRmVyS1k2Z1VONDFGR1RZOHprQko3amNSekdFS2t2ajdKY1UyX0JUYk9lNk8tTmsyaGdJZmQ2a0VSZTJTdS10UXFObHF6X2kwVHJWUHMwWXB5Skhn?oc=5",
+      "domain": "news.google.com",
+      "source_name": "UBS",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-14T03:00:00Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_IMPACT"
@@ -625,92 +846,6 @@
       ]
     },
     {
-      "id": "NEWS-192614F634EE",
-      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Fox Business",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-13T14:00:00Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 80,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-75D8CCC77319",
-      "title": "FSOC 2026 Annual Report - U.S. Department of the Treasury (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCYnVNWTlTYWNNTF94clNMMWRWOWFXV2E1RHBqUkdnNjFBUGRpWXB5c0pPRE5obThEUnhkOHBlazJTblpudjI3MlJmQTh6NHZ4Y2p2RllRNTNZcUp5UUQ2Rk0yUDJlTXAzQ2RYY2hyLWJ2Yk9iblE?oc=5",
-      "domain": "news.google.com",
-      "source_name": "US Treasury",
-      "source_type": "OFFICIAL_COMPANY_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T00:01:41Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 78,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "AUTHORITATIVE_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
       "id": "NEWS-AF5DCFF2237E",
       "title": "Clear Eyes, Full Hearts, Ambitious Agenda - SEC.gov",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDJ3YzBfQ185dXVhbjF0Sl90ZkhVWlNFNDdGNURXa2RVX3JKbUVxUVFTWTFfZzZvZzM3NmJWa3E2ekdRcGxHTm5CWmctZnpIQjR3dEFxeWI1UEJfZl82MzN4Ti0yZXYweTRWVWVNb1B2SXhLdWZfdnE2WmhVaUk3bWFJQjktMjR2WFZqYjdoYVZ5Wmw4cFMtQQ?oc=5",
@@ -792,6 +927,96 @@
       "ranking_reasons": [
         "AUTHORITATIVE_SOURCE",
         "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
+      "id": "NEWS-1F50D057A50D",
+      "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets - SEC.gov",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUZWdm9tb21mQ1JZaV9tbUwyQmExenRoVTJhcWFHTmN5ZVo2OUdUSGEtYVpaVFdPbGpkcnR1X0lTLTg3alo4dWhhSnoxM2FObmpCX2NlVFlIeUZ1OUt4RXVJTkhBRUF2NGpwODlLRTJoY2U3VUx0aWlaTzZ0bmFfNXA3WGVIZXlwdUt0ejEyV0Zqd29lRUdnMzc0NWNocW1pQVI2YlRrQkV2NGFrYVl5eWhJakR2ellreDRBakdmdkktWUNmUUxLZXp2dEYzUElEbTk4OVhUUjFTMUFFS0JKZzhUUTR3SWtjaWRZQzdiUTk?oc=5",
+      "domain": "news.google.com",
+      "source_name": "SEC",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-08T15:28:54Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 78,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "AUTHORITATIVE_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
+      "id": "NEWS-22D65B612AA1",
+      "title": "Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't Be the Last Time - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONXQtWlpNS2RXMjdTUTNrLWRZZTU3cWlkcmpZMzVYVlh6VFprZGdRNTBBZmtGb1BweUlOYXA4YlJndEZmcExvckhCYkxGemVUYTY1M01OVFU3RWVhRmdXVm54WFAyLTB4NWlXRW14MWhRZk40N05pd2VsY3doM0lIV2dDaUo3M3N4SHIxZlVvVlNrRG9OY3NXYkE4VklRbk9ZYlRKZzR3UXZrd3k0cG43YW1QaUhhN1c0aFBHWA?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Nasdaq",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-15T01:02:00Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO",
+        "DEFI"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK",
+        "BTC",
+        "ETH",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 75,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_RELEVANT"
@@ -927,14 +1152,14 @@
       ]
     },
     {
-      "id": "NEWS-FFFCCF9B1CA3",
-      "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - CFO Dive",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2hOSDRMU2pRYkcxSTRMNlZQSXhaZDB0emVTMTl3ZFJLM3NCalo2ZHNNeWJWYVVnakI0V3VoWWJqREc5M2I4MXlQMXU1VXlSV29nbDA2dy1fcUJPVkFQbTZueUxqS2NpcmRwUlhBVV9JY1lqV2NYemJ5YkdNMksya0d0X0thUE12WmNCaFN4VHMyTl8yVk1zUnpqZTlPampfV3daSDFZcnBnN01UNktaelp6eGh5TWs?oc=5",
+      "id": "NEWS-4799D5C07D9A",
+      "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
       "domain": "news.google.com",
-      "source_name": "CFO Dive",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T21:41:58Z",
+      "published_at": "2026-12-13T14:01:59Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -970,14 +1195,14 @@
       ]
     },
     {
-      "id": "NEWS-9B1C7C018442",
-      "title": "Fed Hikes Interest Rates for a Second Time This Year, but We See a Cut in 2027 - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnBVVFpNV2ZWSTNNUmRXcjBXSFVMa3l1cnFJZ19iRDdzR1Z6TWMzei0waVFPcGc1cExMeG9teUxqWUpRWmN5MzEtdDcxN0tEdXRNUDdJZEx6S0JUSjA3Ql9UWXVhNThxZkllSUszZXhYdlRnX3pZZW93ZUlKSmFpUS1mYlZZeXh0LTZEbldMRGlIcFIyanZJMGJGZEJtSVJ5a0R2d205ejI4UjA?oc=5",
+      "id": "NEWS-FFFCCF9B1CA3",
+      "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut - CFO Dive",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2hOSDRMU2pRYkcxSTRMNlZQSXhaZDB0emVTMTl3ZFJLM3NCalo2ZHNNeWJWYVVnakI0V3VoWWJqREc5M2I4MXlQMXU1VXlSV29nbDA2dy1fcUJPVkFQbTZueUxqS2NpcmRwUlhBVV9JY1lqV2NYemJ5YkdNMksya0d0X0thUE12WmNCaFN4VHMyTl8yVk1zUnpqZTlPampfV3daSDFZcnBnN01UNktaelp6eGh5TWs?oc=5",
       "domain": "news.google.com",
-      "source_name": "Morningstar",
+      "source_name": "CFO Dive",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-10T09:14:32Z",
+      "published_at": "2026-12-11T21:41:58Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -1400,49 +1625,6 @@
       ]
     },
     {
-      "id": "NEWS-AE3574285C77",
-      "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026 - TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbE0wWFZtbTRrdzVINk1MMEcwQmRVWVdCRW1YMFFzM3UwZG1JVlVvbzFiVVh0a2RSSEFkemZiQUI5c0Y4UnU2cUhXdGxtQ0ZZWF93aWtwY05DSFd6LW44ZjctVlh1cVdmWEZERVc4SW02Q1NZbFhnUVRvVUY4bUU5SHNrOG9Yd0Y4dVRLeHlDVHEwR1BHc0VMZWtuSVlUeVJYdzNScm1lS3RVMmM?oc=5",
-      "domain": "news.google.com",
-      "source_name": "TODAY.com",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T12:25:10Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
       "id": "NEWS-2FE5A40933AE",
       "title": "Fed raises interest rates for second time in 2026, signals two more in 2027 - U.S. Bank",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHE2X3NqMTh3SDJDcXAyMlBMcE96b2xIc3BBSTJvNXA1WFZuSHlpanRkMnlJdjNYZUdONHVqT3g5VXZONm02UGRzTjVLSU11bldvdHktMjVOVHBrdnYya3RCS0c1TFp1Zl9lX1dDQUhaTTVMM2wzeFlvNGFYNktiVEl2dk50aWhUU3diQUFYaVh1OXpQRnZPdDN5LTdycndSRDVOdw?oc=5",
@@ -1572,57 +1754,14 @@
       ]
     },
     {
-      "id": "NEWS-9A7FEC0E92F9",
-      "title": "Federal Reserve likely to raise rates to keep up inflation fight - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
+      "id": "NEWS-30A65174673A",
+      "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTjdNVm9vbkY4dVVYeTZZRmZKY3FHbTRBLXFCRERrUE1lRFotTU5kdzRWSUNjSzJmZlZHT21nMU1jOWRISWpTRFRxXzJoamFwNVFvQUtwMHRVSHg3TUlSOHlvdGpYbmFYcGFVVE5Rc2dISFlqQ3dnRlBOeUhfNVFNSTdVMWFfQ2w0WDVHdHdmY1FKUFYxNEpQM0ZfTjRJTWFHYWs3dTlWYmlFUkw5SnhGSE9MV3g?oc=5",
       "domain": "news.google.com",
-      "source_name": "The Hill",
+      "source_name": "Bloomberg",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-08T18:19:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 73,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-B3AF8ECBE92E",
-      "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekRSQ2dkd21xY0d3SXp4YzRQbVBpS1hQY0FVMk9SYmdyUlJIT05JYVhWRE5lOThQUFowNjNJTk5OMFVibmJ5akgzbXJ5X3R4eklkMHBMOUFTUjVlejZndjgzX0FnZU5jS1pQZkhEYUZvM29NbHUwbV9uVHJ2QjdhNXlwbUtBdEJv?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Morningstar",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-14T06:09:46Z",
+      "published_at": "2026-12-14T21:50:41Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -1657,14 +1796,56 @@
       ]
     },
     {
-      "id": "NEWS-8DB071B127D6",
-      "title": "CCTV Weekly Script 11/12/26 - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92X3IwdDFmbi1SOHJSQjRUNjRlNFVMLWRKYkhCRWhkbnp0QkllX0NZUE9aeEo0WVQxa1pHa3paTkFMaDhXc2RualRXRmZhdFlfMkx0eTk0OUNoaEZTb3dwV3dpVDdwTUJCUXdOVEF2UdIBdEFVX3lxTE5ZWm9RVGxjdThVblpKSGlIVm4wTG5WSU9fdFhmSVEtUU9wQkJObmxVV1ZfQlhPTUpabVZ2TjA5X1JJbGtBUVRrVHNDN1dIeU4wUDk4anRtdmxyZW1hN0hZSW42VUdTMTdvVHBnSzV0bTRPWmRp?oc=5",
+      "id": "NEWS-F8FF74C975B3",
+      "title": "A year-end economic snapshot. - Tangle News",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PRHhWemVLY3FwVmU2ZGJsWVpveVU4ZE00SWNLLTZtSGhFNUI5N1pEM09NMTdIR0lkU3M3cWpCZl9pcXd5Q201VUhMeHFFTVhOLVcyUFptZzJ1NGV2YVp5SlRQaDFPZExrTVg0?oc=5",
       "domain": "news.google.com",
-      "source_name": "CNBC",
+      "source_name": "Tangle News",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-14T01:48:00Z",
+      "published_at": "2026-12-14T16:52:37Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "WEB3_RWA"
+      ],
+      "primary_topic": "WEB3_RWA",
+      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
+      "intelligence_summary": {
+        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
+        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
+        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 70,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC"
+      ]
+    },
+    {
+      "id": "NEWS-B3AF8ECBE92E",
+      "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekRSQ2dkd21xY0d3SXp4YzRQbVBpS1hQY0FVMk9SYmdyUlJIT05JYVhWRE5lOThQUFowNjNJTk5OMFVibmJ5akgzbXJ5X3R4eklkMHBMOUFTUjVlejZndjgzX0FnZU5jS1pQZkhEYUZvM29NbHUwbV9uVHJ2QjdhNXlwbUtBdEJv?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Morningstar",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-14T06:09:46Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -1741,143 +1922,14 @@
       ]
     },
     {
-      "id": "NEWS-0237AE435E62",
-      "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
+      "id": "NEWS-192614F634EE",
+      "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power - Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
       "domain": "news.google.com",
-      "source_name": "Bloomberg",
+      "source_name": "Fox Business",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-12T10:00:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-2EDFAB88A601",
-      "title": "Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee - Marketplace.org",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEtOVEdyaEFzbmFrb0piek5iS09lRVBocG5VZy1WZ0hadEVnR2pqN0owQ19SZDNYZF9wU2lNYk1RZmJaMTdjUFFWZmVJWGc5UVQ1TjA5bENqT05wblAzUjNaVE9UTnY2UmIxaVcwVGtmaUZmeFpHd0o1dWhuMHlvVHF5TmNoempmZUh2YW1kWVlYVlRGZHdnOE11MV8xeVBSYWE4VFVhVDBjeEl2YUx5VDVR?oc=5",
-      "domain": "news.google.com",
-      "source_name": "Marketplace.org",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T22:52:35Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-8ADF74EC53A9",
-      "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-      "domain": "news.google.com",
-      "source_name": "CBS News",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T18:17:28Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-8DC188058318",
-      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
-      "domain": "news.google.com",
-      "source_name": "The Motley Fool",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-11T18:00:01Z",
+      "published_at": "2026-12-13T14:00:00Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -2171,49 +2223,6 @@
       ]
     },
     {
-      "id": "NEWS-255D2273B6EA",
-      "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
-      "domain": "news.google.com",
-      "source_name": "NBC News",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T13:58:00Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_IMPACT"
-      ]
-    },
-    {
       "id": "NEWS-6BCD5AB86184",
       "title": "Trump directly emailed Federal Reserve board members ahead of rate decision - The Hill",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS092WDgtaDlOaDdBT0xqTFRBX3JsaXpfbUJVb3RzQ2VsWUk2ZThWMmVTRnhzLXRuNFI2S1czdGNNNGoxSUlZMnI0amNub2dUUElGdVMwZW9mdWw2V21lQ3huQi1kWC1lNTYyTkF2OHRPall6N2Nhbjc5elRqNVVLRkdUSDlLaHZpTTBza19lMkYxZXdqa1EtMUpFdVJYemtSZXZ4c1JvNFY5M0ZOWkxTOWdPVFFHMVVXc1NYQkJBdEJSU09TcmFUaHNtQmLSAdIBQVVfeXFMTzYtRk1pWlBhc0V4d1FqT3JFckZ6eFN6VHMyXzZCVnZxd2R3aVdhLWxfQWY1bHl0Y1dZNnZkeEZ2YlFybDlIVWpna1ljN29TcWRmSGtKTC15NUJvQ0lTQm9ISTVucXRXUDhxaXhTQjV2T2FHczZzbnNlNjFLSW9nM0lNRnBSN3dSMm9JWjh0RWVoWklIQUhhWGV1SGlybmVwckFsUG5heU9sZXdUNmwwWkl0LTNVTU1SdzIxdFhXMU53X19KQzRnVXJUQzBtSGtpcVVR?oc=5",
@@ -2343,14 +2352,14 @@
       ]
     },
     {
-      "id": "NEWS-26C933A46BD7",
-      "title": "The Fed is expected to raise interest rates today. How many more hikes could follow in 2027? - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+      "id": "NEWS-37B4595BB70A",
+      "title": "Fed's Waller says he read rate-demand email from Trump, 'deleted it' - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFRLcl9td01DdmhiY0cyb284Z0RZVnljLUREM05QQTVlTEpweUdKTktPRThFQkRfdGJPelo4NmJUc3p5MVVKMmZxdnhKQk5xbE5NREhFUFVWWkFfU0VVdms5c0J6WlgwQVNtUEVyQWM3bUZXQ0thVUZjdTJjQWlCeUUzNG41bmh3YWdISGc5aVVYa0xhTVRwQnQ2bmpkZVpZTFprOVZ6NkVWUnJfQjFSMjFOSDNjOFIteFdQcllZWHF6RTdWVFlaeFV0aHlPSkE?oc=5",
       "domain": "news.google.com",
-      "source_name": "CBS News",
+      "source_name": "The Detroit News",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-08T16:47:00Z",
+      "published_at": "2026-12-11T20:46:24Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -2375,14 +2384,57 @@
       ],
       "evidence_note": "External news metadata; verify material claims at the original source.",
       "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 68,
+      "relevance_score": 63,
       "priority": "MEDIUM",
       "ranking_reasons": [
         "NEWS_SOURCE",
         "STALE",
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
-        "MARKET_IMPACT"
+        "MARKET_RELEVANT"
+      ]
+    },
+    {
+      "id": "NEWS-D22CB2F75E27",
+      "title": "Fed Chair Kevin Warsh admits that he faced a ‘massive revolt’ over a sacred cow: Lunch - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3B1ZmE2Zmt1UnJvQkxwX1l1Y0NFQmJzWFpka2UxZ3ZHRWkxQlg4dl9FRDRTTEt0RExtb2xENnlhaTRadlpxOFV3b1ZBV2V3UXN0Ml9XM1FuNmJiOG81eVFJaWR3TVpHZVFPcUpjdHlwMTBIcjdhVjVseTh3eFN4QjhvWktvNlRLVjNkdG5Md0kzMHNPbGNrbG9VajVnRW1WOHNYa2J4RndqeTlhWWYyaTNaYnpYUQ?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Fortune",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-11T17:16:00Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 63,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_RELEVANT"
       ]
     },
     {
@@ -2472,57 +2524,14 @@
       ]
     },
     {
-      "id": "NEWS-99B82E067412",
-      "title": "Here is how the latest rate hike will impact your money - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2FLX01sUVhIYTR4bUNhYWdXM2dZTjNlalpfbjB5UnE2bVVJeWttZVhnVlZhYng3VVhDOHVtQXlRWDV5X2hHemlzZXFWWExwX1EzTUdtNnhWb1NsRlBZRzMtUlJoZi1KWW4zaVAteUlFRTlaT1oxbExnUlNDRi1acktISjNJQWRrb3Nfa1E2TmZlbVhjaHByM0Vn?oc=5",
+      "id": "NEWS-5878E4827811",
+      "title": "What is happening with US interest rates and the economy? - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
       "domain": "news.google.com",
-      "source_name": "Yahoo Finance",
+      "source_name": "BBC",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T22:28:23Z",
-      "freshness": "STALE",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "WEB3_RWA"
-      ],
-      "primary_topic": "WEB3_RWA",
-      "why_it_matters": "Web3/RWA developments can affect tokenization infrastructure and institutional on-chain adoption.",
-      "intelligence_summary": {
-        "en": "This development is relevant to Web3 infrastructure, tokenization, and institutional on-chain adoption.",
-        "zh-TW": "此事件與 Web3 基礎設施、資產代幣化及機構級鏈上採用相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Web3 and RWA developments can change tokenization infrastructure, market access, and institutional adoption conditions.",
-        "zh-TW": "Web3 與 RWA 發展可能改變代幣化基礎設施、市場進入方式與機構採用條件。"
-      },
-      "linked_p01_context": [
-        "BTC",
-        "ETH",
-        "MARKET_REGIME",
-        "EVIDENCE_CONFIDENCE"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 63,
-      "priority": "MEDIUM",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "STALE",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "MARKET_RELEVANT"
-      ]
-    },
-    {
-      "id": "NEWS-9E7C60977D76",
-      "title": "What the Fed Rate Decision Means for Credit Cards - US News Money",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRU9qUUtHWVI1bDhMSmJ3VVdrelIzdTF5NkxLR3Iyd08wZnpsUEp2MjlIM1JlbmhXR0Y0TS0tSVl1YjVkWXozN190b0pLVjVKc1ZyR01YcURtcklKS2pleU1wRF9GNVduRERPai1HTGdpMGJDdnk5MWQ3ZTRrMzZXOV9WYUpGRXgzYUZFc3llY3FJMC1uVS1sYXhR?oc=5",
-      "domain": "news.google.com",
-      "source_name": "US News Money",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T21:36:00Z",
+      "published_at": "2026-12-09T21:05:59Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
@@ -2558,14 +2567,14 @@
       ]
     },
     {
-      "id": "NEWS-5878E4827811",
-      "title": "What is happening with US interest rates and the economy? - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuQXVLYjJab1F4NDZ6T2h3WV81UkdLa0c1VjZILWQ2RC1MRTk2YkYzWVVuNXZIS2g1RFNEOF92Wmc1bTE0YUUxcVVya1UxVVZsU3RpZTNHcVl1bUk?oc=5",
+      "id": "NEWS-32153B2D63D6",
+      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaS1QZmo2dHVONTN1X2dCRVFWNzI5cDdIRkdzSFRrWGVqM3VnWE81OGZCeGltVlBQNk1ZWFFqbTVMYmhvd29ST095bl9LZU9pdHQ5QU9lZkoyT0FWWmo2SFVuSXd6ZEt4SllQQXNUVzJlNVVzX0hpejh0cWFTNFFoR2RDM01xS3lqeHRJMWdn?oc=5",
       "domain": "news.google.com",
-      "source_name": "BBC",
+      "source_name": "The New York Times",
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-09T21:05:59Z",
+      "published_at": "2026-12-09T03:09:29Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
