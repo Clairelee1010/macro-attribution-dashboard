@@ -1,6 +1,6 @@
 {
   "version": "P03-003A",
-  "generated_at": "2026-12-16T12:50:40.506011+00:00",
+  "generated_at": "2026-12-16T21:53:57.461544+00:00",
   "mode": "PUBLIC_READ_ONLY",
   "execution": "DISABLED",
   "guardrails": [
@@ -26,19 +26,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 41.9,
+        "24H": 52.7,
         "7D": 80,
         "30D": 80
       },
       "levels": {
-        "24H": "COOL",
+        "24H": "WATCH",
         "7D": "VERY_HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -0.75,
-        "7D": -12.93,
-        "30D": -32.31
+        "24H": -2.83,
+        "7D": -14.75,
+        "30D": -33.73
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -52,19 +52,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 40.2,
+        "24H": 62.3,
         "7D": 80,
         "30D": 80
       },
       "levels": {
-        "24H": "COOL",
+        "24H": "WATCH",
         "7D": "VERY_HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -0.43,
-        "7D": -9.01,
-        "30D": -24.49
+        "24H": -4.68,
+        "7D": -12.89,
+        "30D": -27.72
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -78,19 +78,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 41.9,
+        "24H": 50.0,
         "7D": 80,
         "30D": 80
       },
       "levels": {
-        "24H": "COOL",
+        "24H": "WATCH",
         "7D": "VERY_HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": 0.75,
-        "7D": -11.39,
-        "30D": -22.69
+        "24H": -2.31,
+        "7D": -14.08,
+        "30D": -25.04
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -104,19 +104,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "AGGREGATE_WATCHLIST_MOMENTUM",
       "scores": {
-        "24H": 47.6,
-        "7D": 61.3,
-        "30D": 64.8
+        "24H": 41.9,
+        "7D": 65.4,
+        "30D": 69.9
       },
       "levels": {
         "24H": "COOL",
-        "7D": "WATCH",
+        "7D": "HOT",
         "30D": "HOT"
       },
       "changes_pct": {
-        "24H": -1.26,
-        "7D": -4.81,
-        "30D": -5.68
+        "24H": 0.21,
+        "7D": -3.49,
+        "30D": -6.7
       },
       "evidence_coverage_pct": 100.0,
       "source": "INT multi-asset watchlist",
@@ -130,9 +130,9 @@
       "evidence_type": "INFERRED_ATTENTION",
       "heat_basis": "VERIFIED_MAPPING_PLUS_UNDERLYING_ACTIVITY",
       "scores": {
-        "24H": 54.5,
-        "7D": 70.0,
-        "30D": 67.7
+        "24H": 50.1,
+        "7D": 65.3,
+        "30D": 70.9
       },
       "levels": {
         "24H": "WATCH",
@@ -140,9 +140,9 @@
         "30D": "HOT"
       },
       "changes_pct": {
-        "24H": -1.16,
-        "7D": -6.7,
-        "30D": -6.49
+        "24H": 0.18,
+        "7D": -4.43,
+        "30D": -7.43
       },
       "evidence_coverage_pct": 36.7,
       "source": "INT verified tokenization mapping + live underlying watchlist",
@@ -156,9 +156,9 @@
       "evidence_type": "OBSERVED_MARKET_ACTIVITY",
       "heat_basis": "NON_POLITICAL_TRENDING_VOLUME_LIQUIDITY",
       "scores": {
-        "24H": 81.3,
-        "7D": 81.3,
-        "30D": 81.3
+        "24H": 80.8,
+        "7D": 80.8,
+        "30D": 80.8
       },
       "levels": {
         "24H": "VERY_HOT",
@@ -174,8 +174,8 @@
       "source": "P02 deterministic topic intelligence",
       "activity": {
         "top_nonpolitical_markets": 10,
-        "volume_usd": 2451993.56,
-        "liquidity_usd": 3417042.89
+        "volume_usd": 2010007.48,
+        "liquidity_usd": 3129952.48
       },
       "note_zh": "僅衡量非政治市場的活動與注意力，不預測事件結果。",
       "note_en": "Measures non-political market activity/attention only; it does not predict outcomes."
