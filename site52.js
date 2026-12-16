@@ -66,7 +66,7 @@ function log(event,label,extra={}){
  last.time=now;last.steps.push([event,label]);last.steps=last.steps.slice(-300);set('visits',JSON.stringify(data.slice(-50)))
  }catch{}
 }
-window.claireTrack=log
+window.claireTrack=log;window.claireAnalyticsEnabled=()=>ready&&consent()
 const view=()=>{log('page_view',page());if(clean.size)log('campaign_entry',page())}
 addEventListener('hashchange',view)
 addEventListener('pageshow',e=>{if(e.persisted)view()})
@@ -81,7 +81,7 @@ document.addEventListener('click',e=>{
 const en=()=>document.documentElement.lang==='en'
 function settings(){
  const d=document.createElement('dialog');d.style.cssText='max-width:min(420px,92vw);border:1px solid #9a88ff;border-radius:18px;background:#181337;color:white;font:16px/1.65 system-ui;padding:24px'
- const text=ready?(en()?'With permission, Google Analytics receives campaign sources, page views, quiz milestones and first answer correctness and social link clicks. It may use cookies. You can stop future tracking here.':'同意後才載入 Google Analytics，傳送推廣來源、瀏覽頁面、首次作答正誤、答題進度與社群連結點擊，可能使用 Cookie。可隨時在此停止後續傳送。'):(en()?'Optional local demo. This browser saves the last 50 visits, including page names, actions and source categories. Nothing is sent. Turning it off clears the demo.':'本機示範僅在這個瀏覽器保留最近 50 次造訪的頁名、操作與來源分類，不對外傳送。關閉示範將清除紀錄。')
+ const text=ready?(en()?'With permission, Google Analytics receives campaign sources, page views, quiz milestones, optional difficulty ratings, hint use and first answer correctness and social link clicks. It may use cookies. You can stop future tracking here.':'同意後才載入 Google Analytics，傳送推廣來源、瀏覽頁面、首次作答正誤、提示使用、選填的難易度、答題進度與社群連結點擊，可能使用 Cookie。可隨時在此停止後續傳送。'):(en()?'Optional local demo. This browser saves the last 50 visits, including page names, actions and source categories. Nothing is sent. Turning it off clears the demo.':'本機示範僅在這個瀏覽器保留最近 50 次造訪的頁名、操作與來源分類，不對外傳送。關閉示範將清除紀錄。')
  d.innerHTML='<form method="dialog"><b>'+(en()?'Usage settings':'使用統計設定')+' · '+(consent()?'ON':'OFF')+'</b><p>'+text+'</p><button value="yes">'+(en()?'Allow':'同意啟用')+'</button> <button value="no">'+(en()?'Turn off':'不同意／關閉')+'</button> <button value="cancel">'+(en()?'Cancel':'取消')+'</button></form>'
  d.querySelectorAll('button').forEach(b=>b.style.cssText='padding:10px;border:0;border-radius:9px;background:#e5dcff;color:#20123d;font-size:14px;cursor:pointer')
  d.onclose=()=>{const v=d.returnValue;d.remove();if(!['yes','no'].includes(v))return
@@ -94,8 +94,8 @@ window.claireSettings=settings
 addEventListener('storage',e=>{if((e.key===key+'choice'||!e.key)&&!consent()){clearVisit();if(active)location.reload()}})
 function init(){
  view()
- const button=document.createElement('button');button.textContent='統計設定 · Privacy';button.style.cssText='display:block;margin:16px auto;padding:8px 14px;border-radius:30px;color:#4c4190;background:#f2efff;border:1px solid #c8bff7;cursor:pointer;font:13px system-ui';button.onclick=settings;document.body.append(button)
- if(!consent()&&get('choice')!=='no'&&ready&&path!=='flow.html')settings()
+ const button=document.createElement('button');button.textContent='統計設定 · Privacy';button.style.cssText='display:block;margin:16px auto;padding:8px 14px;border-radius:30px;color:#4c4190;background:#f2efff;border:1px solid #c8bff7;cursor:pointer;font:13px system-ui';button.onclick=settings;button.id='usage551';const localize=()=>button.textContent=en()?'Analytics settings':'統計設定';localize();new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.body.append(button)
+ if(!['index.html','islands.html','pulse.html'].includes(path)&&!consent()&&get('choice')!=='no'&&ready&&path!=='flow.html')settings()
  if(path==='play.html'||path==='school.html'){
  function sync(){const nav=document.querySelector('.w3-main .w3-links');if(nav&&!nav.querySelector('[data-author],a[href$="author.html"]')){const link=document.createElement('a');link.dataset.author='1';link.href='author.html';link.textContent=nav.textContent.includes('More')?'Author':'作者';nav.append(link)}}
  sync();new MutationObserver(sync).observe(document.body,{subtree:true,childList:true})
