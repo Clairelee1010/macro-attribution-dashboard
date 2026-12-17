@@ -1,6 +1,6 @@
 {
   "version": "P03-003A",
-  "generated_at": "2026-12-17T02:43:46.391564+00:00",
+  "generated_at": "2026-12-17T10:25:43.131138+00:00",
   "mode": "PUBLIC_READ_ONLY",
   "execution": "DISABLED",
   "guardrails": [
@@ -26,7 +26,7 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 52.7,
+        "24H": 48.6,
         "7D": 80,
         "30D": 80
       },
@@ -36,9 +36,9 @@
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -2.83,
-        "7D": -14.75,
-        "30D": -33.73
+        "24H": 2.03,
+        "7D": -10.48,
+        "30D": -30.45
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -52,19 +52,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 62.3,
-        "7D": 80,
+        "24H": 47.9,
+        "7D": 73.7,
         "30D": 80
       },
       "levels": {
-        "24H": "WATCH",
-        "7D": "VERY_HOT",
+        "24H": "COOL",
+        "7D": "HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -4.68,
-        "7D": -12.89,
-        "30D": -27.72
+        "24H": 1.9,
+        "7D": -6.87,
+        "30D": -22.88
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -78,19 +78,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 50.0,
+        "24H": 47.2,
         "7D": 80,
         "30D": 80
       },
       "levels": {
-        "24H": "WATCH",
+        "24H": "COOL",
         "7D": "VERY_HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -2.31,
-        "7D": -14.08,
-        "30D": -25.04
+        "24H": 1.77,
+        "7D": -10.49,
+        "30D": -25.65
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -104,9 +104,9 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "AGGREGATE_WATCHLIST_MOMENTUM",
       "scores": {
-        "24H": 41.9,
-        "7D": 65.4,
-        "30D": 69.9
+        "24H": 44.2,
+        "7D": 65.0,
+        "30D": 66.9
       },
       "levels": {
         "24H": "COOL",
@@ -114,9 +114,9 @@
         "30D": "HOT"
       },
       "changes_pct": {
-        "24H": 0.21,
-        "7D": -3.49,
-        "30D": -6.7
+        "24H": 0.75,
+        "7D": -2.96,
+        "30D": -5.48
       },
       "evidence_coverage_pct": 100.0,
       "source": "INT multi-asset watchlist",
@@ -130,19 +130,19 @@
       "evidence_type": "INFERRED_ATTENTION",
       "heat_basis": "VERIFIED_MAPPING_PLUS_UNDERLYING_ACTIVITY",
       "scores": {
-        "24H": 50.1,
-        "7D": 65.3,
-        "30D": 70.9
+        "24H": 52.1,
+        "7D": 63.7,
+        "30D": 68.0
       },
       "levels": {
         "24H": "WATCH",
-        "7D": "HOT",
+        "7D": "WATCH",
         "30D": "HOT"
       },
       "changes_pct": {
-        "24H": 0.18,
-        "7D": -4.43,
-        "30D": -7.43
+        "24H": 1.04,
+        "7D": -3.61,
+        "30D": -5.84
       },
       "evidence_coverage_pct": 36.7,
       "source": "INT verified tokenization mapping + live underlying watchlist",
@@ -156,9 +156,9 @@
       "evidence_type": "OBSERVED_MARKET_ACTIVITY",
       "heat_basis": "NON_POLITICAL_TRENDING_VOLUME_LIQUIDITY",
       "scores": {
-        "24H": 80.8,
-        "7D": 80.8,
-        "30D": 80.8
+        "24H": 80.7,
+        "7D": 80.7,
+        "30D": 80.7
       },
       "levels": {
         "24H": "VERY_HOT",
@@ -174,8 +174,8 @@
       "source": "P02 deterministic topic intelligence",
       "activity": {
         "top_nonpolitical_markets": 10,
-        "volume_usd": 2010007.48,
-        "liquidity_usd": 3129952.48
+        "volume_usd": 1792839.14,
+        "liquidity_usd": 4078956.56
       },
       "note_zh": "僅衡量非政治市場的活動與注意力，不預測事件結果。",
       "note_en": "Measures non-political market activity/attention only; it does not predict outcomes."
