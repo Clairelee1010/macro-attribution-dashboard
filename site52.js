@@ -1,6 +1,6 @@
 // V52 • optional settings. Leave blank until confirmed.
 const CLAIRE52={x:'ClaireLee_1010', ga:'G-STNZQX5QDK'};
-(()=>{
+(()=>{if(window.frameElement)return;
 const id=CLAIRE52.ga,ready=/^G-[A-Z0-9]+$/.test(id),key='claire.v52.',path=location.pathname.split('/').pop()||'index.html'
 const get=k=>{try{return localStorage.getItem(key+k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(key+k,v);return true}catch{return false}}
 const consent=()=>get('choice')===(ready?id:'demo')
@@ -95,7 +95,7 @@ addEventListener('storage',e=>{if((e.key===key+'choice'||!e.key)&&!consent()){cl
 function init(){
  view()
  const button=document.createElement('button');button.textContent='統計設定 · Privacy';button.style.cssText='display:block;margin:16px auto;padding:8px 14px;border-radius:30px;color:#4c4190;background:#f2efff;border:1px solid #c8bff7;cursor:pointer;font:13px system-ui';button.onclick=settings;button.id='usage551';const localize=()=>button.textContent=en()?'Analytics settings':'統計設定';localize();new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.body.append(button)
- if(!['index.html','islands.html','pulse.html'].includes(path)&&!consent()&&get('choice')!=='no'&&ready&&path!=='flow.html')settings()
+ if(!['index.html','islands.html','pulse.html','school.html'].includes(path)&&!consent()&&get('choice')!=='no'&&ready&&path!=='flow.html')settings()
  if(path==='play.html'||path==='school.html'){
  function sync(){const nav=document.querySelector('.w3-main .w3-links');if(nav&&!nav.querySelector('[data-author],a[href$="author.html"]')){const link=document.createElement('a');link.dataset.author='1';link.href='author.html';link.textContent=nav.textContent.includes('More')?'Author':'作者';nav.append(link)}}
  sync();new MutationObserver(sync).observe(document.body,{subtree:true,childList:true})
