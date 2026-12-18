@@ -1,9 +1,9 @@
 from pathlib import Path
 
-HTML = Path("index.html").read_text(encoding="utf-8")
+HTML = Path("p01/index.html").read_text(encoding="utf-8")
 
 def test_product_title():
-    assert "Macro & Web3 Risk Intelligence Engine" in HTML
+    assert "P01 v1.0" in HTML
 
 def test_intelligence_contract():
     assert "dashboard_data.json" in HTML

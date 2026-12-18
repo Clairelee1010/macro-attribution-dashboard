@@ -42,6 +42,7 @@ def main():
  pdoc=load("polymarket_markets.json"); kdoc=load("kalshi_markets.json")
  pdoc["markets"]=merge(pdoc.get("markets",[]),pnorm)
  kdoc["markets"]=merge(kdoc.get("markets",[]),knorm)
+ pdoc["market_count"]=len(pdoc["markets"]); kdoc["market_count"]=len(kdoc["markets"])
  (DATA/"polymarket_markets.json").write_text(json.dumps(pdoc,ensure_ascii=False,indent=2),encoding="utf-8")
  (DATA/"kalshi_markets.json").write_text(json.dumps(kdoc,ensure_ascii=False,indent=2),encoding="utf-8")
  report={"polymarket_search_events":len(pevents),"polymarket_topic_markets":len(pnorm),

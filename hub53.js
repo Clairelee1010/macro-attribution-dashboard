@@ -1,6 +1,6 @@
 (()=>{
 const $=x=>document.querySelector(x),get=k=>{try{return localStorage.getItem(k)}catch{}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}}
-let en=get('claire.site.language')==='en',lang=(a,b)=>en?b:a,stage=$('#stage'),info=$('#info'),mode='',focus=-1,paused=false,city,busy=false,fail=false,quotes={},timer
+let en=get('claire.site.language')==='en',lang=(a,b)=>en?b:a,stage=$('#stage'),info=$('#info'),mode='',focus=-1,paused=false,city,busy=false,fail=false,failureReason="",quotes={},timer
 const stops=[
 ['市場行情','Prices','explore.html#market','比特幣塔上的線圖是裝飾。進入行情頁，找出 BTC 的報價時間。','The tower chart is decorative. Check when BTC was last quoted.'],
 ['事件預測','Predictions','explore.html#events','到預測站先選答案，再看看市場怎麼定價。','Pick an answer before revealing the market price.'],
@@ -18,7 +18,7 @@ function update(){
  if(focus>=0){const s=stops[focus];$('#info strong').textContent='0'+(focus+1)+' / '+s[+en];$('#info p').textContent=s[3+Number(en)];$('#info a').textContent=lang('進入街區 →','Open district →');$('#info a').href=s[2]}
  $('#tour').textContent=mode==='flight'?lang('結束導覽','End tour'):lang('✈　城市飛行導覽','✈　City flight')
  $('#pause').textContent=paused?lang('▷　繼續','▷　Resume'):lang('Ⅱ　暫停','Ⅱ　Pause')
- $('#status').textContent=fail?lang('3D 無法載入，已切換為靜態模式','3D unavailable · Static mode'):mode==='still'?lang('靜態模式 · 點選街區直接進入','Static · Open any district'):lang('點選建築或路標探索 · 城市圖表為示意','Select a building or marker · Decorative city charts')
+ $('#status').dataset.failureReason=failureReason;$('#status').textContent=fail?lang('3D 無法載入，已切換為靜態模式','3D unavailable · Static mode'):mode==='still'?lang('靜態模式 · 點選街區直接進入','Static · Open any district'):lang('點選建築或路標探索 · 城市圖表為示意','Select a building or marker · Decorative city charts')
  document.body.classList.toggle('stop',paused||mode==='still')
  paint()
 }
@@ -36,14 +36,17 @@ $('#lang').onclick=()=>{en=!en;if(window.Web3Nav)Web3Nav.write(en?'en':'zh');els
 document.addEventListener('click',e=>document.querySelectorAll('details').forEach(d=>{if(d!==e.target.closest('summary')?.parentElement)d.open=false}))
 function schedule(){clearTimeout(timer);if(mode==='flight'&&!paused&&!document.hidden&&city)timer=setTimeout(()=>focus===4?setMode('free'):select(focus+1,true),8500)}
 function select(i,auto){mode=auto?'flight':'free';focus=i;city?.focus(i);if(i>=0)window.claireTrack?.('district_view','district_'+(i+1));update();schedule()}
-function fallback(){fail=true;setMode('still')}
+function fallback(reason='INITIALIZATION_FAILED'){fail=true;failureReason=reason;stage.dataset.cityFailure=reason;city?.pause(true);city=null;setMode('still')}
 function setMode(k){
  mode=k;focus=k==='flight'?0:-1;clearTimeout(timer)
  stage.classList.toggle('still',k==='still');$('#loading').hidden=k==='still'||!!city
  buttons.forEach(b=>{b.style.left=b.style.top='';b.hidden=false})
  if(k==='still'){city?.pause(true);update();return}
+ if(fail){fail=false;failureReason='';delete stage.dataset.cityFailure}
  if(!city&&!busy){
- busy=true;const s=document.createElement('script');s.src='city53.js';s.onerror=()=>{busy=false;fallback()};s.onload=()=>{busy=false;try{city=window.createCity($('#view'),buttons,i=>select(i,false));fail=false;setMode(mode)}catch(err){console.error(err);fallback()}};document.head.append(s)
+ busy=true;
+ const start=()=>{busy=false;if(mode==='still')return;try{city=window.createCity($('#view'),buttons,i=>select(i,false));if(!city)throw Error('City initialization returned no instance');fail=false;failureReason='';delete stage.dataset.cityFailure;setMode(mode)}catch(err){console.warn('City initialization unavailable',err);fallback('WEBGL_INITIALIZATION_FAILED')}};
+ if(typeof window.createCity==='function')start();else{const s=document.createElement('script');s.src='city53.js';s.onerror=()=>{busy=false;s.remove();fallback('SCRIPT_LOAD_FAILED')};s.onload=start;document.head.append(s)}
  }
  if(city){city.pause(paused||document.hidden);select(focus,k==='flight')}
  update()
@@ -56,7 +59,7 @@ $('#next').onclick=()=>focus===4?setMode('free'):select(focus+1,mode==='flight')
 $('#pause').onclick=()=>{paused=!paused;city?.pause(paused);update();schedule()}
 document.addEventListener('visibilitychange',()=>{city?.pause(document.hidden||mode==='still'||paused);schedule()})
 addEventListener('keydown',e=>{if(e.key==='Escape'&&focus>=0)setMode('free')})
-$('#view').addEventListener('webglcontextlost',fallback)
+$('#view').addEventListener('webglcontextlost',e=>{e.preventDefault();fallback('WEBGL_CONTEXT_LOST')});
 setMode((get('city53.static')|| (matchMedia('(prefers-reduced-motion: reduce)').matches?'yes':'no'))==='yes'?'still':'free')
 refresh();setInterval(()=>{if(!document.hidden)refresh()},300000)
 })()

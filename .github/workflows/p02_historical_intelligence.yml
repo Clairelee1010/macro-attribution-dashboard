@@ -36,7 +36,15 @@ jobs:
           test -f data/p02/discrepancies.json
           test -f data/p02/p01_context.json
           test -f data/p02/dashboard_payload.json
-          echo "PASS P02-009 upstream inputs"
+          python - <<'PYCODE'
+          import json, hashlib
+          from pathlib import Path
+          d=Path("data/p02")
+          manifest=json.loads((d/"batch_manifest.json").read_text())
+          assert manifest["generation_id"] == json.loads((d/"dashboard_payload.json").read_text())["generation_id"]
+          assert manifest["sha256"] and all(hashlib.sha256((d/n).read_bytes()).hexdigest()==v for n,v in manifest["sha256"].items())
+          PYCODE
+          echo "PASS P02-009 same-generation upstream inputs"
       - name: Capture historical snapshot
         run: python p02/historical_snapshot.py
       - name: Build historical intelligence

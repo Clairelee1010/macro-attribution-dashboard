@@ -32,5 +32,5 @@ def test_frontend_has_no_legacy_recommendation_or_execution_labels():
     html=Path("index.html").read_text(encoding="utf-8")
     assert "RECOMMENDED US EQUITIES" not in html
     assert "Soft Robi Execution Log:" not in html
-    assert "market_intelligence_feed.json" in html
-    assert "OFFICIAL_COMPANY_SOURCE" in html
+    assert "market_intelligence_feed" in Path("explore.html").read_text(encoding="utf-8")
+    assert "OFFICIAL_COMPANY_SOURCE" in Path("p01/index.html").read_text(encoding="utf-8")

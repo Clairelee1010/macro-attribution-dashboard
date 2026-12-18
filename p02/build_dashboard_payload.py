@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """P02-007/008 data builder for the static GitHub Pages dashboard."""
 from __future__ import annotations
-import json, sys
+import json, sys, hashlib
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -40,8 +40,13 @@ def main():
     topic_intelligence["discovery_category_counts"] = discovery.get("category_counts", {})
     topic_intelligence["discovery_candidate_count"] = discovery.get("selected_count", len(discovery.get("markets", [])))
 
+    # Same-generation fingerprint is derived from actual collected inputs, not wall-clock freshness.
+    generation_id=hashlib.sha256(json.dumps([poly,kalshi,canonical,discrepancies,discovery],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    topic_intelligence["generation_id"]=generation_id
     payload={
         "product":"P02",
+        "generation_id":generation_id,
+        "comparability_policy":"EXACT_TERMS_TIME_OUTCOME_OR_NO_MATCH",
         "version":"P02-v1.0",
         "generated_at":datetime.now(timezone.utc).isoformat().replace("+00:00","Z"),
         "execution_allowed":False,
@@ -72,7 +77,11 @@ def main():
     }
 
     out=data/"dashboard_payload.json"
+    (data/"topic_intelligence.json").write_text(json.dumps(topic_intelligence,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     out.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    filenames=("polymarket_markets.json","kalshi_markets.json","canonical_events.json","discrepancies.json","p01_context.json","category_discovery.json","venue_topic_discovery.json","topic_intelligence.json","dashboard_payload.json")
+    manifest={"generation_id":generation_id,"generated_at":payload["generated_at"],"counts":payload["summary"],"sha256":{name:hashlib.sha256((data/name).read_bytes()).hexdigest() for name in filenames if (data/name).exists()}}
+    (data/"batch_manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print("P02 BATCH B")
     print("P02-007 Trust & Security     PASS")
     print(f"Trust Status                 {trust['status']}")

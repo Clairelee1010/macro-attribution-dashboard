@@ -103,8 +103,8 @@ def normalize_market(market: dict[str, Any], retrieved_at: datetime) -> dict[str
     volume_24h = as_float(first_present(market, "volume24hr", "volume24h"))
 
     question = str(market.get("question") or "").strip()
-    end_date = first_present(market, "endDateIso", "endDate")
-    start_date = first_present(market, "startDateIso", "startDate")
+    end_date = first_present(market, "endDate", "endDateIso")
+    start_date = first_present(market, "startDate", "startDateIso")
 
     required_ok = bool(market_id and question and probability is not None)
     data_quality = "PASS" if required_ok else "WARN"
@@ -124,8 +124,8 @@ def normalize_market(market: dict[str, Any], retrieved_at: datetime) -> dict[str
         "spread": spread,
         "market_open_time": start_date,
         "market_close_time": end_date,
-        "resolution_source": None,
-        "resolution_rules": None,
+        "resolution_source": market.get("resolutionSource") or None,
+        "resolution_rules": market.get("description") or None,
         "source_url": source_url(market),
         "retrieved_at": iso_z(retrieved_at),
         "freshness": "FRESH",

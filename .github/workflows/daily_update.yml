@@ -20,6 +20,8 @@ on:
       - 'dashboard_data.json'
       - 'pipeline_status.json'
       - 'market_intelligence_feed.json'
+      - 'data/v57/**'
+      - 'data/v58/**'
 
 permissions:
   contents: write
@@ -108,6 +110,10 @@ jobs:
               "| generated_at:",
               feed.get("generated_at"),
           )
+          sources = feed.get("sources", [])
+          failed = sum(x.get("status") != "OK" for x in sources)
+          if failed or not sources:
+              print(f"::warning::News coverage degraded: {failed}/{len(sources)} sources unavailable or unknown. See market_intelligence_feed.json.")
           print("PASS: P01-010 + P01-NEWS-001 production artifacts are valid JSON")
           PY
 

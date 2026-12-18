@@ -9,6 +9,21 @@ from __future__ import annotations
 import re
 from difflib import SequenceMatcher
 from typing import Any
+from datetime import datetime
+
+def normalized(text):
+    return " ".join(str(text or "").casefold().split())
+
+def contract_key(m):
+    """Only verified equivalent published terms, explicit time and YES outcome qualify."""
+    q, rules = normalized(m.get("question")), normalized(m.get("resolution_rules"))
+    close = m.get("market_close_time") or ""
+    try:
+        dt = datetime.fromisoformat(close.replace("Z", "+00:00"))
+        if dt.tzinfo is None: return None
+    except (ValueError, AttributeError): return None
+    if not q or not rules or m.get("outcome") != "YES" or m.get("data_quality") != "PASS": return None
+    return (q, rules, dt, normalized(m.get("resolution_source")))
 
 STOPWORDS = {
     "a","an","the","is","are","will","would","be","to","of","in","on","at","by",
@@ -51,19 +66,18 @@ def comparability_label(score: float) -> str:
 
 def match_markets(polymarket: list[dict], kalshi: list[dict]) -> list[dict]:
     candidates = []
+    indexed = {}
+    for k in kalshi:
+        key = contract_key(k)
+        if key is not None:
+            indexed.setdefault(key, []).append(k)
     for p in polymarket:
-        best = None
-        for k in kalshi:
-            score = comparability_score(p, k)
-            if best is None or score > best["comparability_score"]:
-                best = {
-                    "polymarket": p,
-                    "kalshi": k,
-                    "comparability_score": score,
-                    "comparability": comparability_label(score),
-                }
-        if best and best["comparability"] != "NOT_COMPARABLE":
-            candidates.append(best)
+        key = contract_key(p)
+        if key is None: continue
+        options = indexed.get(key, [])
+        if len(options) == 1:
+            candidates.append({"polymarket": p, "kalshi": options[0],
+                               "comparability_score": 1.0, "comparability": "HIGH"})
 
     # One Kalshi market may only be assigned once; highest confidence wins.
     candidates.sort(key=lambda x: x["comparability_score"], reverse=True)
@@ -90,8 +104,8 @@ def match_markets(polymarket: list[dict], kalshi: list[dict]) -> list[dict]:
             "comparability": c["comparability"],
             "comparability_score": c["comparability_score"],
             "reasons": [
-                "DETERMINISTIC_LEXICAL_SIMILARITY",
-                "DATE_ALIGNMENT_CHECK",
+                "EXACT_QUESTION_AND_PUBLISHED_RULES",
+                "EXACT_TIME_AND_YES_OUTCOME",
                 "MANUAL_REVIEW_REQUIRED_BEFORE_EXECUTION"
             ],
         })

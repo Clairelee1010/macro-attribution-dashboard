@@ -1,0 +1,51 @@
+name: V57 V58 Research Data
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+    inputs:
+      enable_ai:
+        description: 'Generate AI headline drafts using configured V57 secret (may incur charges)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: v57-v58-data-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Build headline evidence and optional AI drafts
+        env:
+          V57_GEMINI_API_KEY: ${{ secrets.V57_GEMINI_API_KEY }}
+          V57_GEMINI_MODEL: ${{ vars.V57_GEMINI_MODEL }}
+          ENABLE_AI: ${{ inputs.enable_ai || (github.event_name == 'schedule' && vars.V57_ENABLE_SCHEDULED_AI == 'true') }}
+        run: |
+          if [ "$ENABLE_AI" = "true" ]; then
+            python news_research.py --snapshot data/v57/source_feed.json --ai
+          else
+            python news_research.py --snapshot data/v57/source_feed.json
+          fi
+      - name: Fetch read-only Web3 datasets
+        run: python web3_real_data.py
+      - name: Commit only V57 and V58 snapshots
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/v57/source_feed.json data/v57/news_research.json data/v58/web3_real_data.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update V57/V58 snapshots [skip ci]"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

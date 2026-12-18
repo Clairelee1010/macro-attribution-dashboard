@@ -10,7 +10,7 @@ from p02.p01_context import build_p01_context
 def market(venue,id,q,p):
     return {
         "venue":venue,"venue_market_id":id,"question":q,"implied_probability":p,
-        "market_close_time":"2026-10-31T00:00:00Z","freshness":"FRESH","data_quality":"PASS"
+        "market_close_time":"2026-10-31T00:00:00Z","outcome":"YES","resolution_rules":"CPI above 3 percent per official report","freshness":"FRESH","data_quality":"PASS"
     }
 
 def test_similarity():
@@ -34,3 +34,9 @@ def test_p01_bridge_is_read_only():
     c=build_p01_context(ROOT)
     assert c["mode"]=="READ_ONLY"
     assert c["p01_modified"] is False
+
+def test_missing_or_different_terms_and_deadlines_never_match():
+    p=market("polymarket","p1","Will CPI be above 3 percent?",0.62)
+    k=market("kalshi","k1",p["question"],0.55)
+    for diff in ({"market_close_time":"2026-11-01T00:00:00Z"},{"resolution_rules":None},{"resolution_rules":"Different source"},{"outcome":"NO"},{"data_quality":"WARN"}):
+        assert match_markets([p],[{**k,**diff}]) == []

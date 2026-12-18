@@ -88,7 +88,10 @@ function settings(){
  if(!set('choice',v==='yes'?(ready?id:'demo'):'no')){alert('Storage unavailable / 無法儲存設定');return}
  if(v==='no'){clearVisit();localStorage.removeItem(key+'visits');if(ready)window['ga-disable-'+id]=true}
  if(v==='yes'&&path!=='flow.html'){view();return}location.reload()}
- document.body.append(d);d.showModal()
+ document.body.append(d);
+ if(typeof d.showModal==='function'){try{d.showModal();return}catch{}}
+ d.setAttribute('open','');d.setAttribute('role','dialog');d.setAttribute('aria-label',en()?'Usage settings':'統計設定');
+ d.querySelector('form').addEventListener('submit',e=>{e.preventDefault();d.returnValue=e.submitter?.value||'cancel';d.onclose()})
 }
 window.claireSettings=settings
 addEventListener('storage',e=>{if((e.key===key+'choice'||!e.key)&&!consent()){clearVisit();if(active)location.reload()}})
