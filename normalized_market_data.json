@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "source_schema_version": "2.0",
-  "generated_at": "2026-12-18T08:19:40.872979+00:00",
+  "generated_at": "2026-12-19T05:50:27.709378+00:00",
   "expected_metrics": [
     "US10Y",
     "DXY",
@@ -15,11 +15,11 @@
       "canonical_name": "US 10-Year Treasury Yield",
       "category": "MACRO",
       "raw": {
-        "value": 4.9,
+        "value": 4.979,
         "unit": "%"
       },
       "normalized": {
-        "value": 0.049,
+        "value": 0.04979,
         "unit": "DECIMAL",
         "precision": 8
       },
@@ -29,13 +29,13 @@
         "deterministic": true
       },
       "provenance": {
-        "ticker": "DGS10",
-        "source": "FRED / Federal Reserve Board H.15",
-        "source_type": "PRIMARY",
-        "observed_at": "2026-12-16T00:00:00+00:00",
-        "fetched_at": "2026-12-18T08:19:40.423889+00:00",
+        "ticker": "^TNX",
+        "source": "Yahoo Finance via yfinance",
+        "source_type": "FALLBACK",
+        "observed_at": "2026-12-18T06:00:00+00:00",
+        "fetched_at": "2026-12-19T05:50:27.383073+00:00",
         "status": "FRESH",
-        "error": null
+        "error": "Primary FRED failed; fallback used: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
       }
     },
     {
@@ -43,11 +43,11 @@
       "canonical_name": "US Dollar Index",
       "category": "FX",
       "raw": {
-        "value": 106.077,
+        "value": 106.29,
         "unit": "INDEX"
       },
       "normalized": {
-        "value": 106.077,
+        "value": 106.29,
         "unit": "INDEX",
         "precision": 6
       },
@@ -61,7 +61,7 @@
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
         "observed_at": "2026-12-18T05:00:00+00:00",
-        "fetched_at": "2026-12-18T08:19:40.578673+00:00",
+        "fetched_at": "2026-12-19T05:50:27.506088+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -71,11 +71,11 @@
       "canonical_name": "CBOE Volatility Index",
       "category": "RISK",
       "raw": {
-        "value": 20.38,
+        "value": 17.39,
         "unit": "INDEX"
       },
       "normalized": {
-        "value": 20.38,
+        "value": 17.39,
         "unit": "INDEX",
         "precision": 6
       },
@@ -88,8 +88,8 @@
         "ticker": "^VIX",
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-17T06:00:00+00:00",
-        "fetched_at": "2026-12-18T08:19:40.622617+00:00",
+        "observed_at": "2026-12-18T06:00:00+00:00",
+        "fetched_at": "2026-12-19T05:50:27.566497+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -99,11 +99,11 @@
       "canonical_name": "Bitcoin",
       "category": "CRYPTO",
       "raw": {
-        "value": 44749.3417,
+        "value": 47060.6182,
         "unit": "USD"
       },
       "normalized": {
-        "value": 44749.3417,
+        "value": 47060.6182,
         "unit": "USD",
         "precision": 4
       },
@@ -116,8 +116,8 @@
         "ticker": "BTC-USD",
         "source": "CoinGecko Public API",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-18T08:18:10+00:00",
-        "fetched_at": "2026-12-18T08:19:40.736315+00:00",
+        "observed_at": "2026-12-19T05:48:40+00:00",
+        "fetched_at": "2026-12-19T05:50:27.651875+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -127,11 +127,11 @@
       "canonical_name": "Ethereum",
       "category": "CRYPTO",
       "raw": {
-        "value": 1429.4436,
+        "value": 1566.4221,
         "unit": "USD"
       },
       "normalized": {
-        "value": 1429.4436,
+        "value": 1566.4221,
         "unit": "USD",
         "precision": 4
       },
@@ -144,8 +144,8 @@
         "ticker": "ETH-USD",
         "source": "CoinGecko Public API",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-18T08:18:00+00:00",
-        "fetched_at": "2026-12-18T08:19:40.872234+00:00",
+        "observed_at": "2026-12-19T05:48:40+00:00",
+        "fetched_at": "2026-12-19T05:50:27.708746+00:00",
         "status": "FRESH",
         "error": null
       }

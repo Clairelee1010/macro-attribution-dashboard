@@ -2,27 +2,27 @@
   "schema_version": "5.0",
   "source_schema_version": "3.0",
   "quality_schema_version": "4.0",
-  "generated_at": "2026-12-18T08:19:40.872979+00:00",
+  "generated_at": "2026-12-19T05:50:27.709378+00:00",
   "engine": "P01-005",
   "rules_version": "1.0",
   "signals": [
     {
       "metric_id": "US10Y",
-      "signal_id": "DATA_QUALITY_GATE_FAILED",
-      "direction": "UNKNOWN",
-      "strength": "UNKNOWN",
-      "confidence": 0.75,
-      "value": 0.049,
+      "signal_id": "ELEVATED_YIELD",
+      "direction": "RISK_OFF",
+      "strength": "MODERATE",
+      "confidence": 0.9,
+      "value": 0.04979,
       "unit": "DECIMAL",
       "evidence": {
-        "data_quality_gate": "BLOCKED",
-        "source": "FRED / Federal Reserve Board H.15",
-        "source_type": "PRIMARY",
+        "data_quality_gate": "PASS",
+        "source": "Yahoo Finance via yfinance",
+        "source_type": "FALLBACK",
         "quality_reasons": [
-          "STALE_OBSERVATION"
+          "FALLBACK_SOURCE_USED"
         ]
       },
-      "reason": "DATA_QUALITY_GATE_FAILED"
+      "reason": null
     },
     {
       "metric_id": "DXY",
@@ -30,7 +30,7 @@
       "direction": "RISK_OFF",
       "strength": "STRONG",
       "confidence": 1.0,
-      "value": 106.077,
+      "value": 106.29,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -46,7 +46,7 @@
       "direction": "NEUTRAL",
       "strength": "WEAK",
       "confidence": 1.0,
-      "value": 20.38,
+      "value": 17.39,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -62,7 +62,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 44749.3417,
+      "value": 47060.6182,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -78,7 +78,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 1429.4436,
+      "value": 1566.4221,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -92,9 +92,9 @@
   "summary": {
     "total": 5,
     "risk_on": 0,
-    "risk_off": 1,
+    "risk_off": 2,
     "neutral": 1,
-    "unknown": 3
+    "unknown": 2
   },
   "semantics": {
     "confidence": "Evidence reliability for signal classification; not probability of a market outcome.",
