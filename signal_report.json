@@ -2,59 +2,63 @@
   "schema_version": "5.0",
   "source_schema_version": "3.0",
   "quality_schema_version": "4.0",
-  "generated_at": "2026-12-19T05:50:27.709378+00:00",
+  "generated_at": "2026-12-20T05:47:02.760025+00:00",
   "engine": "P01-005",
   "rules_version": "1.0",
   "signals": [
     {
       "metric_id": "US10Y",
-      "signal_id": "ELEVATED_YIELD",
-      "direction": "RISK_OFF",
-      "strength": "MODERATE",
-      "confidence": 0.9,
-      "value": 0.04979,
+      "signal_id": "DATA_QUALITY_GATE_FAILED",
+      "direction": "UNKNOWN",
+      "strength": "UNKNOWN",
+      "confidence": 0.75,
+      "value": 0.0499,
       "unit": "DECIMAL",
       "evidence": {
-        "data_quality_gate": "PASS",
-        "source": "Yahoo Finance via yfinance",
-        "source_type": "FALLBACK",
+        "data_quality_gate": "BLOCKED",
+        "source": "FRED / Federal Reserve Board H.15",
+        "source_type": "PRIMARY",
         "quality_reasons": [
-          "FALLBACK_SOURCE_USED"
+          "STALE_OBSERVATION"
         ]
       },
-      "reason": null
+      "reason": "DATA_QUALITY_GATE_FAILED"
     },
     {
       "metric_id": "DXY",
-      "signal_id": "STRONG_DOLLAR",
-      "direction": "RISK_OFF",
-      "strength": "STRONG",
-      "confidence": 1.0,
+      "signal_id": "DATA_QUALITY_GATE_FAILED",
+      "direction": "UNKNOWN",
+      "strength": "UNKNOWN",
+      "confidence": 0.75,
       "value": 106.29,
       "unit": "INDEX",
       "evidence": {
-        "data_quality_gate": "PASS",
+        "data_quality_gate": "BLOCKED",
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
-        "quality_reasons": []
+        "quality_reasons": [
+          "STALE_OBSERVATION"
+        ]
       },
-      "reason": null
+      "reason": "DATA_QUALITY_GATE_FAILED"
     },
     {
       "metric_id": "VIX",
-      "signal_id": "NORMAL_VOLATILITY",
-      "direction": "NEUTRAL",
-      "strength": "WEAK",
-      "confidence": 1.0,
+      "signal_id": "DATA_QUALITY_GATE_FAILED",
+      "direction": "UNKNOWN",
+      "strength": "UNKNOWN",
+      "confidence": 0.75,
       "value": 17.39,
       "unit": "INDEX",
       "evidence": {
-        "data_quality_gate": "PASS",
+        "data_quality_gate": "BLOCKED",
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
-        "quality_reasons": []
+        "quality_reasons": [
+          "STALE_OBSERVATION"
+        ]
       },
-      "reason": null
+      "reason": "DATA_QUALITY_GATE_FAILED"
     },
     {
       "metric_id": "BTC",
@@ -62,7 +66,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 47060.6182,
+      "value": 46374.8088,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -78,7 +82,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 1566.4221,
+      "value": 1542.6524,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -92,9 +96,9 @@
   "summary": {
     "total": 5,
     "risk_on": 0,
-    "risk_off": 2,
-    "neutral": 1,
-    "unknown": 2
+    "risk_off": 0,
+    "neutral": 0,
+    "unknown": 5
   },
   "semantics": {
     "confidence": "Evidence reliability for signal classification; not probability of a market outcome.",

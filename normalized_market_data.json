@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "source_schema_version": "2.0",
-  "generated_at": "2026-12-19T05:50:27.709378+00:00",
+  "generated_at": "2026-12-20T05:47:02.760025+00:00",
   "expected_metrics": [
     "US10Y",
     "DXY",
@@ -15,11 +15,11 @@
       "canonical_name": "US 10-Year Treasury Yield",
       "category": "MACRO",
       "raw": {
-        "value": 4.979,
+        "value": 4.99,
         "unit": "%"
       },
       "normalized": {
-        "value": 0.04979,
+        "value": 0.0499,
         "unit": "DECIMAL",
         "precision": 8
       },
@@ -29,13 +29,13 @@
         "deterministic": true
       },
       "provenance": {
-        "ticker": "^TNX",
-        "source": "Yahoo Finance via yfinance",
-        "source_type": "FALLBACK",
-        "observed_at": "2026-12-18T06:00:00+00:00",
-        "fetched_at": "2026-12-19T05:50:27.383073+00:00",
+        "ticker": "DGS10",
+        "source": "FRED / Federal Reserve Board H.15",
+        "source_type": "PRIMARY",
+        "observed_at": "2026-12-17T00:00:00+00:00",
+        "fetched_at": "2026-12-20T05:47:02.311286+00:00",
         "status": "FRESH",
-        "error": "Primary FRED failed; fallback used: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+        "error": null
       }
     },
     {
@@ -61,7 +61,7 @@
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
         "observed_at": "2026-12-18T05:00:00+00:00",
-        "fetched_at": "2026-12-19T05:50:27.506088+00:00",
+        "fetched_at": "2026-12-20T05:47:02.547438+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -89,7 +89,7 @@
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
         "observed_at": "2026-12-18T06:00:00+00:00",
-        "fetched_at": "2026-12-19T05:50:27.566497+00:00",
+        "fetched_at": "2026-12-20T05:47:02.598055+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -99,11 +99,11 @@
       "canonical_name": "Bitcoin",
       "category": "CRYPTO",
       "raw": {
-        "value": 47060.6182,
+        "value": 46374.8088,
         "unit": "USD"
       },
       "normalized": {
-        "value": 47060.6182,
+        "value": 46374.8088,
         "unit": "USD",
         "precision": 4
       },
@@ -116,8 +116,8 @@
         "ticker": "BTC-USD",
         "source": "CoinGecko Public API",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-19T05:48:40+00:00",
-        "fetched_at": "2026-12-19T05:50:27.651875+00:00",
+        "observed_at": "2026-12-20T05:45:40+00:00",
+        "fetched_at": "2026-12-20T05:47:02.661214+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -127,11 +127,11 @@
       "canonical_name": "Ethereum",
       "category": "CRYPTO",
       "raw": {
-        "value": 1566.4221,
+        "value": 1542.6524,
         "unit": "USD"
       },
       "normalized": {
-        "value": 1566.4221,
+        "value": 1542.6524,
         "unit": "USD",
         "precision": 4
       },
@@ -144,8 +144,8 @@
         "ticker": "ETH-USD",
         "source": "CoinGecko Public API",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-19T05:48:40+00:00",
-        "fetched_at": "2026-12-19T05:50:27.708746+00:00",
+        "observed_at": "2026-12-20T05:45:20+00:00",
+        "fetched_at": "2026-12-20T05:47:02.759720+00:00",
         "status": "FRESH",
         "error": null
       }

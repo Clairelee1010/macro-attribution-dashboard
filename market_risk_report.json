@@ -1,36 +1,32 @@
 {
   "schema_version": "8.0",
   "source_schema_version": "7.0",
-  "generated_at": "2026-12-19T05:50:27.709378+00:00",
+  "generated_at": "2026-12-20T05:47:02.760025+00:00",
   "engine": "P01-008",
   "rules_version": "1.0",
-  "regime": "RISK_OFF",
-  "risk_score": 100,
+  "regime": "UNKNOWN",
+  "risk_score": 80.0,
   "risk_level": "HIGH",
-  "confidence": 0.2088,
-  "evidence_coverage": 0.6,
-  "risk_drivers": [
-    {
-      "metric_id": "DXY",
-      "signal_id": "STRONG_DOLLAR",
-      "direction": "RISK_OFF",
-      "strength": "STRONG",
-      "contribution_share": 0.5814,
-      "signal_confidence": 1.0,
-      "risk_impact": 17.442
-    },
-    {
-      "metric_id": "US10Y",
-      "signal_id": "ELEVATED_YIELD",
-      "direction": "RISK_OFF",
-      "strength": "MODERATE",
-      "contribution_share": 0.4186,
-      "signal_confidence": 0.9,
-      "risk_impact": 11.3022
-    }
-  ],
+  "confidence": 0,
+  "evidence_coverage": 0.0,
+  "risk_drivers": [],
   "protective_factors": [],
   "excluded": [
+    {
+      "metric_id": "US10Y",
+      "direction": "UNKNOWN",
+      "reason": "DATA_QUALITY_GATE_FAILED"
+    },
+    {
+      "metric_id": "DXY",
+      "direction": "UNKNOWN",
+      "reason": "DATA_QUALITY_GATE_FAILED"
+    },
+    {
+      "metric_id": "VIX",
+      "direction": "UNKNOWN",
+      "reason": "DATA_QUALITY_GATE_FAILED"
+    },
     {
       "metric_id": "BTC",
       "direction": "UNKNOWN",
@@ -43,10 +39,10 @@
     }
   ],
   "summary": {
-    "risk_driver_count": 2,
+    "risk_driver_count": 0,
     "protective_factor_count": 0,
-    "eligible_drivers": 3,
-    "excluded_signals": 2
+    "eligible_drivers": 0,
+    "excluded_signals": 5
   },
   "semantics": {
     "risk_score": "Deterministic composite assessment from current regime, attributed evidence, coverage, and confidence. Higher values indicate higher assessed market risk.",
