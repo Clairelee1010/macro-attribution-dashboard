@@ -1,14 +1,14 @@
 {
   "schema_version": "6.0",
   "source_schema_version": "5.0",
-  "generated_at": "2026-12-24T06:54:19.887108+00:00",
+  "generated_at": "2026-12-25T07:12:59.161282+00:00",
   "engine": "P01-006",
   "rules_version": "1.0",
-  "regime": "RISK_OFF",
-  "score": -0.7143,
-  "confidence": 0.4,
+  "regime": "NEUTRAL",
+  "score": -0.1111,
+  "confidence": 0.25,
   "coverage": 0.4,
-  "contradiction": false,
+  "contradiction": true,
   "drivers": [
     {
       "metric_id": "DXY",
@@ -21,25 +21,15 @@
     },
     {
       "metric_id": "VIX",
-      "direction": "NEUTRAL",
-      "strength": "WEAK",
-      "signal_id": "NORMAL_VOLATILITY",
+      "direction": "RISK_ON",
+      "strength": "MODERATE",
+      "signal_id": "LOW_VOLATILITY",
       "confidence": 1.0,
-      "weight": 0.6,
-      "weighted_score": 0.0
+      "weight": 1.2,
+      "weighted_score": 1.2
     }
   ],
-  "supporting": [
-    {
-      "metric_id": "DXY",
-      "direction": "RISK_OFF",
-      "strength": "STRONG",
-      "signal_id": "STRONG_DOLLAR",
-      "confidence": 1.0,
-      "weight": 1.5,
-      "weighted_score": -1.5
-    }
-  ],
+  "supporting": [],
   "contradicting": [],
   "excluded": [
     {
@@ -62,8 +52,8 @@
     "eligible_signals": 2,
     "excluded_signals": 3,
     "total_signals": 5,
-    "eligible_weight": 2.1,
-    "weighted_sum": -1.5
+    "eligible_weight": 2.7,
+    "weighted_sum": -0.3
   },
   "semantics": {
     "regime": [

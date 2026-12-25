@@ -1,19 +1,19 @@
 {
   "schema_version": "9.0",
   "source_schema_version": "8.0",
-  "generated_at": "2026-12-24T06:54:19.887108+00:00",
+  "generated_at": "2026-12-25T07:12:59.161282+00:00",
   "engine": "P01-009",
   "rules_version": "1.0",
-  "confidence_score": 0.6479,
+  "confidence_score": 0.4865,
   "confidence_level": "MEDIUM",
   "evidence_coverage": 0.4,
   "components": {
     "data_quality": 0.95,
     "evidence_coverage": 0.4,
     "source_reliability": 1.0,
-    "signal_agreement": 1.0,
-    "attribution_support": 0.16,
-    "risk_confidence": 0.064
+    "signal_agreement": 0.0,
+    "attribution_support": 0.1,
+    "risk_confidence": 0.04
   },
   "evidence": [
     {
@@ -27,22 +27,22 @@
       "evidence_id": "MARKET_REGIME",
       "upstream_engine": "P01-006",
       "artifact": "regime_report.json",
-      "status": "RISK_OFF",
-      "value": 0.4
+      "status": "NEUTRAL",
+      "value": 0.25
     },
     {
       "evidence_id": "ATTRIBUTION",
       "upstream_engine": "P01-007",
       "artifact": "attribution_report.json",
       "status": "AVAILABLE",
-      "value": 0.16
+      "value": 0.1
     },
     {
       "evidence_id": "MARKET_RISK",
       "upstream_engine": "P01-008",
       "artifact": "market_risk_report.json",
       "status": "HIGH",
-      "value": 0.064
+      "value": 0.04
     }
   ],
   "traceability": {

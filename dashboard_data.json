@@ -1,23 +1,23 @@
 {
   "schema_version": "10.0",
   "engine": "P01-010",
-  "generated_at": "2026-12-24T06:54:19.887108+00:00",
+  "generated_at": "2026-12-25T07:12:59.161282+00:00",
   "executive_summary": {
     "market_regime": {
-      "value": "RISK_OFF",
-      "score": -0.7143,
-      "confidence": 0.4,
+      "value": "NEUTRAL",
+      "score": -0.1111,
+      "confidence": 0.25,
       "coverage": 0.4
     },
     "market_risk": {
       "level": "HIGH",
-      "score": 100,
-      "confidence": 0.064,
+      "score": 68.34,
+      "confidence": 0.04,
       "evidence_coverage": 0.4
     },
     "evidence_confidence": {
       "level": "MEDIUM",
-      "score": 0.6479,
+      "score": 0.4865,
       "coverage": 0.4
     },
     "data_quality": {
@@ -57,7 +57,7 @@
       "direction": "RISK_OFF",
       "strength": "STRONG",
       "confidence": 1.0,
-      "value": 106.27,
+      "value": 106.06,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -69,11 +69,11 @@
     },
     {
       "metric_id": "VIX",
-      "signal_id": "NORMAL_VOLATILITY",
-      "direction": "NEUTRAL",
-      "strength": "WEAK",
+      "signal_id": "LOW_VOLATILITY",
+      "direction": "RISK_ON",
+      "strength": "MODERATE",
       "confidence": 1.0,
-      "value": 15.68,
+      "value": 14.82,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -89,7 +89,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 47587.7749,
+      "value": 49771.3169,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -105,7 +105,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 1539.8224,
+      "value": 1574.8967,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -118,14 +118,14 @@
   ],
   "signal_summary": {
     "total": 5,
-    "risk_on": 0,
+    "risk_on": 1,
     "risk_off": 1,
-    "neutral": 1,
+    "neutral": 0,
     "unknown": 3
   },
   "attribution": {
-    "confidence": 0.16,
-    "agreement": 1.0,
+    "confidence": 0.1,
+    "agreement": 0.0,
     "drivers": [
       {
         "metric_id": "DXY",
@@ -135,8 +135,19 @@
         "signal_confidence": 1.0,
         "weight": 1.5,
         "weighted_score": -1.5,
-        "contribution_share": 1.0,
-        "relation_to_regime": "SUPPORTING"
+        "contribution_share": 0.5556,
+        "relation_to_regime": "CONTEXT"
+      },
+      {
+        "metric_id": "VIX",
+        "signal_id": "LOW_VOLATILITY",
+        "direction": "RISK_ON",
+        "strength": "MODERATE",
+        "signal_confidence": 1.0,
+        "weight": 1.2,
+        "weighted_score": 1.2,
+        "contribution_share": 0.4444,
+        "relation_to_regime": "CONTEXT"
       }
     ],
     "excluded": [
@@ -163,12 +174,22 @@
       "signal_id": "STRONG_DOLLAR",
       "direction": "RISK_OFF",
       "strength": "STRONG",
-      "contribution_share": 1.0,
+      "contribution_share": 0.5556,
       "signal_confidence": 1.0,
-      "risk_impact": 30.0
+      "risk_impact": 16.668
     }
   ],
-  "protective_factors": [],
+  "protective_factors": [
+    {
+      "metric_id": "VIX",
+      "signal_id": "LOW_VOLATILITY",
+      "direction": "RISK_ON",
+      "strength": "MODERATE",
+      "contribution_share": 0.4444,
+      "signal_confidence": 1.0,
+      "risk_impact": 13.332
+    }
+  ],
   "evidence": {
     "items": [
       {
@@ -182,22 +203,22 @@
         "evidence_id": "MARKET_REGIME",
         "upstream_engine": "P01-006",
         "artifact": "regime_report.json",
-        "status": "RISK_OFF",
-        "value": 0.4
+        "status": "NEUTRAL",
+        "value": 0.25
       },
       {
         "evidence_id": "ATTRIBUTION",
         "upstream_engine": "P01-007",
         "artifact": "attribution_report.json",
         "status": "AVAILABLE",
-        "value": 0.16
+        "value": 0.1
       },
       {
         "evidence_id": "MARKET_RISK",
         "upstream_engine": "P01-008",
         "artifact": "market_risk_report.json",
         "status": "HIGH",
-        "value": 0.064
+        "value": 0.04
       }
     ],
     "limitations": [
