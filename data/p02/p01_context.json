@@ -6,39 +6,30 @@
   "regime_report": {
     "schema_version": "6.0",
     "source_schema_version": "5.0",
-    "generated_at": "2026-12-25T07:12:59.161282+00:00",
+    "generated_at": "2026-12-26T06:52:35.437870+00:00",
     "engine": "P01-006",
     "rules_version": "1.0",
-    "regime": "NEUTRAL",
-    "score": -0.1111,
-    "confidence": 0.25,
-    "coverage": 0.4,
-    "contradiction": true,
-    "drivers": [
-      {
-        "metric_id": "DXY",
-        "direction": "RISK_OFF",
-        "strength": "STRONG",
-        "signal_id": "STRONG_DOLLAR",
-        "confidence": 1.0,
-        "weight": 1.5,
-        "weighted_score": -1.5
-      },
-      {
-        "metric_id": "VIX",
-        "direction": "RISK_ON",
-        "strength": "MODERATE",
-        "signal_id": "LOW_VOLATILITY",
-        "confidence": 1.0,
-        "weight": 1.2,
-        "weighted_score": 1.2
-      }
-    ],
+    "regime": "UNKNOWN",
+    "score": 0.0,
+    "confidence": 0.0,
+    "coverage": 0.0,
+    "contradiction": false,
+    "drivers": [],
     "supporting": [],
     "contradicting": [],
     "excluded": [
       {
         "metric_id": "US10Y",
+        "direction": "UNKNOWN",
+        "reason": "DATA_QUALITY_GATE_FAILED"
+      },
+      {
+        "metric_id": "DXY",
+        "direction": "UNKNOWN",
+        "reason": "DATA_QUALITY_GATE_FAILED"
+      },
+      {
+        "metric_id": "VIX",
         "direction": "UNKNOWN",
         "reason": "DATA_QUALITY_GATE_FAILED"
       },
@@ -54,11 +45,11 @@
       }
     ],
     "summary": {
-      "eligible_signals": 2,
-      "excluded_signals": 3,
+      "eligible_signals": 0,
+      "excluded_signals": 5,
       "total_signals": 5,
-      "eligible_weight": 2.7,
-      "weighted_sum": -0.3
+      "eligible_weight": 0,
+      "weighted_sum": 0
     },
     "semantics": {
       "regime": [
@@ -75,7 +66,7 @@
     "schema_version": "5.0",
     "source_schema_version": "3.0",
     "quality_schema_version": "4.0",
-    "generated_at": "2026-12-25T07:12:59.161282+00:00",
+    "generated_at": "2026-12-26T06:52:35.437870+00:00",
     "engine": "P01-005",
     "rules_version": "1.0",
     "signals": [
@@ -99,35 +90,39 @@
       },
       {
         "metric_id": "DXY",
-        "signal_id": "STRONG_DOLLAR",
-        "direction": "RISK_OFF",
-        "strength": "STRONG",
-        "confidence": 1.0,
+        "signal_id": "DATA_QUALITY_GATE_FAILED",
+        "direction": "UNKNOWN",
+        "strength": "UNKNOWN",
+        "confidence": 0.75,
         "value": 106.06,
         "unit": "INDEX",
         "evidence": {
-          "data_quality_gate": "PASS",
+          "data_quality_gate": "BLOCKED",
           "source": "Yahoo Finance via yfinance",
           "source_type": "PRIMARY",
-          "quality_reasons": []
+          "quality_reasons": [
+            "STALE_OBSERVATION"
+          ]
         },
-        "reason": null
+        "reason": "DATA_QUALITY_GATE_FAILED"
       },
       {
         "metric_id": "VIX",
-        "signal_id": "LOW_VOLATILITY",
-        "direction": "RISK_ON",
-        "strength": "MODERATE",
-        "confidence": 1.0,
+        "signal_id": "DATA_QUALITY_GATE_FAILED",
+        "direction": "UNKNOWN",
+        "strength": "UNKNOWN",
+        "confidence": 0.75,
         "value": 14.82,
         "unit": "INDEX",
         "evidence": {
-          "data_quality_gate": "PASS",
+          "data_quality_gate": "BLOCKED",
           "source": "Yahoo Finance via yfinance",
           "source_type": "PRIMARY",
-          "quality_reasons": []
+          "quality_reasons": [
+            "STALE_OBSERVATION"
+          ]
         },
-        "reason": null
+        "reason": "DATA_QUALITY_GATE_FAILED"
       },
       {
         "metric_id": "BTC",
@@ -135,7 +130,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 1.0,
-        "value": 49771.3169,
+        "value": 48908.2988,
         "unit": "USD",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -151,7 +146,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 1.0,
-        "value": 1574.8967,
+        "value": 1556.9659,
         "unit": "USD",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -164,10 +159,10 @@
     ],
     "summary": {
       "total": 5,
-      "risk_on": 1,
-      "risk_off": 1,
+      "risk_on": 0,
+      "risk_off": 0,
       "neutral": 0,
-      "unknown": 3
+      "unknown": 5
     },
     "semantics": {
       "confidence": "Evidence reliability for signal classification; not probability of a market outcome.",
@@ -176,8 +171,8 @@
   },
   "pipeline_status": {
     "pipeline": "P01-010",
-    "started_at": "2026-12-25T07:12:56.718229+00:00",
-    "completed_at": "2026-12-25T07:12:59.161282+00:00",
+    "started_at": "2026-12-26T06:52:31.394284+00:00",
+    "completed_at": "2026-12-26T06:52:35.437870+00:00",
     "status": "SUCCESS",
     "data_quality": {
       "total": 5,
@@ -201,44 +196,44 @@
     "normalized_schema_valid": true,
     "data_quality_schema_version": "4.0",
     "data_quality_schema_valid": true,
-    "quality_gate": "PASS",
-    "quality_score": 0.95,
+    "quality_gate": "DEGRADED",
+    "quality_score": 0.85,
     "signal_schema_version": "5.0",
     "signal_schema_valid": true,
     "signal_summary": {
       "total": 5,
-      "risk_on": 1,
-      "risk_off": 1,
+      "risk_on": 0,
+      "risk_off": 0,
       "neutral": 0,
-      "unknown": 3
+      "unknown": 5
     },
     "regime_schema_version": "6.0",
     "regime_schema_valid": true,
-    "market_regime": "NEUTRAL",
-    "regime_score": -0.1111,
-    "regime_confidence": 0.25,
+    "market_regime": "UNKNOWN",
+    "regime_score": 0.0,
+    "regime_confidence": 0.0,
     "attribution_schema_version": "7.0",
     "attribution_schema_valid": true,
-    "attribution_confidence": 0.1,
+    "attribution_confidence": 0.0,
     "attribution_summary": {
-      "eligible_drivers": 2,
-      "reported_drivers": 2,
+      "eligible_drivers": 0,
+      "reported_drivers": 0,
       "supporting_drivers": 0,
       "conflicting_drivers": 0,
-      "contextual_drivers": 2,
-      "excluded_signals": 3,
-      "contribution_share_total": 1.0
+      "contextual_drivers": 0,
+      "excluded_signals": 5,
+      "contribution_share_total": 0
     },
     "market_risk_schema_version": "8.0",
     "market_risk_schema_valid": true,
-    "market_risk_score": 68.34,
+    "market_risk_score": 80.0,
     "market_risk_level": "HIGH",
-    "market_risk_confidence": 0.04,
+    "market_risk_confidence": 0,
     "confidence_evidence_schema_version": "9.0",
     "confidence_evidence_schema_valid": true,
-    "confidence_score": 0.4865,
-    "confidence_level": "MEDIUM",
-    "evidence_coverage": 0.4,
+    "confidence_score": 0.3625,
+    "confidence_level": "LOW",
+    "evidence_coverage": 0.0,
     "dashboard_schema_version": "10.0",
     "dashboard_schema_valid": true
   },
