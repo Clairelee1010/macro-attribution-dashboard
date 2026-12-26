@@ -1,6 +1,6 @@
 {
   "version": "P03-001A",
-  "generated_at": "2026-12-26T18:05:34.813373+00:00",
+  "generated_at": "2026-12-26T21:51:02.371267+00:00",
   "mode": "PUBLIC_READ_ONLY",
   "execution": "DISABLED",
   "guardrails": [
@@ -15,8 +15,8 @@
       "sources_checked": 6,
       "sources_available": 5,
       "evidence_coverage_pct": 83.3,
-      "median_price": 49655.36,
-      "max_deviation_pct": 0.2616,
+      "median_price": 49256.5,
+      "max_deviation_pct": 0.0822,
       "source_agreement": "HIGH",
       "data_quality": "PASS"
     },
@@ -24,7 +24,7 @@
       "sources_checked": 6,
       "sources_available": 5,
       "evidence_coverage_pct": 83.3,
-      "median_price": 1588.3,
+      "median_price": 1574.09,
       "max_deviation_pct": 0.284,
       "source_agreement": "HIGH",
       "data_quality": "PASS"
@@ -39,14 +39,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 49654.47,
-      "bid": 49654.46,
-      "ask": 49654.47,
-      "volume_24h": 781127669.1840177,
-      "source_ts": "2026-12-26T18:05:35.004000+00:00",
-      "latency_ms": 457,
-      "deviation_from_median_pct": -0.0018
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 49256.56,
+      "bid": 49256.56,
+      "ask": 49256.57,
+      "volume_24h": 805699491.272396,
+      "source_ts": "2026-12-26T21:51:02.008000+00:00",
+      "latency_ms": 466,
+      "deviation_from_median_pct": 0.0001
     },
     {
       "asset": "BTC",
@@ -56,14 +56,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 49525.46,
-      "bid": 49650.51,
-      "ask": 49651.16,
-      "volume_24h": 152666334.17,
-      "source_ts": "2026-12-26T18:05:35.405000+00:00",
-      "latency_ms": 189,
-      "deviation_from_median_pct": -0.2616
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 49242.47,
+      "bid": 49253.27,
+      "ask": 49253.28,
+      "volume_24h": 159532417.33,
+      "source_ts": "2026-12-26T21:51:03.011000+00:00",
+      "latency_ms": 240,
+      "deviation_from_median_pct": -0.0285
     },
     {
       "asset": "BTC",
@@ -73,14 +73,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 49668.8,
-      "bid": 49682.1,
-      "ask": 49682.2,
-      "volume_24h": 582901878.3110273,
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 49256.5,
+      "bid": 49251.6,
+      "ask": 49251.7,
+      "volume_24h": 574416726.4589453,
       "source_ts": null,
-      "latency_ms": 766,
-      "deviation_from_median_pct": 0.0271
+      "latency_ms": 534,
+      "deviation_from_median_pct": 0.0
     },
     {
       "asset": "BTC",
@@ -90,14 +90,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 49665.54,
-      "bid": 49665.54,
-      "ask": 49665.55,
-      "volume_24h": 268816800.579441,
-      "source_ts": "2026-12-26T18:05:35.556000+00:00",
-      "latency_ms": 307,
-      "deviation_from_median_pct": 0.0205
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 49259.99,
+      "bid": 49254.71,
+      "ask": 49254.72,
+      "volume_24h": 252985970.295575,
+      "source_ts": "2026-12-26T21:51:02.281000+00:00",
+      "latency_ms": 355,
+      "deviation_from_median_pct": 0.0071
     },
     {
       "asset": "BTC",
@@ -107,9 +107,9 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "UNAVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/tickers?category=spot&symbol=BTCUSDT",
-      "latency_ms": 47
+      "latency_ms": 160
     },
     {
       "asset": "BTC",
@@ -119,14 +119,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 49655.36,
-      "bid": 49648.08,
-      "ask": 49687.8,
-      "volume_24h": 33.07535835,
-      "source_ts": "2026-12-26T18:05:34.143007493Z",
-      "latency_ms": 30,
-      "deviation_from_median_pct": 0.0
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 49216.03,
+      "bid": 49240.46,
+      "ask": 49280.57,
+      "volume_24h": 30.26551541,
+      "source_ts": "2026-12-26T21:48:03.130711802Z",
+      "latency_ms": 124,
+      "deviation_from_median_pct": -0.0822
     },
     {
       "asset": "ETH",
@@ -136,14 +136,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 1588.3,
-      "bid": 1588.29,
-      "ask": 1588.3,
-      "volume_24h": 369268911.793801,
-      "source_ts": "2026-12-26T18:05:36.003000+00:00",
-      "latency_ms": 440,
-      "deviation_from_median_pct": 0.0
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 1574.37,
+      "bid": 1574.37,
+      "ask": 1574.38,
+      "volume_24h": 350056429.284481,
+      "source_ts": "2026-12-26T21:51:04.006000+00:00",
+      "latency_ms": 455,
+      "deviation_from_median_pct": 0.0178
     },
     {
       "asset": "ETH",
@@ -153,14 +153,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 1583.79,
-      "bid": 1588.63,
-      "ask": 1588.64,
-      "volume_24h": 115769782.43,
-      "source_ts": "2026-12-26T18:05:35.051000+00:00",
-      "latency_ms": 132,
-      "deviation_from_median_pct": -0.284
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 1574.09,
+      "bid": 1574.36,
+      "ask": 1574.37,
+      "volume_24h": 110654004.69,
+      "source_ts": "2026-12-26T21:51:03.712000+00:00",
+      "latency_ms": 160,
+      "deviation_from_median_pct": 0.0
     },
     {
       "asset": "ETH",
@@ -170,14 +170,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 1588.49,
-      "bid": 1588.84,
-      "ask": 1589.24,
-      "volume_24h": 156350160.51848,
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 1574.09,
+      "bid": 1574.04,
+      "ask": 1574.09,
+      "volume_24h": 147340298.128185,
       "source_ts": null,
-      "latency_ms": 463,
-      "deviation_from_median_pct": 0.012
+      "latency_ms": 445,
+      "deviation_from_median_pct": 0.0
     },
     {
       "asset": "ETH",
@@ -187,14 +187,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 1588.41,
-      "bid": 1588.54,
-      "ask": 1588.55,
-      "volume_24h": 54923000.3354,
-      "source_ts": "2026-12-26T18:05:36.472000+00:00",
-      "latency_ms": 155,
-      "deviation_from_median_pct": 0.0069
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 1574.22,
+      "bid": 1574.09,
+      "ask": 1574.1,
+      "volume_24h": 52583572.711,
+      "source_ts": "2026-12-26T21:51:04.409000+00:00",
+      "latency_ms": 144,
+      "deviation_from_median_pct": 0.0083
     },
     {
       "asset": "ETH",
@@ -204,9 +204,9 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "UNAVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://api.bybit.com/v5/market/tickers?category=spot&symbol=ETHUSDT",
-      "latency_ms": 21
+      "latency_ms": 68
     },
     {
       "asset": "ETH",
@@ -216,14 +216,14 @@
       "access": "PUBLIC_READ_ONLY",
       "execution": "DISABLED",
       "status": "AVAILABLE",
-      "collected_at": "2026-12-26T18:05:34.813373+00:00",
-      "price": 1588.26,
-      "bid": 1587.95,
-      "ask": 1589.07,
-      "volume_24h": 652.7038952,
-      "source_ts": "2026-12-26T18:05:33.153347446Z",
-      "latency_ms": 48,
-      "deviation_from_median_pct": -0.0025
+      "collected_at": "2026-12-26T21:51:02.371267+00:00",
+      "price": 1569.62,
+      "bid": 1573.79,
+      "ask": 1574.85,
+      "volume_24h": 590.63068193,
+      "source_ts": "2026-12-26T21:35:32.161532635Z",
+      "latency_ms": 41,
+      "deviation_from_median_pct": -0.284
     }
   ]
 }
