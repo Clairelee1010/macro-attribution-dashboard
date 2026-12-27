@@ -6,7 +6,7 @@
   "regime_report": {
     "schema_version": "6.0",
     "source_schema_version": "5.0",
-    "generated_at": "2026-12-26T06:52:35.437870+00:00",
+    "generated_at": "2026-12-27T06:44:04.369687+00:00",
     "engine": "P01-006",
     "rules_version": "1.0",
     "regime": "UNKNOWN",
@@ -66,7 +66,7 @@
     "schema_version": "5.0",
     "source_schema_version": "3.0",
     "quality_schema_version": "4.0",
-    "generated_at": "2026-12-26T06:52:35.437870+00:00",
+    "generated_at": "2026-12-27T06:44:04.369687+00:00",
     "engine": "P01-005",
     "rules_version": "1.0",
     "signals": [
@@ -130,7 +130,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 1.0,
-        "value": 48908.2988,
+        "value": 49297.6518,
         "unit": "USD",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -146,7 +146,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 1.0,
-        "value": 1556.9659,
+        "value": 1580.567,
         "unit": "USD",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -171,17 +171,17 @@
   },
   "pipeline_status": {
     "pipeline": "P01-010",
-    "started_at": "2026-12-26T06:52:31.394284+00:00",
-    "completed_at": "2026-12-26T06:52:35.437870+00:00",
-    "status": "SUCCESS",
+    "started_at": "2026-12-27T06:44:00.380731+00:00",
+    "completed_at": "2026-12-27T06:44:04.369687+00:00",
+    "status": "PARTIAL_SUCCESS",
     "data_quality": {
       "total": 5,
-      "fresh": 5,
-      "stale": 0,
+      "fresh": 4,
+      "stale": 1,
       "missing": 0,
       "error": 0,
-      "score": 1.0,
-      "status": "SUCCESS"
+      "score": 0.8,
+      "status": "PARTIAL_SUCCESS"
     },
     "expected_metrics": [
       "US10Y",
