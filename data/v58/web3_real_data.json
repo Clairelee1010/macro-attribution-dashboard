@@ -1,59 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T10:26:16.537507+00:00",
+  "generated_at": "2026-12-27T10:36:03.401809+00:00",
   "datasets": {
     "stablecoin_assets": {
       "source": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
       "status": "ok",
-      "retrieved_at": "2026-12-26T10:26:16.373731+00:00",
+      "retrieved_at": "2026-12-27T10:36:02.696225+00:00",
       "rows": [
         {
           "symbol": "USDT",
-          "supply": 169370727665.8469,
+          "supply": 169328762525.60068,
           "price_usd": 0.99917,
-          "value_usd": 169230149961.88425
+          "value_usd": 169188219652.70444
         },
         {
           "symbol": "USDC",
-          "supply": 69291870741.16505,
-          "price_usd": 0.9998343944999999,
-          "value_usd": 69280395626.26501
+          "supply": 69267825570.30972,
+          "price_usd": 0.9998094833999999,
+          "value_usd": 69254628899.69267
         }
       ]
     },
     "stablecoins": {
       "source": "https://stablecoins.llama.fi/stablecoinchains",
       "status": "ok",
-      "retrieved_at": "2026-12-26T10:26:16.348887+00:00",
+      "retrieved_at": "2026-12-27T10:36:03.393081+00:00",
       "rows": [
         {
           "chain": "Ethereum",
-          "value": 129735149575.2237,
+          "value": 129985812211.64258,
           "unit": "USD"
         },
         {
           "chain": "Tron",
-          "value": 90173784868.57858,
+          "value": 90179676250.28152,
           "unit": "USD"
         },
         {
           "chain": "BSC",
-          "value": 12810513206.934835,
+          "value": 12809802556.972416,
           "unit": "USD"
         },
         {
           "chain": "Solana",
-          "value": 12348091581.566208,
+          "value": 12153710971.080555,
           "unit": "USD"
         },
         {
           "chain": "Base",
-          "value": 5069941836.043923,
+          "value": 5056799328.908197,
           "unit": "USD"
         },
         {
           "chain": "Arbitrum",
-          "value": 3086585570.584331,
+          "value": 3063618798.7071114,
           "unit": "USD"
         }
       ]
@@ -61,36 +61,36 @@
     "defi": {
       "source": "https://api.llama.fi/v2/chains",
       "status": "ok",
-      "retrieved_at": "2026-12-26T10:26:16.488332+00:00",
+      "retrieved_at": "2026-12-27T10:36:03.401556+00:00",
       "rows": [
         {
           "chain": "Ethereum",
-          "value": 33525140248.454502,
+          "value": 33932949703.254444,
           "unit": "USD"
         },
         {
           "chain": "Base",
-          "value": 4151451271.0507936,
+          "value": 4201797372.3234587,
           "unit": "USD"
         },
         {
           "chain": "Solana",
-          "value": 4087481995.4708624,
+          "value": 4101696169.353125,
           "unit": "USD"
         },
         {
           "chain": "Tron",
-          "value": 4008159663.390179,
+          "value": 4029634091.1345515,
           "unit": "USD"
         },
         {
           "chain": "BSC",
-          "value": 3704136252.96233,
+          "value": 3633594504.599501,
           "unit": "USD"
         },
         {
           "chain": "Arbitrum",
-          "value": 1100434705.606082,
+          "value": 1105957541.5055852,
           "unit": "USD"
         }
       ]
@@ -98,15 +98,15 @@
     "onchain": {
       "source": "https://ethereum-rpc.publicnode.com",
       "status": "ok",
-      "retrieved_at": "2026-12-26T10:26:16.537224+00:00",
+      "retrieved_at": "2026-12-27T10:36:02.889689+00:00",
       "rows": [
         {
           "chain": "Ethereum",
-          "block_number": 26713848,
-          "block_hash": "0x202fb6c4fdf2f01c637596a8cc0bb59f3324a379b56f7ebe6c2644bcc72ef000",
-          "block_time": "2026-12-26T10:11:35+00:00",
-          "transactions": 218,
-          "gas_used": 22098821,
+          "block_number": 26721016,
+          "block_hash": "0x35a5f6a6643b14f9beb609d98d543ad02dae4509620cd1d59915132fc078a8a6",
+          "block_time": "2026-12-27T10:17:59+00:00",
+          "transactions": 216,
+          "gas_used": 26554765,
           "gas_limit": 60000000
         }
       ]
