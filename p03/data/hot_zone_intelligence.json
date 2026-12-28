@@ -1,6 +1,6 @@
 {
   "version": "P03-003A",
-  "generated_at": "2026-12-28T03:10:35.824884+00:00",
+  "generated_at": "2026-12-28T12:17:02.568238+00:00",
   "mode": "PUBLIC_READ_ONLY",
   "execution": "DISABLED",
   "guardrails": [
@@ -26,19 +26,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 43.9,
-        "7D": 62.9,
+        "24H": 50.4,
+        "7D": 73.6,
         "30D": 80
       },
       "levels": {
-        "24H": "COOL",
-        "7D": "WATCH",
+        "24H": "WATCH",
+        "7D": "HOT",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -1.13,
-        "7D": 4.78,
-        "30D": -17.66
+        "24H": -2.38,
+        "7D": 6.85,
+        "30D": -18.97
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -52,19 +52,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 40.5,
-        "7D": 43.6,
-        "30D": 63.3
+        "24H": 51.4,
+        "7D": 56.0,
+        "30D": 72.4
       },
       "levels": {
-        "24H": "COOL",
-        "7D": "COOL",
-        "30D": "WATCH"
+        "24H": "WATCH",
+        "7D": "WATCH",
+        "30D": "HOT"
       },
       "changes_pct": {
-        "24H": -0.48,
-        "7D": 1.08,
-        "30D": -4.87
+        "24H": -2.57,
+        "7D": 3.46,
+        "30D": -6.62
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -78,8 +78,8 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 49.2,
-        "7D": 40.1,
+        "24H": 49.5,
+        "7D": 41.7,
         "30D": 80
       },
       "levels": {
@@ -88,9 +88,9 @@
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -2.15,
-        "7D": -0.4,
-        "30D": -16.12
+        "24H": -2.22,
+        "7D": 0.71,
+        "30D": -17.09
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -156,9 +156,9 @@
       "evidence_type": "OBSERVED_MARKET_ACTIVITY",
       "heat_basis": "NON_POLITICAL_TRENDING_VOLUME_LIQUIDITY",
       "scores": {
-        "24H": 80.6,
-        "7D": 80.6,
-        "30D": 80.6
+        "24H": 81.3,
+        "7D": 81.3,
+        "30D": 81.3
       },
       "levels": {
         "24H": "VERY_HOT",
@@ -174,8 +174,8 @@
       "source": "P02 deterministic topic intelligence",
       "activity": {
         "top_nonpolitical_markets": 10,
-        "volume_usd": 1890233.91,
-        "liquidity_usd": 5526223.07
+        "volume_usd": 2237969.24,
+        "liquidity_usd": 4460770.43
       },
       "note_zh": "僅衡量非政治市場的活動與注意力，不預測事件結果。",
       "note_en": "Measures non-political market activity/attention only; it does not predict outcomes."
