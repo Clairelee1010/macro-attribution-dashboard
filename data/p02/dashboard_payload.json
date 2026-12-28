@@ -1,12 +1,12 @@
 {
   "product": "P02",
-  "generation_id": "af54da70459f6b256bd1c73f5b1948f7c3f202d643b6c3026703ea8938cb9d02",
+  "generation_id": "87016764ea5c77be71415966ef6779fec4fcf17d386dc87b3a3dfc55e6f2c300",
   "comparability_policy": "EXACT_TERMS_TIME_OUTCOME_OR_NO_MATCH",
   "version": "P02-v1.0",
-  "generated_at": "2026-12-28T06:07:05.790004Z",
+  "generated_at": "2026-12-28T16:30:32.091775Z",
   "execution_allowed": false,
   "summary": {
-    "polymarket_markets": 1451,
+    "polymarket_markets": 1379,
     "kalshi_markets": 3028,
     "matched_events": 0,
     "discrepancy_signals": 0,
@@ -23,8 +23,9 @@
       "macro": 5,
       "politics": 5,
       "crypto": 5,
-      "technology": 4,
-      "equities": 1
+      "technology": 3,
+      "metals": 1,
+      "energy": 1
     },
     "predictions": [
       {
@@ -32,12 +33,12 @@
         "venue": "polymarket",
         "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
         "outcome": "YES",
-        "implied_probability": 0.895,
-        "volume_usd": 470962.719393,
-        "liquidity_usd": 1125979.01324208,
+        "implied_probability": 0.885,
+        "volume_usd": 391322.361541,
+        "liquidity_usd": 940463.9219988,
         "market_close_time": "2027-01-28T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -45,41 +46,20 @@
           "zh": "總經／利率",
           "en": "Macro & Rates"
         },
-        "trending_score": 98.09,
+        "trending_score": 97.51,
         "rank": 1
       },
       {
-        "event_id": "POLYMARKET:3215012",
+        "event_id": "POLYMARKET:559680",
         "venue": "polymarket",
-        "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-        "outcome": "YES",
-        "implied_probability": 0.095,
-        "volume_usd": 350280.128845,
-        "liquidity_usd": 937811.09546293,
-        "market_close_time": "2027-01-28T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "macro",
-          "zh": "總經／利率",
-          "en": "Macro & Rates"
-        },
-        "trending_score": 97.23,
-        "rank": 2
-      },
-      {
-        "event_id": "POLYMARKET:559688",
-        "venue": "polymarket",
-        "question": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+        "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
         "outcome": "YES",
         "implied_probability": 0.0015,
-        "volume_usd": 252262.291,
-        "liquidity_usd": 1722582.244899,
+        "volume_usd": 351502.529,
+        "liquidity_usd": 2514198.130191,
         "market_close_time": "2028-11-08T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-andrew-yang-win-the-2028-democratic-presidential-nomination",
-        "retrieved_at": "2026-12-28T06:06:49.466969Z",
+        "source_url": "https://polymarket.com/market/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
+        "retrieved_at": "2026-12-28T16:30:21.330868Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -87,8 +67,8 @@
           "zh": "政治",
           "en": "Politics"
         },
-        "trending_score": 96.51,
-        "rank": 3
+        "trending_score": 97.35,
+        "rank": 2
       },
       {
         "event_id": "POLYMARKET:3215011",
@@ -96,11 +76,11 @@
         "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
         "outcome": "YES",
         "implied_probability": 0.0035,
-        "volume_usd": 262039.775322,
-        "liquidity_usd": 683126.688545083,
+        "volume_usd": 460973.717661,
+        "liquidity_usd": 644362.231115092,
         "market_close_time": "2027-01-28T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -108,62 +88,41 @@
           "zh": "總經／利率",
           "en": "Macro & Rates"
         },
-        "trending_score": 95.92,
+        "trending_score": 97.24,
+        "rank": 3
+      },
+      {
+        "event_id": "POLYMARKET:3215012",
+        "venue": "polymarket",
+        "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "outcome": "YES",
+        "implied_probability": 0.105,
+        "volume_usd": 395271.731788,
+        "liquidity_usd": 701749.07890513,
+        "market_close_time": "2027-01-28T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "macro",
+          "zh": "總經／利率",
+          "en": "Macro & Rates"
+        },
+        "trending_score": 97.01,
         "rank": 4
-      },
-      {
-        "event_id": "POLYMARKET:559661",
-        "venue": "polymarket",
-        "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-        "outcome": "YES",
-        "implied_probability": 0.2705,
-        "volume_usd": 304430.484243,
-        "liquidity_usd": 522213.396836278,
-        "market_close_time": "2028-11-08T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
-        "retrieved_at": "2026-12-28T06:06:49.466969Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "politics",
-          "zh": "政治",
-          "en": "Politics"
-        },
-        "trending_score": 95.81,
-        "rank": 5
-      },
-      {
-        "event_id": "POLYMARKET:1144471",
-        "venue": "polymarket",
-        "question": "Will Satoshi move any Bitcoin in 2026?",
-        "outcome": "YES",
-        "implied_probability": 0.005,
-        "volume_usd": 371545.700131,
-        "liquidity_usd": 251258.23258802,
-        "market_close_time": "2027-01-01T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "crypto",
-          "zh": "加密貨幣",
-          "en": "Crypto"
-        },
-        "trending_score": 94.99,
-        "rank": 6
       },
       {
         "event_id": "POLYMARKET:3215014",
         "venue": "polymarket",
         "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
         "outcome": "YES",
-        "implied_probability": 0.0065,
-        "volume_usd": 208319.509168,
-        "liquidity_usd": 488910.72240702,
+        "implied_probability": 0.0075,
+        "volume_usd": 357462.640652,
+        "liquidity_usd": 463084.01921602,
         "market_close_time": "2027-01-28T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -171,20 +130,41 @@
           "zh": "總經／利率",
           "en": "Macro & Rates"
         },
-        "trending_score": 94.73,
-        "rank": 7
+        "trending_score": 96.0,
+        "rank": 5
+      },
+      {
+        "event_id": "POLYMARKET:559682",
+        "venue": "polymarket",
+        "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+        "outcome": "YES",
+        "implied_probability": 0.0015,
+        "volume_usd": 203571.302,
+        "liquidity_usd": 537449.004758,
+        "market_close_time": "2028-11-08T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-person-a-win-the-2028-democratic-presidential-nomination",
+        "retrieved_at": "2026-12-28T16:30:21.330868Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "politics",
+          "zh": "政治",
+          "en": "Politics"
+        },
+        "trending_score": 94.84,
+        "rank": 6
       },
       {
         "event_id": "POLYMARKET:3215010",
         "venue": "polymarket",
         "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
         "outcome": "YES",
-        "implied_probability": 0.0055,
-        "volume_usd": 268130.843155,
-        "liquidity_usd": 315597.249942013,
+        "implied_probability": 0.0045,
+        "volume_usd": 179544.939478,
+        "liquidity_usd": 429694.4441,
         "market_close_time": "2027-01-28T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -192,20 +172,41 @@
           "zh": "總經／利率",
           "en": "Macro & Rates"
         },
-        "trending_score": 94.58,
+        "trending_score": 94.12,
+        "rank": 7
+      },
+      {
+        "event_id": "POLYMARKET:1144471",
+        "venue": "polymarket",
+        "question": "Will Satoshi move any Bitcoin in 2026?",
+        "outcome": "YES",
+        "implied_probability": 0.0035,
+        "volume_usd": 262867.798116,
+        "liquidity_usd": 238724.450800014,
+        "market_close_time": "2027-01-01T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "crypto",
+          "zh": "加密貨幣",
+          "en": "Crypto"
+        },
+        "trending_score": 94.02,
         "rank": 8
       },
       {
-        "event_id": "POLYMARKET:560317",
+        "event_id": "POLYMARKET:559661",
         "venue": "polymarket",
-        "question": "Putin out as President of Russia by December 31, 2026?",
+        "question": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
         "outcome": "YES",
-        "implied_probability": 0.0025,
-        "volume_usd": 174914.524733,
-        "liquidity_usd": 250466.674038725,
-        "market_close_time": "2027-01-01T04:59:00Z",
-        "source_url": "https://polymarket.com/market/putin-out-before-2027-346",
-        "retrieved_at": "2026-12-28T06:06:49.466969Z",
+        "implied_probability": 0.264,
+        "volume_usd": 129991.22621,
+        "liquidity_usd": 497264.15659853,
+        "market_close_time": "2028-11-08T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885",
+        "retrieved_at": "2026-12-28T16:30:21.330868Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -213,20 +214,83 @@
           "zh": "政治",
           "en": "Politics"
         },
-        "trending_score": 93.08,
+        "trending_score": 93.57,
         "rank": 9
+      },
+      {
+        "event_id": "POLYMARKET:561234",
+        "venue": "polymarket",
+        "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+        "outcome": "YES",
+        "implied_probability": 0.0955,
+        "volume_usd": 159236.867194,
+        "liquidity_usd": 325444.416322126,
+        "market_close_time": "2028-11-08T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-marco-rubio-win-the-2028-us-presidential-election",
+        "retrieved_at": "2026-12-28T16:30:21.330868Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "politics",
+          "zh": "政治",
+          "en": "Politics"
+        },
+        "trending_score": 93.31,
+        "rank": 10
+      },
+      {
+        "event_id": "POLYMARKET:701495",
+        "venue": "polymarket",
+        "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
+        "outcome": "YES",
+        "implied_probability": 0.0015,
+        "volume_usd": 162093.071685,
+        "liquidity_usd": 250722.581156002,
+        "market_close_time": "2027-01-01T05:00:00Z",
+        "source_url": "https://polymarket.com/market/will-bitcoin-reach-110000-by-december-31-2026-658-339-969",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "crypto",
+          "zh": "加密貨幣",
+          "en": "Crypto"
+        },
+        "trending_score": 92.89,
+        "rank": 11
+      },
+      {
+        "event_id": "POLYMARKET:559693",
+        "venue": "polymarket",
+        "question": "Will Ruben Gallego win the 2028 Democratic presidential nomination?",
+        "outcome": "YES",
+        "implied_probability": 0.0045,
+        "volume_usd": 54102.034911,
+        "liquidity_usd": 716845.948910101,
+        "market_close_time": "2028-11-08T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-ruben-gallego-win-the-2028-democratic-presidential-nomination",
+        "retrieved_at": "2026-12-28T16:30:21.330868Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "politics",
+          "zh": "政治",
+          "en": "Politics"
+        },
+        "trending_score": 92.01,
+        "rank": 12
       },
       {
         "event_id": "POLYMARKET:701503",
         "venue": "polymarket",
         "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
         "outcome": "YES",
-        "implied_probability": 0.009,
-        "volume_usd": 83132.245855,
-        "liquidity_usd": 355615.656874,
+        "implied_probability": 0.0065,
+        "volume_usd": 73918.324907,
+        "liquidity_usd": 362781.888325356,
         "market_close_time": "2027-01-01T05:00:00Z",
         "source_url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -234,41 +298,20 @@
           "zh": "加密貨幣",
           "en": "Crypto"
         },
-        "trending_score": 91.83,
-        "rank": 10
-      },
-      {
-        "event_id": "POLYMARKET:559707",
-        "venue": "polymarket",
-        "question": "Will Scott Colom win the 2028 Democratic presidential nomination?",
-        "outcome": "YES",
-        "implied_probability": 0.0015,
-        "volume_usd": 37667.86,
-        "liquidity_usd": 1109386.847845,
-        "market_close_time": "2028-11-07T00:00:00Z",
-        "source_url": "https://polymarket.com/market/will-scott-colom-win-the-2028-democratic-presidential-nomination",
-        "retrieved_at": "2026-12-28T06:06:49.466969Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "politics",
-          "zh": "政治",
-          "en": "Politics"
-        },
-        "trending_score": 91.69,
-        "rank": 11
+        "trending_score": 91.57,
+        "rank": 13
       },
       {
         "event_id": "POLYMARKET:1339768",
         "venue": "polymarket",
         "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
         "outcome": "YES",
-        "implied_probability": 0.0355,
-        "volume_usd": 107699.248445,
-        "liquidity_usd": 117752.464660088,
+        "implied_probability": 0.0325,
+        "volume_usd": 127280.358549,
+        "liquidity_usd": 113625.016612054,
         "market_close_time": "2027-01-01T05:00:00Z",
         "source_url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -276,62 +319,20 @@
           "zh": "加密貨幣",
           "en": "Crypto"
         },
-        "trending_score": 90.48,
-        "rank": 12
-      },
-      {
-        "event_id": "POLYMARKET:561229",
-        "venue": "polymarket",
-        "question": "Will JD Vance win the 2028 US Presidential Election?",
-        "outcome": "YES",
-        "implied_probability": 0.0775,
-        "volume_usd": 12269.20708,
-        "liquidity_usd": 983574.943577338,
-        "market_close_time": "2028-11-08T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election",
-        "retrieved_at": "2026-12-28T06:06:49.466969Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "politics",
-          "zh": "政治",
-          "en": "Politics"
-        },
-        "trending_score": 88.82,
-        "rank": 13
-      },
-      {
-        "event_id": "POLYMARKET:7580708",
-        "venue": "polymarket",
-        "question": "Will Bitcoin reach $52,500 in December?",
-        "outcome": "YES",
-        "implied_probability": 0.165,
-        "volume_usd": 68222.964516,
-        "liquidity_usd": 71251.44828824,
-        "market_close_time": "2027-01-01T05:00:00Z",
-        "source_url": "https://polymarket.com/market/will-bitcoin-reach-52pt5k-in-december-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "crypto",
-          "zh": "加密貨幣",
-          "en": "Crypto"
-        },
-        "trending_score": 88.42,
+        "trending_score": 90.84,
         "rank": 14
       },
       {
-        "event_id": "POLYMARKET:7559111",
+        "event_id": "POLYMARKET:701494",
         "venue": "polymarket",
-        "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "question": "Will Bitcoin reach $120,000 by December 31, 2026?",
         "outcome": "YES",
-        "implied_probability": 0.145,
-        "volume_usd": 47636.104473,
-        "liquidity_usd": 113467.86066347,
-        "market_close_time": "2027-07-01T03:59:00Z",
-        "source_url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "implied_probability": 0.001,
+        "volume_usd": 63271.88125,
+        "liquidity_usd": 268290.72564,
+        "market_close_time": "2027-01-01T05:00:00Z",
+        "source_url": "https://polymarket.com/market/will-bitcoin-reach-120000-by-december-31-2026-625-425-562",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -339,7 +340,7 @@
           "zh": "加密貨幣",
           "en": "Crypto"
         },
-        "trending_score": 88.35,
+        "trending_score": 90.63,
         "rank": 15
       },
       {
@@ -347,12 +348,12 @@
         "venue": "polymarket",
         "question": "Will xAI have the best AI model at the end of December 2026?",
         "outcome": "YES",
-        "implied_probability": 0.0025,
-        "volume_usd": 46386.454169,
-        "liquidity_usd": 91660.809307002,
+        "implied_probability": 0.0095,
+        "volume_usd": 95963.316076,
+        "liquidity_usd": 56459.610611026,
         "market_close_time": "2027-01-01T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-xai-have-the-best-ai-model-at-the-end-of-december-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -360,7 +361,7 @@
           "zh": "科技",
           "en": "Technology"
         },
-        "trending_score": 87.9,
+        "trending_score": 88.86,
         "rank": 16
       },
       {
@@ -368,12 +369,12 @@
         "venue": "polymarket",
         "question": "Will OpenAI have the best AI model at the end of December 2026?",
         "outcome": "YES",
-        "implied_probability": 0.9045,
-        "volume_usd": 88990.598848,
-        "liquidity_usd": 26866.88568627,
+        "implied_probability": 0.8965,
+        "volume_usd": 99884.001382,
+        "liquidity_usd": 36074.432896016,
         "market_close_time": "2027-01-01T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -381,20 +382,62 @@
           "zh": "科技",
           "en": "Technology"
         },
-        "trending_score": 87.33,
+        "trending_score": 88.15,
         "rank": 17
+      },
+      {
+        "event_id": "POLYMARKET:1294368",
+        "venue": "polymarket",
+        "question": "Will Gold (GC) hit (HIGH) $6,000 by end of December?",
+        "outcome": "YES",
+        "implied_probability": 0.0015,
+        "volume_usd": 45557.0,
+        "liquidity_usd": 97067.85796,
+        "market_close_time": "2026-12-31T00:00:00Z",
+        "source_url": "https://polymarket.com/market/will-gold-gc-hit-high-6000-by-end-of-december",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "metals",
+          "zh": "貴金屬",
+          "en": "Precious Metals"
+        },
+        "trending_score": 87.95,
+        "rank": 18
+      },
+      {
+        "event_id": "POLYMARKET:2126461",
+        "venue": "polymarket",
+        "question": "Will Crude Oil reach a new all-time high by December 31?",
+        "outcome": "YES",
+        "implied_probability": 0.0005,
+        "volume_usd": 27067.072,
+        "liquidity_usd": 189383.067612,
+        "market_close_time": "2027-01-01T04:59:00Z",
+        "source_url": "https://polymarket.com/market/will-crude-oil-reach-a-new-all-time-high-by-december-31",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
+        "freshness": "FRESH",
+        "data_quality": "PASS",
+        "category": {
+          "key": "energy",
+          "zh": "能源",
+          "en": "Energy"
+        },
+        "trending_score": 87.84,
+        "rank": 19
       },
       {
         "event_id": "POLYMARKET:2431412",
         "venue": "polymarket",
         "question": "Will Google have the best AI model at the end of December 2026?",
         "outcome": "YES",
-        "implied_probability": 0.0815,
-        "volume_usd": 50167.456504,
-        "liquidity_usd": 38285.568041723,
+        "implied_probability": 0.0945,
+        "volume_usd": 69179.321192,
+        "liquidity_usd": 20564.645382762,
         "market_close_time": "2027-01-01T04:59:00Z",
         "source_url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
+        "retrieved_at": "2026-12-28T16:30:22.266287Z",
         "freshness": "FRESH",
         "data_quality": "PASS",
         "category": {
@@ -402,49 +445,7 @@
           "zh": "科技",
           "en": "Technology"
         },
-        "trending_score": 86.52,
-        "rank": 18
-      },
-      {
-        "event_id": "POLYMARKET:2431413",
-        "venue": "polymarket",
-        "question": "Will Anthropic have the best AI model at the end of December 2026?",
-        "outcome": "YES",
-        "implied_probability": 0.0085,
-        "volume_usd": 34387.218575,
-        "liquidity_usd": 41921.38995,
-        "market_close_time": "2027-01-01T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "technology",
-          "zh": "科技",
-          "en": "Technology"
-        },
-        "trending_score": 85.72,
-        "rank": 19
-      },
-      {
-        "event_id": "POLYMARKET:7706408",
-        "venue": "polymarket",
-        "question": "Will Meta acquire or acquihire an AI lab before 2028?",
-        "outcome": "YES",
-        "implied_probability": 0.285,
-        "volume_usd": 44078.825703,
-        "liquidity_usd": 18787.23369854,
-        "market_close_time": "2028-01-01T04:59:00Z",
-        "source_url": "https://polymarket.com/market/will-meta-acquire-or-acquihire-an-ai-lab-before-2028",
-        "retrieved_at": "2026-12-28T06:06:51.197518Z",
-        "freshness": "FRESH",
-        "data_quality": "PASS",
-        "category": {
-          "key": "equities",
-          "zh": "股市",
-          "en": "Equities"
-        },
-        "trending_score": 84.9,
+        "trending_score": 86.2,
         "rank": 20
       }
     ],
@@ -460,7 +461,7 @@
       "other": 25
     },
     "discovery_candidate_count": 250,
-    "generation_id": "af54da70459f6b256bd1c73f5b1948f7c3f202d643b6c3026703ea8938cb9d02"
+    "generation_id": "87016764ea5c77be71415966ef6779fec4fcf17d386dc87b3a3dfc55e6f2c300"
   },
   "trust_security": {
     "status": "UNKNOWN",
