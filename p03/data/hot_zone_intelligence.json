@@ -1,6 +1,6 @@
 {
   "version": "P03-003A",
-  "generated_at": "2026-12-29T04:51:26.575023+00:00",
+  "generated_at": "2026-12-29T13:52:38.297955+00:00",
   "mode": "PUBLIC_READ_ONLY",
   "execution": "DISABLED",
   "guardrails": [
@@ -26,19 +26,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 50.4,
-        "7D": 73.6,
+        "24H": 41.4,
+        "7D": 45.2,
         "30D": 80
       },
       "levels": {
-        "24H": "WATCH",
-        "7D": "HOT",
+        "24H": "COOL",
+        "7D": "COOL",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -2.38,
-        "7D": 6.85,
-        "30D": -18.97
+        "24H": -0.65,
+        "7D": 1.38,
+        "30D": -18.87
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -52,19 +52,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 51.4,
-        "7D": 56.0,
-        "30D": 72.4
+        "24H": 42.3,
+        "7D": 43.0,
+        "30D": 67.7
       },
       "levels": {
-        "24H": "WATCH",
-        "7D": "WATCH",
+        "24H": "COOL",
+        "7D": "COOL",
         "30D": "HOT"
       },
       "changes_pct": {
-        "24H": -2.57,
-        "7D": 3.46,
-        "30D": -6.62
+        "24H": -0.82,
+        "7D": 0.97,
+        "30D": -5.72
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -78,19 +78,19 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "MARKET_MOMENTUM",
       "scores": {
-        "24H": 49.5,
-        "7D": 41.7,
+        "24H": 39.9,
+        "7D": 43.3,
         "30D": 80
       },
       "levels": {
-        "24H": "WATCH",
+        "24H": "COOL",
         "7D": "COOL",
         "30D": "VERY_HOT"
       },
       "changes_pct": {
-        "24H": -2.22,
-        "7D": 0.71,
-        "30D": -17.09
+        "24H": -0.37,
+        "7D": -1.02,
+        "30D": -16.19
       },
       "evidence_coverage_pct": 100.0,
       "source": "Yahoo Finance via yfinance",
@@ -104,9 +104,9 @@
       "evidence_type": "OBSERVED_MARKET_DATA",
       "heat_basis": "AGGREGATE_WATCHLIST_MOMENTUM",
       "scores": {
-        "24H": 42.6,
-        "7D": 73.3,
-        "30D": 63.7
+        "24H": 41.4,
+        "7D": 72.5,
+        "30D": 61.7
       },
       "levels": {
         "24H": "COOL",
@@ -114,9 +114,9 @@
         "30D": "WATCH"
       },
       "changes_pct": {
-        "24H": 0.83,
-        "7D": 8.98,
-        "30D": 4.8
+        "24H": -0.33,
+        "7D": 7.79,
+        "30D": 1.53
       },
       "evidence_coverage_pct": 100.0,
       "source": "INT multi-asset watchlist",
@@ -130,19 +130,19 @@
       "evidence_type": "INFERRED_ATTENTION",
       "heat_basis": "VERIFIED_MAPPING_PLUS_UNDERLYING_ACTIVITY",
       "scores": {
-        "24H": 50.2,
-        "7D": 75.0,
-        "30D": 65.6
+        "24H": 49.5,
+        "7D": 72.3,
+        "30D": 62.4
       },
       "levels": {
         "24H": "WATCH",
         "7D": "HOT",
-        "30D": "HOT"
+        "30D": "WATCH"
       },
       "changes_pct": {
-        "24H": 0.73,
-        "7D": 9.44,
-        "30D": 4.07
+        "24H": -0.57,
+        "7D": 7.68,
+        "30D": 0.02
       },
       "evidence_coverage_pct": 36.7,
       "source": "INT verified tokenization mapping + live underlying watchlist",
