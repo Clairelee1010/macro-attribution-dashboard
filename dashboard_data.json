@@ -1,7 +1,7 @@
 {
   "schema_version": "10.0",
   "engine": "P01-010",
-  "generated_at": "2026-12-30T07:29:18.558517+00:00",
+  "generated_at": "2026-12-30T08:31:33.075041+00:00",
   "executive_summary": {
     "market_regime": {
       "value": "RISK_OFF",
@@ -17,16 +17,16 @@
     },
     "evidence_confidence": {
       "level": "MEDIUM",
-      "score": 0.6479,
+      "score": 0.6279,
       "coverage": 0.4
     },
     "data_quality": {
       "gate": "PASS",
-      "score": 0.95,
+      "score": 0.9,
       "counts": {
         "expected": 5,
         "available": 5,
-        "fresh": 4,
+        "fresh": 3,
         "valid": 5,
         "consistent": 5
       }
@@ -57,7 +57,7 @@
       "direction": "RISK_OFF",
       "strength": "STRONG",
       "confidence": 1.0,
-      "value": 106.789,
+      "value": 106.889,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -73,7 +73,7 @@
       "direction": "NEUTRAL",
       "strength": "WEAK",
       "confidence": 1.0,
-      "value": 15.55,
+      "value": 15.8,
       "unit": "INDEX",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -89,7 +89,7 @@
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
       "confidence": 1.0,
-      "value": 48506.0115,
+      "value": 48662.2412,
       "unit": "USD",
       "evidence": {
         "data_quality_gate": "PASS",
@@ -101,19 +101,22 @@
     },
     {
       "metric_id": "ETH",
-      "signal_id": "INSUFFICIENT_HISTORY",
+      "signal_id": "DATA_QUALITY_GATE_FAILED",
       "direction": "UNKNOWN",
       "strength": "UNKNOWN",
-      "confidence": 1.0,
-      "value": 1567.074,
+      "confidence": 0.65,
+      "value": 1573.84,
       "unit": "USD",
       "evidence": {
-        "data_quality_gate": "PASS",
-        "source": "CoinGecko Public API",
-        "source_type": "PRIMARY",
-        "quality_reasons": []
+        "data_quality_gate": "BLOCKED",
+        "source": "Yahoo Finance via yfinance",
+        "source_type": "FALLBACK",
+        "quality_reasons": [
+          "STALE_OBSERVATION",
+          "FALLBACK_SOURCE_USED"
+        ]
       },
-      "reason": "INSUFFICIENT_HISTORY"
+      "reason": "DATA_QUALITY_GATE_FAILED"
     }
   ],
   "signal_summary": {
@@ -153,7 +156,7 @@
       {
         "metric_id": "ETH",
         "direction": "UNKNOWN",
-        "reason": "INSUFFICIENT_HISTORY"
+        "reason": "DATA_QUALITY_GATE_FAILED"
       }
     ]
   },
@@ -176,7 +179,7 @@
         "upstream_engine": "P01-004",
         "artifact": "data_quality_report.json",
         "status": "PASS",
-        "value": 0.95
+        "value": 0.9
       },
       {
         "evidence_id": "MARKET_REGIME",
@@ -202,6 +205,7 @@
     ],
     "limitations": [
       "EXCLUDED_SIGNALS_PRESENT",
+      "FALLBACK_SOURCE_USED",
       "LIMITED_EVIDENCE_COVERAGE",
       "LOW_ATTRIBUTION_SUPPORT",
       "STALE_OBSERVATION"
