@@ -104,4 +104,5 @@ document.addEventListener('click',e=>{
 addEventListener('hashchange',()=>{all=false;render();scrollTo(0,0)})
 render()
 Promise.all(['live_market_data','data/integration/multi_asset_watchlist','market_intelligence_feed','data/p02/topic_intelligence','data/p02/dashboard_payload','data/v57/news_research','data/v58/web3_real_data'].map(async f=>{try{const r=await fetch(f+'.json',{cache:'no-cache',signal:AbortSignal.timeout(8000)});return r.ok?(await r.json()||{}):{}}catch{return {}}})).then(x=>{[m,w,feed,events,predictionDashboard,researchFeed,web3Feed]=x;loading=false;render()})
-</script></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "55d549a63cda4ae4a8c7eceabd4268ef"}'></script><!-- End Cloudflare Web Analytics -->
+</html>
