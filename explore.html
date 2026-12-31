@@ -87,7 +87,7 @@ function render(){
  const tabs=['market','events','saved','web3','news'],markets=tabs.includes(page),[title,sub,body]=pages[page]
  document.documentElement.lang=en?'en':'zh-Hant';document.title=title+' · Claire’s Web3 Intelligence'
  const a=(link,label,on)=>'<a href="'+link+'" '+(on?'aria-current="page"':'')+'>'+label+'</a>'
- $('header').innerHTML='<nav><b>✦ Claire’s Web3 Intelligence</b>'+a('./',t('首頁','Home'))+a('#daily',pages.daily[0],page==='daily')+a('#market',t('市場探索','Markets'),markets)+a('school.html',t('Web3 學堂','Learn'),page==='rwa')+a('author.html',t('作者','Author'))+'<button id="lang">'+t('EN','中文')+'</button></nav>'
+ $('header').innerHTML='<nav><b>✦ Claire’s Web3 Intelligence</b>'+a('./',t('首頁','Home'))+a('#daily',pages.daily[0],page==='daily')+a('#market',t('市場探索','Markets'),markets)+a('school.html',t('Web3 學堂','Learn'),page==='rwa')+a('robi.html',t('問 Robi','Ask Robi'))+a('author.html',t('作者','Author'))+'<button id="lang">'+t('EN','中文')+'</button></nav>'
  main.innerHTML=(markets?'<div class="tabs">'+tabs.map(k=>a('#'+k,pages[k][0],k===page)).join('')+'</div>':'')+'<section class="hero">'+hero+'<small>WEB3　/　'+page.toUpperCase()+'</small><h1>'+title+'</h1><p>'+sub+'</p></section>'+(blocked?'<p class="warn">'+t('無法儲存，離開本頁後進度可能消失。','Storage unavailable. Progress may be lost.')+'</p>':'')+(loading?'Loading…':body())+'<footer class="hint">'+t('台北時間 · 教學用途 · 無真實交易 · 未串接即時社群輿情','Taipei time · Educational only · No trades or live social feed')+'<p><a href="https://clairelee1010.github.io/chain-schoolhouse-play/">'+t('區塊鏈小學堂','Block School')+' ↗</a>　<a href="school.html#pass56">'+t('築島學堂','Islands')+' →</a></p></footer>'
 }
 document.addEventListener('click',e=>{

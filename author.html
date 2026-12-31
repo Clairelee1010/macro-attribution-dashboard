@@ -22,7 +22,7 @@ let en=false;try{en=localStorage.getItem('claire.site.language')==='en'}catch{}
 const t=(a,b)=>en?b:a
 function render(){
 document.documentElement.lang=en?'en':'zh-Hant'
-document.querySelector('nav').innerHTML=`<b>✦ Claire’s Web3 Intelligence</b><a href="./">${t('首頁','Home')}</a><a href="explore.html#daily">${t('今日情報','Daily')}</a><a href="explore.html#market">${t('市場探索','Markets')}</a><a href="school.html">${t('Web3 學堂','Learn')}</a><strong aria-current="page">${t('作者','Author')}</strong><button>${t('EN','中文')}</button>`
+document.querySelector('nav').innerHTML=`<b>✦ Claire’s Web3 Intelligence</b><a href="./">${t('首頁','Home')}</a><a href="explore.html#daily">${t('今日情報','Daily')}</a><a href="explore.html#market">${t('市場探索','Markets')}</a><a href="school.html">${t('Web3 學堂','Learn')}</a><a href="robi.html">${t('問 Robi','Ask Robi')}</a><strong aria-current="page">${t('作者','Author')}</strong><button>${t('EN','中文')}</button>`
 document.querySelector('nav button').onclick=()=>{en=!en;try{localStorage.setItem('claire.site.language',en?'en':'zh')}catch{}render()}
 const x=window.CLAIRE52?.x||typeof CLAIRE52!=='undefined'&&CLAIRE52.x||''
 document.querySelector('main').innerHTML=`<section><div><em>TECHNICAL PM　 /　TAIWAN</em><h1>Claire Lee</h1><h2>${t('我想讓你從「Web3 是什麼？」玩到「原來我也會用！」','From “What’s Web3?” to “I can do this!”')}</h2>
