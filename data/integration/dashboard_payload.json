@@ -1,7 +1,7 @@
 {
   "product": "Integrated Market Intelligence",
   "version": "INT-003",
-  "generated_at": "2026-12-30T08:31:00.937380+00:00",
+  "generated_at": "2026-12-31T08:03:21.634023+00:00",
   "execution_allowed": false,
   "architecture": {
     "p01": "UNDERSTAND",
@@ -19,7 +19,7 @@
     "p01_evidence_confidence": "MEDIUM",
     "p01_evidence_confidence_score": 0.6479,
     "p01_evidence_coverage": 0.4,
-    "p02_market_coverage": 5153,
+    "p02_market_coverage": 5307,
     "p02_ranked_predictions": 20,
     "p02_matched_events": 0,
     "p02_discrepancy_signals": 0,
@@ -56,6 +56,53 @@
   "cards": [
     {
       "activity_rank": 1,
+      "event_id": "POLYMARKET:3215011",
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "venue": "polymarket",
+      "category": {
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
+      },
+      "market_implied_probability": 0.0025,
+      "trending_score": 97.63,
+      "scenario": "RATE_CUT",
+      "relationship": "DIVERGENT_CONTEXT",
+      "p01_evidence": [
+        {
+          "metric_id": "DXY",
+          "signal_id": "STRONG_DOLLAR",
+          "direction": "RISK_OFF",
+          "strength": "STRONG"
+        }
+      ],
+      "p01_evidence_confidence": "MEDIUM",
+      "p01_evidence_confidence_score": 0.6479,
+      "explanation": "The contract scenario (RATE_CUT) differs from the direction suggested by current P01 macro context (STRONG_DOLLAR); this does not imply the market probability is wrong.",
+      "execution_allowed": false
+    },
+    {
+      "activity_rank": 2,
+      "event_id": "POLYMARKET:559691",
+      "question": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
+      "venue": "polymarket",
+      "category": {
+        "key": "politics",
+        "zh": "政治",
+        "en": "Politics"
+      },
+      "market_implied_probability": 0.001,
+      "trending_score": 97.46,
+      "scenario": "UNMAPPED",
+      "relationship": "NOT_APPLICABLE",
+      "p01_evidence": [],
+      "p01_evidence_confidence": "MEDIUM",
+      "p01_evidence_confidence_score": 0.6479,
+      "explanation": "Candidate-specific political outcomes are intentionally not inferred from P01 macro context; the venue probability remains a market-implied observation only.",
+      "execution_allowed": false
+    },
+    {
+      "activity_rank": 3,
       "event_id": "POLYMARKET:3215013",
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "venue": "polymarket",
@@ -64,62 +111,8 @@
         "zh": "總經／利率",
         "en": "Macro & Rates"
       },
-      "market_implied_probability": 0.875,
-      "trending_score": 98.76,
-      "scenario": "RATE_HIKE",
-      "relationship": "SUPPORTED_CONTEXT",
-      "p01_evidence": [
-        {
-          "metric_id": "DXY",
-          "signal_id": "STRONG_DOLLAR",
-          "direction": "RISK_OFF",
-          "strength": "STRONG"
-        }
-      ],
-      "p01_evidence_confidence": "MEDIUM",
-      "p01_evidence_confidence_score": 0.6479,
-      "explanation": "The contract scenario (RATE_HIKE) is directionally consistent with current P01 macro context (STRONG_DOLLAR); this is context consistency, not causal proof or a forecast.",
-      "execution_allowed": false
-    },
-    {
-      "activity_rank": 2,
-      "event_id": "POLYMARKET:3215012",
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "market_implied_probability": 0.115,
-      "trending_score": 95.98,
-      "scenario": "RATE_HOLD",
-      "relationship": "MIXED_CONTEXT",
-      "p01_evidence": [
-        {
-          "metric_id": "DXY",
-          "signal_id": "STRONG_DOLLAR",
-          "direction": "RISK_OFF",
-          "strength": "STRONG"
-        }
-      ],
-      "p01_evidence_confidence": "MEDIUM",
-      "p01_evidence_confidence_score": 0.6479,
-      "explanation": "Current P01 macro evidence (STRONG_DOLLAR) does not provide a single clean directional comparison for the contract scenario (RATE_HOLD).",
-      "execution_allowed": false
-    },
-    {
-      "activity_rank": 3,
-      "event_id": "POLYMARKET:3215014",
-      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "market_implied_probability": 0.0065,
-      "trending_score": 93.97,
+      "market_implied_probability": 0.885,
+      "trending_score": 97.25,
       "scenario": "RATE_HIKE",
       "relationship": "SUPPORTED_CONTEXT",
       "p01_evidence": [
@@ -137,41 +130,55 @@
     },
     {
       "activity_rank": 4,
-      "event_id": "POLYMARKET:701495",
-      "question": "Will Bitcoin reach $110,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:559651",
+      "question": "Xi Jinping out before 2027?",
       "venue": "polymarket",
       "category": {
-        "key": "crypto",
-        "zh": "加密貨幣",
-        "en": "Crypto"
+        "key": "politics",
+        "zh": "政治",
+        "en": "Politics"
       },
-      "market_implied_probability": 0.0005,
-      "trending_score": 92.99,
-      "scenario": "CRYPTO_UPSIDE",
-      "relationship": "DIVERGENT_CONTEXT",
-      "p01_evidence": [
-        {
-          "metric_id": "MARKET_REGIME",
-          "signal_id": "RISK_OFF",
-          "direction": "RISK_OFF",
-          "strength": null
-        },
-        {
-          "metric_id": "MARKET_RISK",
-          "signal_id": "HIGH",
-          "direction": null,
-          "strength": null
-        }
-      ],
+      "market_implied_probability": 0.0015,
+      "trending_score": 97.06,
+      "scenario": "UNMAPPED",
+      "relationship": "NOT_APPLICABLE",
+      "p01_evidence": [],
       "p01_evidence_confidence": "MEDIUM",
       "p01_evidence_confidence_score": 0.6479,
-      "explanation": "The crypto scenario (CRYPTO_UPSIDE) differs from the broad P01 regime (RISK_OFF); this is not a price forecast and asset-specific P01 evidence remains limited.",
+      "explanation": "Candidate-specific political outcomes are intentionally not inferred from P01 macro context; the venue probability remains a market-implied observation only.",
       "execution_allowed": false
     },
     {
       "activity_rank": 5,
-      "event_id": "POLYMARKET:3215011",
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "event_id": "POLYMARKET:3215012",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "venue": "polymarket",
+      "category": {
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
+      },
+      "market_implied_probability": 0.115,
+      "trending_score": 96.49,
+      "scenario": "RATE_HOLD",
+      "relationship": "MIXED_CONTEXT",
+      "p01_evidence": [
+        {
+          "metric_id": "DXY",
+          "signal_id": "STRONG_DOLLAR",
+          "direction": "RISK_OFF",
+          "strength": "STRONG"
+        }
+      ],
+      "p01_evidence_confidence": "MEDIUM",
+      "p01_evidence_confidence_score": 0.6479,
+      "explanation": "Current P01 macro evidence (STRONG_DOLLAR) does not provide a single clean directional comparison for the contract scenario (RATE_HOLD).",
+      "execution_allowed": false
+    },
+    {
+      "activity_rank": 6,
+      "event_id": "POLYMARKET:3215010",
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
       "venue": "polymarket",
       "category": {
         "key": "macro",
@@ -179,7 +186,7 @@
         "en": "Macro & Rates"
       },
       "market_implied_probability": 0.0035,
-      "trending_score": 92.9,
+      "trending_score": 96.28,
       "scenario": "RATE_CUT",
       "relationship": "DIVERGENT_CONTEXT",
       "p01_evidence": [
@@ -196,56 +203,30 @@
       "execution_allowed": false
     },
     {
-      "activity_rank": 6,
-      "event_id": "POLYMARKET:559688",
-      "question": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
-      "venue": "polymarket",
-      "category": {
-        "key": "politics",
-        "zh": "政治",
-        "en": "Politics"
-      },
-      "market_implied_probability": 0.0015,
-      "trending_score": 92.9,
-      "scenario": "UNMAPPED",
-      "relationship": "NOT_APPLICABLE",
-      "p01_evidence": [],
-      "p01_evidence_confidence": "MEDIUM",
-      "p01_evidence_confidence_score": 0.6479,
-      "explanation": "Candidate-specific political outcomes are intentionally not inferred from P01 macro context; the venue probability remains a market-implied observation only.",
-      "execution_allowed": false
-    },
-    {
       "activity_rank": 7,
-      "event_id": "POLYMARKET:1339768",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:3215014",
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "venue": "polymarket",
       "category": {
-        "key": "crypto",
-        "zh": "加密貨幣",
-        "en": "Crypto"
+        "key": "macro",
+        "zh": "總經／利率",
+        "en": "Macro & Rates"
       },
-      "market_implied_probability": 0.0055,
-      "trending_score": 92.89,
-      "scenario": "CRYPTO_DOWNSIDE",
+      "market_implied_probability": 0.0065,
+      "trending_score": 96.15,
+      "scenario": "RATE_HIKE",
       "relationship": "SUPPORTED_CONTEXT",
       "p01_evidence": [
         {
-          "metric_id": "MARKET_REGIME",
-          "signal_id": "RISK_OFF",
+          "metric_id": "DXY",
+          "signal_id": "STRONG_DOLLAR",
           "direction": "RISK_OFF",
-          "strength": null
-        },
-        {
-          "metric_id": "MARKET_RISK",
-          "signal_id": "HIGH",
-          "direction": null,
-          "strength": null
+          "strength": "STRONG"
         }
       ],
       "p01_evidence_confidence": "MEDIUM",
       "p01_evidence_confidence_score": 0.6479,
-      "explanation": "The crypto scenario (CRYPTO_DOWNSIDE) is directionally consistent with the broad P01 regime (RISK_OFF); asset-specific P01 evidence remains limited.",
+      "explanation": "The contract scenario (RATE_HIKE) is directionally consistent with current P01 macro context (STRONG_DOLLAR); this is context consistency, not causal proof or a forecast.",
       "execution_allowed": false
     },
     {
@@ -258,8 +239,8 @@
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "market_implied_probability": 0.0055,
-      "trending_score": 92.03,
+      "market_implied_probability": 0.0025,
+      "trending_score": 93.29,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [
@@ -283,16 +264,16 @@
     },
     {
       "activity_rank": 9,
-      "event_id": "POLYMARKET:701496",
-      "question": "Will Bitcoin reach $100,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:7561663",
+      "question": "Will Bitcoin reach $55,000 in December?",
       "venue": "polymarket",
       "category": {
         "key": "crypto",
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "market_implied_probability": 0.0005,
-      "trending_score": 92.01,
+      "market_implied_probability": 0.0445,
+      "trending_score": 91.77,
       "scenario": "CRYPTO_UPSIDE",
       "relationship": "DIVERGENT_CONTEXT",
       "p01_evidence": [
@@ -316,43 +297,16 @@
     },
     {
       "activity_rank": 10,
-      "event_id": "POLYMARKET:3215010",
-      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-      "venue": "polymarket",
-      "category": {
-        "key": "macro",
-        "zh": "總經／利率",
-        "en": "Macro & Rates"
-      },
-      "market_implied_probability": 0.0045,
-      "trending_score": 92.0,
-      "scenario": "RATE_CUT",
-      "relationship": "DIVERGENT_CONTEXT",
-      "p01_evidence": [
-        {
-          "metric_id": "DXY",
-          "signal_id": "STRONG_DOLLAR",
-          "direction": "RISK_OFF",
-          "strength": "STRONG"
-        }
-      ],
-      "p01_evidence_confidence": "MEDIUM",
-      "p01_evidence_confidence_score": 0.6479,
-      "explanation": "The contract scenario (RATE_CUT) differs from the direction suggested by current P01 macro context (STRONG_DOLLAR); this does not imply the market probability is wrong.",
-      "execution_allowed": false
-    },
-    {
-      "activity_rank": 11,
-      "event_id": "POLYMARKET:701503",
-      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "event_id": "POLYMARKET:8024604",
+      "question": "Will Bitcoin dip to $47,500 in December?",
       "venue": "polymarket",
       "category": {
         "key": "crypto",
         "zh": "加密貨幣",
         "en": "Crypto"
       },
-      "market_implied_probability": 0.0015,
-      "trending_score": 91.37,
+      "market_implied_probability": 0.018,
+      "trending_score": 90.78,
       "scenario": "CRYPTO_DOWNSIDE",
       "relationship": "SUPPORTED_CONTEXT",
       "p01_evidence": [
@@ -375,7 +329,73 @@
       "execution_allowed": false
     },
     {
+      "activity_rank": 11,
+      "event_id": "POLYMARKET:7580708",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "venue": "polymarket",
+      "category": {
+        "key": "crypto",
+        "zh": "加密貨幣",
+        "en": "Crypto"
+      },
+      "market_implied_probability": 0.4215,
+      "trending_score": 90.32,
+      "scenario": "CRYPTO_UPSIDE",
+      "relationship": "DIVERGENT_CONTEXT",
+      "p01_evidence": [
+        {
+          "metric_id": "MARKET_REGIME",
+          "signal_id": "RISK_OFF",
+          "direction": "RISK_OFF",
+          "strength": null
+        },
+        {
+          "metric_id": "MARKET_RISK",
+          "signal_id": "HIGH",
+          "direction": null,
+          "strength": null
+        }
+      ],
+      "p01_evidence_confidence": "MEDIUM",
+      "p01_evidence_confidence_score": 0.6479,
+      "explanation": "The crypto scenario (CRYPTO_UPSIDE) differs from the broad P01 regime (RISK_OFF); this is not a price forecast and asset-specific P01 evidence remains limited.",
+      "execution_allowed": false
+    },
+    {
       "activity_rank": 12,
+      "event_id": "POLYMARKET:1339768",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "venue": "polymarket",
+      "category": {
+        "key": "crypto",
+        "zh": "加密貨幣",
+        "en": "Crypto"
+      },
+      "market_implied_probability": 0.0015,
+      "trending_score": 90.21,
+      "scenario": "CRYPTO_DOWNSIDE",
+      "relationship": "SUPPORTED_CONTEXT",
+      "p01_evidence": [
+        {
+          "metric_id": "MARKET_REGIME",
+          "signal_id": "RISK_OFF",
+          "direction": "RISK_OFF",
+          "strength": null
+        },
+        {
+          "metric_id": "MARKET_RISK",
+          "signal_id": "HIGH",
+          "direction": null,
+          "strength": null
+        }
+      ],
+      "p01_evidence_confidence": "MEDIUM",
+      "p01_evidence_confidence_score": 0.6479,
+      "explanation": "The crypto scenario (CRYPTO_DOWNSIDE) is directionally consistent with the broad P01 regime (RISK_OFF); asset-specific P01 evidence remains limited.",
+      "execution_allowed": false
+    },
+    {
+      "activity_rank": 13,
       "event_id": "POLYMARKET:2431414",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
       "venue": "polymarket",
@@ -384,28 +404,8 @@
         "zh": "科技",
         "en": "Technology"
       },
-      "market_implied_probability": 0.908,
-      "trending_score": 89.64,
-      "scenario": "UNMAPPED",
-      "relationship": "INSUFFICIENT_EVIDENCE",
-      "p01_evidence": [],
-      "p01_evidence_confidence": "MEDIUM",
-      "p01_evidence_confidence_score": 0.6479,
-      "explanation": "The topic may be market-relevant, but current P01 evidence is not specific enough for a directional context comparison.",
-      "execution_allowed": false
-    },
-    {
-      "activity_rank": 13,
-      "event_id": "POLYMARKET:2431417",
-      "question": "Will xAI have the best AI model at the end of December 2026?",
-      "venue": "polymarket",
-      "category": {
-        "key": "technology",
-        "zh": "科技",
-        "en": "Technology"
-      },
-      "market_implied_probability": 0.002,
-      "trending_score": 89.2,
+      "market_implied_probability": 0.975,
+      "trending_score": 88.59,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -416,16 +416,16 @@
     },
     {
       "activity_rank": 14,
-      "event_id": "POLYMARKET:2431413",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "event_id": "POLYMARKET:2431412",
+      "question": "Will Google have the best AI model at the end of December 2026?",
       "venue": "polymarket",
       "category": {
         "key": "technology",
         "zh": "科技",
         "en": "Technology"
       },
-      "market_implied_probability": 0.0065,
-      "trending_score": 89.01,
+      "market_implied_probability": 0.0245,
+      "trending_score": 88.41,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -436,16 +436,16 @@
     },
     {
       "activity_rank": 15,
-      "event_id": "POLYMARKET:2431412",
-      "question": "Will Google have the best AI model at the end of December 2026?",
+      "event_id": "POLYMARKET:2431417",
+      "question": "Will xAI have the best AI model at the end of December 2026?",
       "venue": "polymarket",
       "category": {
         "key": "technology",
         "zh": "科技",
         "en": "Technology"
       },
-      "market_implied_probability": 0.0875,
-      "trending_score": 88.09,
+      "market_implied_probability": 0.0015,
+      "trending_score": 87.63,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -456,16 +456,16 @@
     },
     {
       "activity_rank": 16,
-      "event_id": "POLYMARKET:2126461",
-      "question": "Will Crude Oil reach a new all-time high by December 31?",
+      "event_id": "POLYMARKET:5426238",
+      "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
       "venue": "polymarket",
       "category": {
         "key": "energy",
         "zh": "能源",
         "en": "Energy"
       },
-      "market_implied_probability": 0.0005,
-      "trending_score": 87.38,
+      "market_implied_probability": 0.055,
+      "trending_score": 87.47,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -476,16 +476,16 @@
     },
     {
       "activity_rank": 17,
-      "event_id": "POLYMARKET:2431423",
-      "question": "Will Meta have the best AI model at the end of December 2026?",
+      "event_id": "POLYMARKET:2431416",
+      "question": "Will Z.ai have the best AI model at the end of December 2026?",
       "venue": "polymarket",
       "category": {
-        "key": "equities",
-        "zh": "股市",
-        "en": "Equities"
+        "key": "technology",
+        "zh": "科技",
+        "en": "Technology"
       },
       "market_implied_probability": 0.0005,
-      "trending_score": 84.02,
+      "trending_score": 87.18,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -496,16 +496,16 @@
     },
     {
       "activity_rank": 18,
-      "event_id": "POLYMARKET:3224927",
-      "question": "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
+      "event_id": "POLYMARKET:2431423",
+      "question": "Will Meta have the best AI model at the end of December 2026?",
       "venue": "polymarket",
       "category": {
-        "key": "metals",
-        "zh": "貴金屬",
-        "en": "Precious Metals"
+        "key": "equities",
+        "zh": "股市",
+        "en": "Equities"
       },
-      "market_implied_probability": 0.0015,
-      "trending_score": 83.91,
+      "market_implied_probability": 0.0005,
+      "trending_score": 86.75,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -516,16 +516,16 @@
     },
     {
       "activity_rank": 19,
-      "event_id": "POLYMARKET:7737445",
-      "question": "Will Meta default before 2028?",
+      "event_id": "POLYMARKET:2431413",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
       "venue": "polymarket",
       "category": {
-        "key": "equities",
-        "zh": "股市",
-        "en": "Equities"
+        "key": "technology",
+        "zh": "科技",
+        "en": "Technology"
       },
-      "market_implied_probability": 0.0385,
-      "trending_score": 83.71,
+      "market_implied_probability": 0.0015,
+      "trending_score": 86.05,
       "scenario": "UNMAPPED",
       "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
@@ -536,22 +536,22 @@
     },
     {
       "activity_rank": 20,
-      "event_id": "POLYMARKET:559680",
-      "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+      "event_id": "POLYMARKET:7737445",
+      "question": "Will Meta default before 2028?",
       "venue": "polymarket",
       "category": {
-        "key": "politics",
-        "zh": "政治",
-        "en": "Politics"
+        "key": "equities",
+        "zh": "股市",
+        "en": "Equities"
       },
-      "market_implied_probability": 0.0015,
-      "trending_score": 82.62,
+      "market_implied_probability": 0.049,
+      "trending_score": 85.8,
       "scenario": "UNMAPPED",
-      "relationship": "NOT_APPLICABLE",
+      "relationship": "INSUFFICIENT_EVIDENCE",
       "p01_evidence": [],
       "p01_evidence_confidence": "MEDIUM",
       "p01_evidence_confidence_score": 0.6479,
-      "explanation": "Candidate-specific political outcomes are intentionally not inferred from P01 macro context; the venue probability remains a market-implied observation only.",
+      "explanation": "The topic may be market-relevant, but current P01 evidence is not specific enough for a directional context comparison.",
       "execution_allowed": false
     }
   ],
