@@ -1,6 +1,6 @@
 /* NAV-003 shared, dependency-free navigation. Bundled into existing entry scripts. */
 (function(){'use strict';if(window.Web3Nav)return;
-const main=[['home','','首頁','Home'],['daily','explore.html#daily','今日情報','Daily'],['research','explore.html#market','市場探索','Markets'],['learn','school.html','Web3 學堂','Learn'],['author','author.html','作者','Author']];
+const main=[['home','','首頁','Home'],['daily','explore.html#daily','今日情報','Daily'],['research','explore.html#market','市場探索','Markets'],['learn','school.html','Web3 學堂','Learn'],['robi','robi.html','問 Robi','Ask Robi'],['author','author.html','作者','Author']];
 const sections={research:[],learn:[['home','play.html','任務大廳','Missions'],['learning','learn/','學習世界','Learning world'],['islands','islands.html','築島學堂','Islands'],['rwa','explore.html#rwa','代幣化資產','Tokenization'],['workbench','play.html#/workbench','證據任務','Evidence quest']],products:[['product-lab','play.html#/product-lab','產品案例','Cases'],['trade-clarity','play.html#/trade-clarity','交易模擬','Simulator'],['agent','play.html#/agent','代理沙盒','Agent sandbox']]};
 const labels={home:['任務大廳','Missions'],learning:['學習世界','Learning world'],workbench:['證據任務','Evidence quest'],agent:['代理沙盒','Agent sandbox'],'product-lab':['案例總覽','Cases'],'trade-clarity':['交易模擬','Trade simulator']};
 function group(view){if(['home','learning','workbench'].includes(view))return 'learn';if(['product-lab','trade-clarity','agent'].includes(view))return 'products';if(['research','overview'].includes(view))return 'products';if(view==='gta')return 'home';return 'research';}

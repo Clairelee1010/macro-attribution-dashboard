@@ -203,7 +203,7 @@ function game(id){
  }
 }
 function draw(){
- $('nav56').innerHTML='<div><b>✦ Claire’s Web3 Intelligence</b><nav>'+A('./','首頁','Home')+A('explore.html#daily','今日情報','Daily')+A('explore.html#market','市場探索','Markets')+'<a href="#archipelago" aria-current="page">'+t('Web3 學堂','Learn')+'</a>'+A('author.html','作者','Author')+'<button id="switch56">'+t('EN','中文')+'</button></nav></div>'
+ $('nav56').innerHTML='<div><b>✦ Claire’s Web3 Intelligence</b><nav>'+A('./','首頁','Home')+A('explore.html#daily','今日情報','Daily')+A('explore.html#market','市場探索','Markets')+'<a href="#archipelago" aria-current="page">'+t('Web3 學堂','Learn')+'</a>'+A('robi.html','問 Robi','Ask Robi')+A('author.html','作者','Author')+'<button id="switch56">'+t('EN','中文')+'</button></nav></div>'
  $('switch56').onclick=()=>document.querySelector('button.lang[data-lang="'+(english()?'zh':'en')+'"]').click()
  $('way56').innerHTML='<div><strong>'+t('跟著 Robi，選一座島出發','Pick an island with Robi')+'</strong><small>'+t('點地圖，答一題，蓋一座設施。免註冊、免錢包。','Tap the map, answer a question and build. No account or wallet.')+'</small></div>'+A('#pass56','我的護照 ↓','Passport ↓')+A('./islands.html','全頁地圖 ↗','Full map ↗')
  $('paths56').innerHTML=A('#star','區塊港 · 改改看','Try a block edit')+A('#rwa','資產偵探','Asset detective')+A('./review.html','輿情判讀與預測 →','News quiz →')+A('./review.html#log','到期回顧 →','Review entries →')+''
