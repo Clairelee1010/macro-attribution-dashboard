@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "P01-NEWS-005",
-  "generated_at": "2026-12-31T02:15:38.930479Z",
+  "generated_at": "2026-12-31T05:30:33.474996Z",
   "status": "AVAILABLE",
   "sources": [
     {
@@ -31,7 +31,7 @@
     {
       "source": "Coinbase",
       "status": "OK",
-      "items": 1,
+      "items": 4,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -55,7 +55,7 @@
     {
       "source": "NEWS:US_MACRO",
       "status": "OK",
-      "items": 28,
+      "items": 29,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -85,7 +85,7 @@
   ],
   "errors": [
     {
-      "source": "Coinbase",
+      "source": "NEWS:WEB3_RWA",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -95,17 +95,7 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "US Treasury",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "NEWS:WEB3_RWA",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Federal Reserve",
+      "source": "OKX",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -115,7 +105,17 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "OKX",
+      "source": "Federal Reserve",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "Coinbase",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "US Treasury",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -125,17 +125,12 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "Bybit",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source": "Circle",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "MEXC",
+      "source": "Bybit",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -146,6 +141,11 @@
     },
     {
       "source": "Gate",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "MEXC",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     }
@@ -325,6 +325,49 @@
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-CFD2445F9793",
+      "title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Latin Times",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-31T03:33:54Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 85,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "HIGH_MARKET_IMPACT"
       ]
     },
     {
@@ -543,49 +586,6 @@
       ]
     },
     {
-      "id": "NEWS-FB7E592098BF",
-      "title": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases - U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcWt1cVZha0JFNHpZd1RRQzlNRFBjX2xobTEyajVYNV9vRW8wQkEzeThDaDl4M0lMaVlpYmNVTVBfTkptOEhZVTNFRTA1X0dibkJyaGkwMVpuOUJYWXI1djJRQlctYWZkaHIyaXJIdThTWnB2MFJadnlfNlhsUmVIYUpka1kxS1dOUWlEV1Q4TDVIXzdHbjViMW9ndmRDSWNvb2VWand2QzB1UGFOTVNmZkRPT0UwTVNkMnFnRE9pUHpMWmEySHQyNzFOenJneWg5QXI2RXNzbEo3ZmZLT0FzTFh5enIxa2QxX1Mw?oc=5",
-      "domain": "news.google.com",
-      "source_name": "U.S. News & World Report",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-30T20:45:00Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 85,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
       "id": "NEWS-3E4EE6A24F1D",
       "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ - MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
@@ -637,49 +637,6 @@
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-30T19:04:24Z",
-      "freshness": "FRESH",
-      "language": "English",
-      "source_country": null,
-      "topics": [
-        "US_MACRO"
-      ],
-      "primary_topic": "US_MACRO",
-      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
-      "intelligence_summary": {
-        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
-        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
-      },
-      "why_it_matters_i18n": {
-        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
-        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
-      },
-      "linked_p01_context": [
-        "US10Y",
-        "DXY",
-        "MARKET_REGIME",
-        "MARKET_RISK"
-      ],
-      "evidence_note": "External news metadata; verify material claims at the original source.",
-      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
-      "relevance_score": 85,
-      "priority": "HIGH",
-      "ranking_reasons": [
-        "NEWS_SOURCE",
-        "FRESH",
-        "STRONG_P01_CONTEXT_MATCH",
-        "CORE_TOPIC",
-        "HIGH_MARKET_IMPACT"
-      ]
-    },
-    {
-      "id": "NEWS-EB529E9B9131",
-      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
-      "domain": "news.google.com",
-      "source_name": "CNBC",
-      "source_type": "NEWS_SOURCE",
-      "provider": "GOOGLE_NEWS_RSS",
-      "published_at": "2026-12-30T07:49:43Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -795,6 +752,49 @@
       "ranking_reasons": [
         "AUTHORITATIVE_SOURCE",
         "STALE",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-EEA46784F507",
+      "title": "Most Fed policymakers see progress on U.S. inflation as 'stalled' - Japan Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2FEcjNyb09xMVBnZ0U2X0V1YXItSVJOanE2Sl9PTnJyb0JyLVVlc3BDVS1YTXViSUZBQnFjN2VJcEtGTVVjR1NvNE9iQWVWc0NycTZ0R0JWVVdGX0kzTXpTOXJXYktONTIzakpHZXVlZFBjbF9kdUZMeU1LZ1UyRnRkR0o4X2lzMUtxdnJZVEs3Z1lkRFBOTHVRSFFpNUplRGNVSEJHMA?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Japan Today",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-30T20:25:00Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_IMPACT"
@@ -938,6 +938,49 @@
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-30T19:53:10Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-F44B7BBE9602",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
+      "domain": "news.google.com",
+      "source_name": "The New York Times",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-30T19:49:34Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
@@ -1745,6 +1788,88 @@
       ]
     },
     {
+      "id": "NEWS-8548571EE707",
+      "title": "Chainlink Price, LINK Price, Live Charts, and Marketcap: chainlink, crypto chainlink, chainlink price - Coinbase Spain - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PM0RXdXE4S05lNlBCZWdyaWY3NXZYMElHZ1FKcWkwaDB6UEdCM0pYZXhrVlRUSVVGNnh5STE2djhidVU0WDlPUjA2Tm5jRXoxVHg2ZXFKTmlDZw?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Coinbase",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-27T08:00:00Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "EXCHANGE"
+      ],
+      "primary_topic": "EXCHANGE",
+      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
+      "intelligence_summary": {
+        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
+        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
+        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 58,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "OFFICIAL_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH"
+      ]
+    },
+    {
+      "id": "NEWS-051A786455D7",
+      "title": "Chainlink (Link) Price USD Today, News, Charts, Market Cap - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56YnpIaC05LWg1WVpuU3lhb094VTNIU1BwbDFmQ29DSml5ZXk3YzhCclNTamZMNXlfNFhHZlM0bEtFQnNPUGZuZVpCSkVCSFJ6ZGc?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Coinbase",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-27T08:00:00Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "EXCHANGE"
+      ],
+      "primary_topic": "EXCHANGE",
+      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
+      "intelligence_summary": {
+        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
+        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
+        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 58,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "OFFICIAL_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH"
+      ]
+    },
+    {
       "id": "NEWS-FA642D028DFC",
       "title": "Convert Trust Wallet Token TWT to XL1 XL1 - Coinbase",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5obU1LMXR3QldGRFYyQm9hMlRBU0poS3RabVEtd3JlQTFhTFh2R2Rvd3dfcy11U0drNzZHOXh6ak5NQ2MwOU5RQTdaWGYxaF9oaVotcm1fbzcyREdy?oc=5",
@@ -1753,6 +1878,47 @@
       "source_type": "OFFICIAL_COMPANY_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-26T11:23:26Z",
+      "freshness": "STALE",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "EXCHANGE"
+      ],
+      "primary_topic": "EXCHANGE",
+      "why_it_matters": "Exchange developments can affect market access, liquidity, compliance, and infrastructure.",
+      "intelligence_summary": {
+        "en": "This development is relevant to crypto market access, exchange infrastructure, liquidity, and compliance.",
+        "zh-TW": "此事件與加密市場進入、交易所基礎設施、流動性及合規相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Exchange developments can affect market access, liquidity, custody, compliance, and trading infrastructure.",
+        "zh-TW": "交易所發展可能影響市場進入、流動性、託管、合規與交易基礎設施。"
+      },
+      "linked_p01_context": [
+        "BTC",
+        "ETH",
+        "MARKET_REGIME",
+        "EVIDENCE_CONFIDENCE"
+      ],
+      "evidence_note": "Company-origin announcement; treat as first-party evidence.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 58,
+      "priority": "MEDIUM",
+      "ranking_reasons": [
+        "OFFICIAL_SOURCE",
+        "STALE",
+        "STRONG_P01_CONTEXT_MATCH"
+      ]
+    },
+    {
+      "id": "NEWS-FDE67374EF24",
+      "title": "SIGN to AOP: Swap, Convert Sign (SIGN) to Ark of Panda (AOP) - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obkc4dUxERWpIODMyYmdPU29kU1F3UFVsU2NpbFlmYTNIRkxxX3BFUVBTbTFIbGNDMTJMOFg1NjBSekxMbFd5VF9qVFVNNDlEV19hZGx4c3lxUQ?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Coinbase",
+      "source_type": "OFFICIAL_COMPANY_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-26T10:52:09Z",
       "freshness": "STALE",
       "language": "English",
       "source_country": null,
