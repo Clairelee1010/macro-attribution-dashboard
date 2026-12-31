@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>問 Robi｜Claire’s Web3 Intelligence</title>
+<meta name="description" content="Robi 是 Macro Brain 的 AI 研究助手，可回答幣圈新聞與基礎常識，每則回答附來源與時間，不提供投資建議。">
+<link rel="canonical" href="https://clairelee1010.github.io/macro-attribution-dashboard/robi.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://clairelee1010.github.io/macro-attribution-dashboard/robi.html">
+<meta property="og:title" content="問 Robi｜Claire’s Web3 Intelligence">
+<meta property="og:description" content="回答幣圈新聞與基礎常識，附來源與時間，不提供投資建議。">
+<meta property="og:image" content="https://clairelee1010.github.io/macro-attribution-dashboard/city-card55.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@ClaireLee_1010">
+<meta name="theme-color" content="#0b0922">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090a1d;color:#f5f6ff;font:16px/1.65 system-ui,"Noto Sans TC",sans-serif}
+a{color:#90ffe8;text-decoration:none}
+a:hover{color:#80ffee;text-decoration:underline}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffe990;outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 3%;background:#0f0d29;flex-wrap:wrap}
+.brand{font-size:18px;font-weight:730;letter-spacing:-.5px;color:#f5f6ff}
+.brand span{color:#cbb7ff}
+.brand i{display:inline-block;width:18px;height:23px;vertical-align:middle;margin-right:10px;background:linear-gradient(130deg,#94ffeb 48%,#a276ff 49%);clip-path:polygon(50% 0,100% 54%,50% 100%,0 54%)}
+.links{display:flex;gap:clamp(10px,2vw,28px);font-size:14px;font-weight:600;flex-wrap:wrap}
+.links a{color:#f5f6ff}
+.links a[aria-current]{color:#80ffee}
+main{max-width:820px;margin:0 auto;padding:28px 18px 56px}
+.hero{background:linear-gradient(140deg,#241a5e,#141232);border:1px solid #555486;border-radius:24px;padding:28px 26px;margin-bottom:20px}
+.hero small{color:#92f4ff;letter-spacing:2px;font-weight:700}
+.hero h1{margin:8px 0 6px;font-size:clamp(26px,5vw,38px);letter-spacing:-.5px}
+.hero p{margin:0;color:#dddafa}
+.face{display:inline-flex;justify-content:center;align-items:center;border:2px solid #b3a6ff;background:#141232;border-radius:45%;height:34px;width:44px;vertical-align:middle;margin-right:10px;box-shadow:0 0 14px #8f52fc}
+.face i{background:#9afffb;width:5px;height:10px;margin:3px;border-radius:5px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}
+.chips button{background:#161333;border:1px solid #625584;color:#e6e2ff;border-radius:30px;padding:8px 16px;font-size:14px}
+.chips button:hover{border-color:#80ffee;color:#80ffee}
+form{display:flex;gap:10px}
+form input{flex:1;min-width:0;background:#100f2b;border:1px solid #625584;border-radius:16px;color:#f5f6ff;padding:14px 16px;font:inherit}
+form input::placeholder{color:#9194d7}
+form button{background:#a5fbea;color:#121234;border:1px solid #dbfff8;border-radius:16px;padding:14px 24px;font-weight:750;box-shadow:0 0 24px #43fbe044}
+form button:disabled{opacity:.5;cursor:wait}
+.note{color:#b2b2cd;font-size:13px;margin-top:12px}
+#status{color:#92f4ff;min-height:1.6em;margin:16px 0 0}
+.card{background:#12102e;border:1px solid #3d3866;border-radius:20px;padding:20px 22px;margin-top:16px}
+.card .q{color:#cbb7ff;font-weight:700;margin:0 0 10px}
+.card .a{white-space:pre-wrap;margin:0}
+.card .badge{display:inline-block;background:#1c2b4a;color:#92f4ff;border-radius:20px;padding:2px 12px;font-size:12px;margin-bottom:10px}
+.card ul{margin:14px 0 0;padding-left:20px}
+.card li{margin:4px 0;font-size:14px;word-break:break-all}
+.card .warn{color:#ffe990;font-size:13px;margin-top:10px}
+.card .foot{color:#9194d7;font-size:12px;margin-top:12px}
+.card.error{border-color:#8a4a5e}
+.card.error .a{color:#ffcfda}
+footer{max-width:820px;margin:0 auto;padding:0 18px 36px;color:#b2b2cd;font-size:13px;display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:640px){form{flex-direction:column}form button{width:100%}.hero{padding:22px 18px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="./"><i></i>Claire’s <span>Web3 Intelligence</span></a>
+  <div class="links">
+    <a href="explore.html#daily">今日情報</a>
+    <a href="explore.html#market">市場探索</a>
+    <a href="school.html">Web3 學堂</a>
+    <a href="robi.html" aria-current="page">問 Robi</a>
+    <a href="author.html">作者</a>
+  </div>
+</nav>
+<main>
+  <section class="hero">
+    <small>ROBI / AI 研究助手</small>
+    <h1><span class="face" aria-hidden="true"><i></i><i></i></span>問 Robi</h1>
+    <p>Robi 可回答幣圈新聞與基礎常識，並整理市場歸因證據。每則回答附引用來源與時間；資料不足時會直接說明，不編造內容。</p>
+  </section>
+
+  <div class="chips" aria-label="範例問題">
+    <button type="button" data-q="今天幣圈有什麼重要新聞？">今天幣圈有什麼重要新聞？</button>
+    <button type="button" data-q="什麼是現貨 ETF？">什麼是現貨 ETF？</button>
+    <button type="button" data-q="穩定幣是什麼？">穩定幣是什麼？</button>
+    <button type="button" data-q="什麼是 Travel Rule？">什麼是 Travel Rule？</button>
+  </div>
+
+  <form id="ask-form">
+    <input id="question" maxlength="500" required autocomplete="off"
+      placeholder="輸入問題，例如：ETF 流出是什麼意思？" aria-label="想問 Robi 的問題">
+    <button id="ask-btn" type="submit">詢問 Robi</button>
+  </form>
+  <p class="note">問題會交由 Gemini 處理，請只問公開市場資訊，不要輸入私人帳戶或持倉。Robi 不提供投資建議，也不預測價格。每日回答次數有限，額滿時請隔日再試。</p>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="results" aria-live="polite"></section>
+</main>
+<footer>
+  <span>教學與研究用途 · 非投資建議</span>
+  <a href="./">回到首頁</a>
+  <a href="school.html">Web3 學堂</a>
+  <a href="explore.html#daily">今日情報</a>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  // Public Worker URL only. Never put API keys here.
+  var ENDPOINT = 'https://claire-market-robi.claire-web3.workers.dev';
+  var form = document.getElementById('ask-form');
+  var input = document.getElementById('question');
+  var button = document.getElementById('ask-btn');
+  var status = document.getElementById('status');
+  var results = document.getElementById('results');
+  var busy = false;
+
+  var ERRORS = {
+    daily_limit: '今日回答次數已達上限，請隔日再試。',
+    provider_limit: '模型配額或速率限制，請稍後再試。',
+    provider_timeout: '回答逾時，請縮短問題後重試。',
+    timeout: '等待逾時，請稍後重試。',
+    invalid_question: '請輸入 1 至 500 字的公開市場問題。',
+    no_evidence: '目前沒有足夠可讀取的來源，Robi 不會編造回答。請換個問法再試。',
+    invalid_citations: '這次回答的引用檢查未通過，未予展示。請重新提問。',
+    invalid_output: '這次回答格式無法驗證，未予展示。請重新提問。',
+    not_configured: '服務尚未完成設定，請稍後再試。',
+    network: '連線失敗，請檢查網路後重試。'
+  };
+
+  function addCard(question) {
+    var card = document.createElement('article');
+    card.className = 'card';
+    var q = document.createElement('p');
+    q.className = 'q';
+    q.textContent = '問：' + question;
+    card.appendChild(q);
+    results.prepend(card);
+    return card;
+  }
+
+  function renderAnswer(card, data) {
+    var badge = document.createElement('span');
+    badge.className = 'badge';
+    badge.textContent = 'AI 生成回答 · 附引用來源';
+    card.appendChild(badge);
+    var a = document.createElement('p');
+    a.className = 'a';
+    a.textContent = data.answer;
+    card.appendChild(a);
+    var sources = Array.isArray(data.sources) ? data.sources : [];
+    if (sources.length) {
+      var ul = document.createElement('ul');
+      sources.forEach(function (s) {
+        try {
+          var u = new URL(s.url);
+          if (u.protocol !== 'http:' && u.protocol !== 'https:') return;
+          var li = document.createElement('li');
+          var link = document.createElement('a');
+          link.href = u.href;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = '[' + s.id + '] ' + (s.title || u.hostname) +
+            (s.source ? ' · ' + s.source : '') +
+            (s.time ? ' · ' + s.time : '');
+          li.appendChild(link);
+          ul.appendChild(li);
+        } catch (e) { /* 略過格式不正確的來源 */ }
+      });
+      if (ul.children.length) card.appendChild(ul);
+    }
+    if (Array.isArray(data.warnings) && data.warnings.length) {
+      var w = document.createElement('p');
+      w.className = 'warn';
+      w.textContent = '部分資料來源暫時無法讀取，回答可能不完整。';
+      card.appendChild(w);
+    }
+    var foot = document.createElement('p');
+    foot.className = 'foot';
+    foot.textContent = data.note || '引用已檢查；內容不構成投資建議。';
+    card.appendChild(foot);
+  }
+
+  function renderError(card, code) {
+    card.classList.add('error');
+    var a = document.createElement('p');
+    a.className = 'a';
+    a.textContent = ERRORS[code] || '問答服務發生錯誤，請稍後再試。';
+    card.appendChild(a);
+  }
+
+  function ask(question) {
+    if (busy) return;
+    question = (question || '').trim();
+    if (!question || question.length > 500) {
+      status.textContent = ERRORS.invalid_question;
+      return;
+    }
+    busy = true;
+    button.disabled = true;
+    status.textContent = 'Robi 正在查閱來源並整理回答…';
+    var card = addCard(question);
+    var controller = new AbortController();
+    var timer = setTimeout(function () { controller.abort(); }, 40000);
+    fetch(ENDPOINT + '/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: question, favorites: [], language: 'zh' }),
+      signal: controller.signal
+    }).then(function (r) {
+      return r.text().then(function (text) {
+        var data = null;
+        try { data = JSON.parse(text); } catch (e) { /* 非 JSON 回應 */ }
+        if (!r.ok || !data) throw new Error((data && data.error) || 'network');
+        return data;
+      });
+    }).then(function (data) {
+      if (typeof data.answer !== 'string' || !Array.isArray(data.sources)) {
+        throw new Error('invalid_output');
+      }
+      renderAnswer(card, data);
+      status.textContent = '回答完成，請逐項核對引用來源。';
+    }).catch(function (e) {
+      var code = e && e.name === 'AbortError' ? 'timeout'
+        : (e && ERRORS[e.message] ? e.message : 'network');
+      renderError(card, code);
+      status.textContent = ERRORS[code] || '問答服務發生錯誤，請稍後再試。';
+    }).finally(function () {
+      clearTimeout(timer);
+      busy = false;
+      button.disabled = false;
+    });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    ask(input.value);
+  });
+  document.querySelectorAll('.chips button').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      input.value = chip.getAttribute('data-q');
+      ask(input.value);
+    });
+  });
+  // 支援學堂等頁面以 ?q= 預填問題（只填入，不自動送出）
+  try {
+    var prefill = new URLSearchParams(location.search).get('q');
+    if (prefill) input.value = prefill.slice(0, 500);
+  } catch (e) { /* 略過 */ }
+})();
+</script>
+</body>
+</html>
