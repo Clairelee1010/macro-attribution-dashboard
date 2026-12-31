@@ -6,7 +6,7 @@
   "regime_report": {
     "schema_version": "6.0",
     "source_schema_version": "5.0",
-    "generated_at": "2026-12-30T08:31:33.075041+00:00",
+    "generated_at": "2026-12-31T05:30:17.263709+00:00",
     "engine": "P01-006",
     "rules_version": "1.0",
     "regime": "RISK_OFF",
@@ -60,7 +60,7 @@
       {
         "metric_id": "ETH",
         "direction": "UNKNOWN",
-        "reason": "DATA_QUALITY_GATE_FAILED"
+        "reason": "INSUFFICIENT_HISTORY"
       }
     ],
     "summary": {
@@ -85,7 +85,7 @@
     "schema_version": "5.0",
     "source_schema_version": "3.0",
     "quality_schema_version": "4.0",
-    "generated_at": "2026-12-30T08:31:33.075041+00:00",
+    "generated_at": "2026-12-31T05:30:17.263709+00:00",
     "engine": "P01-005",
     "rules_version": "1.0",
     "signals": [
@@ -95,7 +95,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 0.75,
-        "value": 0.0504,
+        "value": 0.0507,
         "unit": "DECIMAL",
         "evidence": {
           "data_quality_gate": "BLOCKED",
@@ -113,7 +113,7 @@
         "direction": "RISK_OFF",
         "strength": "STRONG",
         "confidence": 1.0,
-        "value": 106.889,
+        "value": 107.006,
         "unit": "INDEX",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -129,7 +129,7 @@
         "direction": "NEUTRAL",
         "strength": "WEAK",
         "confidence": 1.0,
-        "value": 15.8,
+        "value": 16.82,
         "unit": "INDEX",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -145,7 +145,7 @@
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
         "confidence": 1.0,
-        "value": 48662.2412,
+        "value": 51188.1662,
         "unit": "USD",
         "evidence": {
           "data_quality_gate": "PASS",
@@ -157,22 +157,19 @@
       },
       {
         "metric_id": "ETH",
-        "signal_id": "DATA_QUALITY_GATE_FAILED",
+        "signal_id": "INSUFFICIENT_HISTORY",
         "direction": "UNKNOWN",
         "strength": "UNKNOWN",
-        "confidence": 0.65,
-        "value": 1573.84,
+        "confidence": 1.0,
+        "value": 1644.0361,
         "unit": "USD",
         "evidence": {
-          "data_quality_gate": "BLOCKED",
-          "source": "Yahoo Finance via yfinance",
-          "source_type": "FALLBACK",
-          "quality_reasons": [
-            "STALE_OBSERVATION",
-            "FALLBACK_SOURCE_USED"
-          ]
+          "data_quality_gate": "PASS",
+          "source": "CoinGecko Public API",
+          "source_type": "PRIMARY",
+          "quality_reasons": []
         },
-        "reason": "DATA_QUALITY_GATE_FAILED"
+        "reason": "INSUFFICIENT_HISTORY"
       }
     ],
     "summary": {
@@ -189,8 +186,8 @@
   },
   "pipeline_status": {
     "pipeline": "P01-010",
-    "started_at": "2026-12-30T08:31:27.210665+00:00",
-    "completed_at": "2026-12-30T08:31:33.075041+00:00",
+    "started_at": "2026-12-31T05:30:08.312726+00:00",
+    "completed_at": "2026-12-31T05:30:17.263709+00:00",
     "status": "SUCCESS",
     "data_quality": {
       "total": 5,
@@ -215,7 +212,7 @@
     "data_quality_schema_version": "4.0",
     "data_quality_schema_valid": true,
     "quality_gate": "PASS",
-    "quality_score": 0.9,
+    "quality_score": 0.95,
     "signal_schema_version": "5.0",
     "signal_schema_valid": true,
     "signal_summary": {
@@ -249,7 +246,7 @@
     "market_risk_confidence": 0.064,
     "confidence_evidence_schema_version": "9.0",
     "confidence_evidence_schema_valid": true,
-    "confidence_score": 0.6279,
+    "confidence_score": 0.6479,
     "confidence_level": "MEDIUM",
     "evidence_coverage": 0.4,
     "dashboard_schema_version": "10.0",
