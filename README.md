@@ -1,6 +1,6 @@
 # MacroBrain · Claire's Web3 Intelligence
 
-[線上網站](https://clairelee1010.github.io/macro-attribution-dashboard/) · [築島學堂](https://clairelee1010.github.io/macro-attribution-dashboard/islands.html) · [版本與驗收紀錄](docs/releases/README.md)
+[線上網站](https://clairelee1010.github.io/macro-attribution-dashboard/) · [問 Robi](https://clairelee1010.github.io/macro-attribution-dashboard/robi.html) · [築島學堂](https://clairelee1010.github.io/macro-attribution-dashboard/islands.html) · [版本與驗收紀錄](docs/releases/README.md)
 
 雙語（中文／English）的 Web3 研究與學習平台：從一則消息開始，核對來源與時間，做出自己的判斷，再和有日期的市場快照比對。不需要連錢包、入金或真實下單。
 
@@ -17,6 +17,7 @@ A bilingual Web3 research and learning platform. Check sources, make a call, and
 | 消息很多，但分不清來源與時間 | 新聞研究頁標出來源、發布時間、官方網域與相關報導，也提供反證查找入口；不把標題當成已查證的事實 |
 | 價格和「市場怎麼想」混在一起 | 行情、預測市場（Polymarket／Kalshi）與鏈上資料分開呈現，每筆都標示資料來源與觀測時間 |
 | 概念抽象、學了就忘 | 用 3D 城市、築島遊戲、區塊鏈與交易模擬等互動題，先動手再看解釋 |
+| 有問題不知道問誰 | 「問 Robi」AI 研究助手以新聞來源與知識庫回答，附引用出處；不提供投資建議 |
 
 ## 2. 我的角色
 
@@ -34,7 +35,7 @@ A bilingual Web3 research and learning platform. Check sources, make a call, and
 
 每次 AI 交付後，都經過同一套驗收流程，而且不讓同一個 AI 自己驗收自己。
 
-**自動化測試**（AUDIT-001 + V57 + V58 候選版，2026-12-18 本機）
+**自動化測試**（2026-12-18 本機紀錄）
 
 | 測試組 | 指令 | 結果 |
 |---|---|---|
@@ -55,9 +56,10 @@ A bilingual Web3 research and learning platform. Check sources, make a call, and
 |---|---|
 | [城市首頁](https://clairelee1010.github.io/macro-attribution-dashboard/) | 3D 加密城市導覽；3D 無法載入時自動切換靜態模式 |
 | [今日情報](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#daily) | 近 24 小時符合條件的 Web3 與重要利率新聞，最多三則 |
-| [新聞研究](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#news)（V57） | 標題去重、來源與時間、主題搜尋、相關報導與反證查找入口 |
+| [新聞研究](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#news) | 標題去重、來源與時間、主題搜尋、相關報導與反證查找入口 |
 | [市場探索](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#market) | 價格與觀測時間、收藏資產、匯出追蹤清單 |
-| [Web3 真實資料](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#web3)（V58） | USDT／USDC 流通量、六條鏈的穩定幣與 DeFi TVL、Ethereum 鏈上資料 |
+| [Web3 真實資料](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#web3) | USDT／USDC 流通量、六條鏈的穩定幣與 DeFi TVL、Ethereum 鏈上資料 |
+| [問 Robi](https://clairelee1010.github.io/macro-attribution-dashboard/robi.html) | AI 研究助手：彙整 RSS 新聞（CoinDesk、Cointelegraph、The Block、Decrypt、動區）與 60 條自建知識庫，回答附引用來源與時間；不提供投資建議或價格預測 |
 | [事件預測](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#events) | 先選答案，再看市場隱含機率 |
 | [代幣化資產](https://clairelee1010.github.io/macro-attribution-dashboard/explore.html#rwa) | 練習辨識持有權利與報價時間 |
 | [Web3 學堂](https://clairelee1010.github.io/macro-attribution-dashboard/school.html) | 築島遊戲、區塊鏈實驗室、交易模擬、代理沙盒 |
@@ -67,11 +69,12 @@ A bilingual Web3 research and learning platform. Check sources, make a call, and
 
 - **前端**：靜態網站（HTML／JS），部署在 GitHub Pages。
 - **資料管線**：Python 腳本由 GitHub Actions 定時執行，來源包括 CoinGecko、yfinance、Polymarket、Kalshi、DefiLlama、Ethereum RPC 與新聞來源，產出 JSON 快照。
-- **主要排程**：Daily Data Update（台灣 09:00）、P02 Dynamic Prediction Intelligence（每 6 小時）、V57 V58 Research Data（台灣 11:30）。
+- **主要排程**：Daily Data Update（台灣 09:00）、P02 Dynamic Prediction Intelligence（每 6 小時）、Research Data（台灣 11:30）。
+- **問 Robi**：Cloudflare Worker 串接 Gemini 模型，即時讀取 RSS 新聞與站內知識庫（`data/robi-knowledge.json`），回答須附引用；設有每日用量上限，拒絕投資建議與價格預測類問題。
 
 ## Data & limits
 
-行情是有日期的觀測值，不是即時報價；歷史走勢與報價可能來自不同來源。隱含機率不是民調，也不是 AI 勝率。徽章只代表理解程度，沒有金錢價值。偏好設定與作答只存在你的瀏覽器。
+行情是有日期的觀測值，不是即時報價；歷史走勢與報價可能來自不同來源。隱含機率不是民調，也不是 AI 勝率。徽章只代表理解程度，沒有金錢價值。偏好設定與作答只存在你的瀏覽器。「問 Robi」的回答依新聞標題、摘要與知識庫生成，僅供研究學習，不構成投資建議；重要資訊請查閱原始來源。
 
 Market prices are dated observations. Implied probabilities are neither polls nor AI win rates. Badges have no monetary value. Preferences and answers stay in this browser.
 
