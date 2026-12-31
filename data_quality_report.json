@@ -1,25 +1,24 @@
 {
   "schema_version": "4.0",
   "source_schema_version": "3.0",
-  "generated_at": "2026-12-30T08:31:33.075041+00:00",
+  "generated_at": "2026-12-31T01:48:42.325167+00:00",
   "rules_version": "1.0",
-  "quality_score": 0.9,
+  "quality_score": 0.95,
   "quality_gate": "PASS",
   "components": {
     "completeness": 1.0,
-    "freshness": 0.6,
+    "freshness": 0.8,
     "validity": 1.0,
     "consistency": 1.0
   },
   "counts": {
     "expected": 5,
     "available": 5,
-    "fresh": 3,
+    "fresh": 4,
     "valid": 5,
     "consistent": 5
   },
   "degradation_reasons": [
-    "FALLBACK_SOURCE_USED",
     "STALE_OBSERVATION"
   ],
   "metrics": [
@@ -28,7 +27,7 @@
       "available": true,
       "freshness": {
         "is_fresh": false,
-        "age_hours": 56.5259,
+        "age_hours": 49.8118,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -52,7 +51,7 @@
       "available": true,
       "freshness": {
         "is_fresh": true,
-        "age_hours": 3.5259,
+        "age_hours": 20.8118,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -74,7 +73,7 @@
       "available": true,
       "freshness": {
         "is_fresh": true,
-        "age_hours": 2.5259,
+        "age_hours": 19.8118,
         "threshold_hours": 36.0
       },
       "validity": {
@@ -96,7 +95,7 @@
       "available": true,
       "freshness": {
         "is_fresh": true,
-        "age_hours": 0.0286,
+        "age_hours": 0.0229,
         "threshold_hours": 2.0
       },
       "validity": {
@@ -117,8 +116,8 @@
       "metric_id": "ETH",
       "available": true,
       "freshness": {
-        "is_fresh": false,
-        "age_hours": 8.5259,
+        "is_fresh": true,
+        "age_hours": 0.0256,
         "threshold_hours": 2.0
       },
       "validity": {
@@ -128,15 +127,12 @@
         "is_consistent": true
       },
       "source_evidence": {
-        "source": "Yahoo Finance via yfinance",
-        "source_type": "FALLBACK",
+        "source": "CoinGecko Public API",
+        "source_type": "PRIMARY",
         "upstream_status": "FRESH",
-        "upstream_error": "Primary CoinGecko failed; fallback used: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=2&interval=daily"
+        "upstream_error": null
       },
-      "reasons": [
-        "STALE_OBSERVATION",
-        "FALLBACK_SOURCE_USED"
-      ]
+      "reasons": []
     }
   ]
 }

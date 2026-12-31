@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0",
   "source_schema_version": "2.0",
-  "generated_at": "2026-12-30T08:31:33.075041+00:00",
+  "generated_at": "2026-12-31T01:48:42.325167+00:00",
   "expected_metrics": [
     "US10Y",
     "DXY",
@@ -15,11 +15,11 @@
       "canonical_name": "US 10-Year Treasury Yield",
       "category": "MACRO",
       "raw": {
-        "value": 5.04,
+        "value": 5.07,
         "unit": "%"
       },
       "normalized": {
-        "value": 0.0504,
+        "value": 0.0507,
         "unit": "DECIMAL",
         "precision": 8
       },
@@ -32,8 +32,8 @@
         "ticker": "DGS10",
         "source": "FRED / Federal Reserve Board H.15",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-28T00:00:00+00:00",
-        "fetched_at": "2026-12-30T08:31:29.306816+00:00",
+        "observed_at": "2026-12-29T00:00:00+00:00",
+        "fetched_at": "2026-12-31T01:48:41.872711+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -43,11 +43,11 @@
       "canonical_name": "US Dollar Index",
       "category": "FX",
       "raw": {
-        "value": 106.889,
+        "value": 106.984,
         "unit": "INDEX"
       },
       "normalized": {
-        "value": 106.889,
+        "value": 106.984,
         "unit": "INDEX",
         "precision": 6
       },
@@ -61,7 +61,7 @@
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
         "observed_at": "2026-12-30T05:00:00+00:00",
-        "fetched_at": "2026-12-30T08:31:29.466528+00:00",
+        "fetched_at": "2026-12-31T01:48:42.062253+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -71,11 +71,11 @@
       "canonical_name": "CBOE Volatility Index",
       "category": "RISK",
       "raw": {
-        "value": 15.8,
+        "value": 16.82,
         "unit": "INDEX"
       },
       "normalized": {
-        "value": 15.8,
+        "value": 16.82,
         "unit": "INDEX",
         "precision": 6
       },
@@ -89,7 +89,7 @@
         "source": "Yahoo Finance via yfinance",
         "source_type": "PRIMARY",
         "observed_at": "2026-12-30T06:00:00+00:00",
-        "fetched_at": "2026-12-30T08:31:29.507165+00:00",
+        "fetched_at": "2026-12-31T01:48:42.152549+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -99,11 +99,11 @@
       "canonical_name": "Bitcoin",
       "category": "CRYPTO",
       "raw": {
-        "value": 48662.2412,
+        "value": 50735.2928,
         "unit": "USD"
       },
       "normalized": {
-        "value": 48662.2412,
+        "value": 50735.2928,
         "unit": "USD",
         "precision": 4
       },
@@ -116,8 +116,8 @@
         "ticker": "BTC-USD",
         "source": "CoinGecko Public API",
         "source_type": "PRIMARY",
-        "observed_at": "2026-12-30T08:29:50+00:00",
-        "fetched_at": "2026-12-30T08:31:29.699451+00:00",
+        "observed_at": "2026-12-31T01:47:20+00:00",
+        "fetched_at": "2026-12-31T01:48:42.245868+00:00",
         "status": "FRESH",
         "error": null
       }
@@ -127,11 +127,11 @@
       "canonical_name": "Ethereum",
       "category": "CRYPTO",
       "raw": {
-        "value": 1573.84,
+        "value": 1635.2276,
         "unit": "USD"
       },
       "normalized": {
-        "value": 1573.84,
+        "value": 1635.2276,
         "unit": "USD",
         "precision": 4
       },
@@ -142,12 +142,12 @@
       },
       "provenance": {
         "ticker": "ETH-USD",
-        "source": "Yahoo Finance via yfinance",
-        "source_type": "FALLBACK",
-        "observed_at": "2026-12-30T00:00:00+00:00",
-        "fetched_at": "2026-12-30T08:31:33.075013+00:00",
+        "source": "CoinGecko Public API",
+        "source_type": "PRIMARY",
+        "observed_at": "2026-12-31T01:47:10+00:00",
+        "fetched_at": "2026-12-31T01:48:42.324113+00:00",
         "status": "FRESH",
-        "error": "Primary CoinGecko failed; fallback used: 429 Client Error: Too Many Requests for url: https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=2&interval=daily"
+        "error": null
       }
     }
   ]
