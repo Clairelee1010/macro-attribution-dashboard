@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "engine": "P01-NEWS-005",
-  "generated_at": "2026-12-31T01:48:53.604744Z",
+  "generated_at": "2026-12-31T02:06:27.104634Z",
   "status": "AVAILABLE",
   "sources": [
     {
@@ -55,7 +55,7 @@
     {
       "source": "NEWS:US_MACRO",
       "status": "OK",
-      "items": 28,
+      "items": 30,
       "provider": "GOOGLE_NEWS_RSS"
     },
     {
@@ -95,22 +95,7 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
-      "source": "OKX",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Federal Reserve",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source": "Binance",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "US Treasury",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -120,7 +105,32 @@
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
     {
+      "source": "Federal Reserve",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "OKX",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "US Treasury",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
       "source": "NEWS:US_MACRO",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "Bybit",
+      "provider": "GDELT",
+      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source": "Gate",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     },
@@ -136,16 +146,6 @@
     },
     {
       "source": "Bitget",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Bybit",
-      "provider": "GDELT",
-      "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
-      "source": "Gate",
       "provider": "GDELT",
       "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=5)"
     }
@@ -325,6 +325,49 @@
         "STRONG_P01_CONTEXT_MATCH",
         "CORE_TOPIC",
         "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-C2D66223D33F",
+      "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
+      "domain": "news.google.com",
+      "source_name": "Livemint",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-31T01:49:31Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 85,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "HIGH_MARKET_IMPACT"
       ]
     },
     {
@@ -938,6 +981,49 @@
       "source_type": "NEWS_SOURCE",
       "provider": "GOOGLE_NEWS_RSS",
       "published_at": "2026-12-30T19:53:10Z",
+      "freshness": "FRESH",
+      "language": "English",
+      "source_country": null,
+      "topics": [
+        "US_MACRO"
+      ],
+      "primary_topic": "US_MACRO",
+      "why_it_matters": "Macro policy and rates can affect liquidity, USD conditions, and cross-asset risk context.",
+      "intelligence_summary": {
+        "en": "This development is relevant to U.S. macro policy, rates, liquidity, and cross-asset market conditions.",
+        "zh-TW": "此事件與美國總體政策、利率、流動性及跨資產市場環境相關。"
+      },
+      "why_it_matters_i18n": {
+        "en": "Macro policy and rates can affect Treasury yields, USD conditions, liquidity, and broader risk sentiment.",
+        "zh-TW": "總體政策與利率變化可能影響美債殖利率、美元環境、市場流動性與整體風險情緒。"
+      },
+      "linked_p01_context": [
+        "US10Y",
+        "DXY",
+        "MARKET_REGIME",
+        "MARKET_RISK"
+      ],
+      "evidence_note": "External news metadata; verify material claims at the original source.",
+      "limitations": "Association with P01 context does not establish causality or constitute an investment recommendation.",
+      "relevance_score": 80,
+      "priority": "HIGH",
+      "ranking_reasons": [
+        "NEWS_SOURCE",
+        "FRESH",
+        "STRONG_P01_CONTEXT_MATCH",
+        "CORE_TOPIC",
+        "MARKET_IMPACT"
+      ]
+    },
+    {
+      "id": "NEWS-F44B7BBE9602",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
+      "domain": "news.google.com",
+      "source_name": "The New York Times",
+      "source_type": "NEWS_SOURCE",
+      "provider": "GOOGLE_NEWS_RSS",
+      "published_at": "2026-12-30T19:49:34Z",
       "freshness": "FRESH",
       "language": "English",
       "source_country": null,
